@@ -1,0 +1,62 @@
+from datetime import datetime, timedelta, timezone
+
+import pandas as pd
+
+from sentiment import aggregate, collect, config
+
+U = collect.load_universe()
+NOW = datetime(2026, 12, 21, 10, 30, tzinfo=timezone.utc)
+
+
+def h(id_, hours_ago, tickers=(), sectors=(), market=0, relevant=True):
+    return {
+        "id": id_, "title": f"headline {id_}", "source": "S", "url": "u",
+        "published": (NOW - timedelta(hours=hours_ago)).isoformat(timespec="seconds"),
+        "result": {"relevant": relevant, "market": market, "event": "other", "so_what": "",
+                   "tickers": [{"ticker": t, "score": s} for t, s in tickers],
+                   "sectors": [{"sector": n, "score": s} for n, s in sectors]},
+    }
+
+
+def test_snapshot_weights_and_filters():
+    snap = aggregate.snapshot([
+        h("1", 1, tickers=[("BBRI", 2)], market=1),
+        h("2", 20, tickers=[("BBRI", -2)]),             # older: weighs less
+        h("3", 30, tickers=[("BBRI", -2)]),             # outside 24h: ignored
+        h("4", 2, relevant=False, tickers=[("BBCA", 2)]),
+        h("5", 2, sectors=[("Coal & Energy", 2)]),
+    ], U, NOW)
+    assert snap["BBRI"]["n"] == 2 and snap["BBRI"]["score"] > 0
+    assert "BBCA" not in snap
+    assert snap["sector:Coal & Energy"]["score"] == 2
+    assert snap["sector:Banks"]["n"] == 2              # company news feeds its sector
+    assert snap["BBRI"]["headlines"][0]["published"] > snap["BBRI"]["headlines"][1]["published"]
+
+
+def test_history_upsert_and_signals():
+    hist = pd.DataFrame(columns=aggregate.HISTORY_COLS)
+    dates = pd.bdate_range("2026-11-02", periods=12).strftime("%Y-%m-%d").tolist()
+    for i, d in enumerate(dates[:-1]):
+        hist = aggregate.update_history(hist, {"BBRI": {"kind": "ticker", "score": 0.1 * (i % 3 - 1), "n": 1}}, d)
+    today = dates[-1]
+    snap = {"BBRI": {"kind": "ticker", "score": 1.8, "n": 4}, "market": {"kind": "market", "score": 0.2, "n": 9}}
+    hist = aggregate.update_history(hist, snap, today)
+    hist = aggregate.update_history(hist, snap, today)  # re-run same day: no duplicates
+    assert (hist["date"] == today).sum() == 2
+    sigs = {s["key"]: s for s in aggregate.signals(hist, today, U)}
+    b = sigs["BBRI"]
+    assert b["shift"] > 1.5 and b["z"] is not None and b["z"] > config.ALERT_Z
+    assert aggregate.movers(list(sigs.values()))[0]["key"] == "BBRI"
+    assert sigs["market"]["z"] is None              # flat history: no z, falls back to the shift rule
+
+
+def test_signals_early_days_use_shift_rule():
+    hist = aggregate.update_history(pd.DataFrame(columns=aggregate.HISTORY_COLS),
+                                    {"PTBA": {"kind": "ticker", "score": -1.5, "n": 3}}, "2026-12-21")
+    sigs = aggregate.signals(hist, "2026-12-21", U)
+    assert sigs[0]["z"] is None
+    assert [m["key"] for m in aggregate.movers(sigs)] == ["PTBA"]
+
+
+def test_trading_date_uses_jakarta_time():
+    assert aggregate.trading_date(datetime(2026, 12, 21, 18, 0, tzinfo=timezone.utc)) == "2026-12-22"

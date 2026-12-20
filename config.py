@@ -1,0 +1,69 @@
+"""Settings for the IDX sentiment engine. Change numbers here, not in the code."""
+import os
+from pathlib import Path
+from urllib.parse import quote
+
+ROOT = Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs"
+DATA = ROOT / "data"
+UNIVERSE_CSV = ROOT / "universe.csv"
+
+# Bump when scoring rules change. History is kept, tagged with the version.
+RULES_VERSION = 1
+
+# Scoring model. Haiku is cheap enough to score every headline every day.
+MODEL = os.environ.get("SENTIMENT_MODEL", "claude-haiku-5-5")
+BATCH_SIZE = 40            # headlines per Claude call
+MAX_HEADLINES_PER_RUN = 600
+HEADLINE_MAX_AGE_HOURS = 36
+
+# Aggregation
+SHIFT_BASELINE_DAYS = 5    # "shift" = today vs average of the previous N days
+ZSCORE_WINDOW_DAYS = 20    # std window for the z-score of the shift
+MIN_HISTORY_FOR_Z = 8      # days needed before a z-score is shown
+DECAY_HALF_LIFE_HOURS = 18 # newer headlines weigh more within a day
+ALERT_Z = 1.5              # |z| above this goes into the "movers" list
+
+SCORED_CACHE_DAYS = 30     # how long scored headlines are kept in data/
+
+
+def google_news(query: str, lang: str = "id") -> str:
+    """Google News RSS search, Indonesian edition by default, last 2 days."""
+    q = quote(f"{query} when:2d")
+    if lang == "id":
+        return f"https://news.google.com/rss/search?q={q}&hl=id&gl=ID&ceid=ID:id"
+    return f"https://news.google.com/rss/search?q={q}&hl=en-ID&gl=ID&ceid=ID:en"
+
+
+# Market-wide feeds. Each one is optional: a dead feed is logged and skipped.
+# Google News site: searches reach Kontan, Bisnis and Investor Daily through one
+# stable endpoint, because those sites change their own RSS paths often.
+MARKET_FEEDS = {
+    "CNBC Indonesia Market": "https://www.cnbcindonesia.com/market/rss",
+    "Kontan (via Google)": google_news("site:kontan.co.id saham"),
+    "Bisnis (via Google)": google_news("site:bisnis.com saham"),
+    "Investor Daily (via Google)": google_news("site:investor.id saham"),
+    "IDX disclosures (via Google)": google_news("keterbukaan informasi BEI emiten"),
+    "IHSG": google_news("IHSG"),
+    "IHSG (EN)": google_news("Jakarta Composite Index stocks", lang="en"),
+}
+
+# Sector and macro themes: catch news that moves a whole sector without
+# naming a ticker (coal price, BI rate, rupiah).
+THEME_FEEDS = {
+    "Coal & Energy": google_news("harga batubara"),
+    "Metals & Nickel": google_news("harga nikel smelter"),
+    "Plantation (CPO)": google_news("harga CPO sawit"),
+    "Banks": google_news("perbankan kredit Bank Indonesia suku bunga"),
+    "Property": google_news("properti KPR saham properti"),
+    "_macro": google_news("rupiah Bank Indonesia BI rate inflasi"),
+}
+
+# Per-ticker searches only for the most liquid names, to keep runs short.
+PER_TICKER_SEARCH = [
+    "BBCA", "BBRI", "BMRI", "BBNI", "TLKM", "ASII", "ADRO", "PTBA", "ANTM",
+    "INCO", "GOTO", "UNVR", "ICBP", "BSDE", "PANI", "AMMN", "BRPT", "SMGR",
+]
+
+HTTP_TIMEOUT = 20
+USER_AGENT = "Mozilla/5.0 (compatible; idx-sentiment/1.0)"

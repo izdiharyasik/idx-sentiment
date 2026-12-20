@@ -1,0 +1,78 @@
+# IDX Sentiment
+
+A daily news-sentiment engine for the Indonesia Stock Exchange. After every IDX close it reads Bahasa and English headlines, has Claude score how each one moves share prices, and publishes one number per ticker, per sector and for the market. The **change** in sentiment versus the last 5 days is the signal, not the level.
+
+It runs on GitHub Actions with no server. It costs about **$0.30 a month** in Claude usage, because it uses Claude Haiku 5.5 at about 300 headlines a day.
+
+```
+RSS feeds ──► collect ──► score (Claude) ──► aggregate ──► docs/latest.json ──► page · Telegram · your dashboard
+                                                   └──► docs/history.csv ──► validate (Fridays): does it lead returns?
+```
+
+## What's in here
+
+| File | What it does |
+|---|---|
+| `universe.csv` | The 61 stocks covered, with sector and the names the press uses (BRI, Antam, Lonsum). Add rows to cover more. |
+| `sentiment/config.py` | Every setting: feeds, model, windows, thresholds. |
+| `sentiment/collect.py` | Fetches the feeds, cleans titles, merges syndicated copies of the same story, and tags tickers. Ticker codes only count in capitals, because BUMI, BUKA and CUAN are also ordinary words. |
+| `sentiment/score.py` | Claude scores each headline from −2 to +2 for the market, each ticker and each sector, and gives an event type and a one-line "so what". It returns structured JSON, so there's no parsing guesswork. A bilingual word list takes over if there's no key or the API fails. |
+| `sentiment/aggregate.py` | Gives newer headlines more weight, then computes score, shift vs the 5-day baseline, and a z-score once there are 8 days of history. |
+| `sentiment/validate.py` | Every Friday it checks whether the signal led returns. Entry is at the next open (no look-ahead), and returns are measured as excess over the IHSG. The output is the rank IC, its t-stat, and the returns after strong positive or negative readings. |
+| `sentiment/report.py` | Builds `latest.json` and the Telegram digest. |
+| `docs/index.html` | The daily page: market and sector cards, movers, a sortable ticker table (click a row for its headlines), the validation result and feed health. |
+| `dashboard_client.py` | Drop it into any Streamlit dashboard: `get_sentiment("BBRI")`. |
+
+## Set-up (about 10 minutes)
+
+1. **Create the repo.** On github.com, click **New repository** and name it `idx-sentiment`. Choose **Public** if you want the free page and the dashboard link. Choose Private if not (see the note below).
+2. **Upload the files.** Drag in everything from the unzipped folder, then click **Commit changes**. On Windows, `.github` shows normally; if it doesn't upload, use **Add file → Create new file**, name it `.github/workflows/daily.yml`, and paste the contents in.
+3. **Add the secrets.** Go to **Settings → Secrets and variables → Actions → New repository secret**:
+   - `ANTHROPIC_API_KEY`: from https://platform.claude.com → API keys. Set a monthly spend limit of about $5 there for peace of mind.
+   - Optional, for the daily digest: `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`. You can reuse the bot from the Gen6 dashboard.
+4. **Allow the bot to save results.** Go to **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions**.
+5. **Run it once.** In the **Actions** tab, open **Daily IDX sentiment** and click **Run workflow**. It takes 2–4 minutes.
+6. **Turn on the page.** Go to **Settings → Pages**, choose **Deploy from a branch**, then branch `main` and folder `/docs`. The page is then at `https://izdiharyasik.github.io/idx-sentiment/`.
+
+After that, it runs by itself at 17:30 WIB, Monday to Friday.
+
+**Private repo?** GitHub Pages and the raw link in `dashboard_client.py` need the repo to be public on a free plan. Private still works for Telegram and for reading `docs/latest.json` in the repo.
+
+## Using it in a dashboard
+
+```python
+from dashboard_client import get_sentiment, get_market, is_mover
+
+s = get_sentiment("BBRI.JK")
+if s:
+    st.metric("News sentiment", f"{s['score']:+.2f}", f"{s['shift']:+.2f} vs 5d")
+    for h in s["headlines"][:3]:
+        st.caption(f"{h['score']:+d} · {h['title']} — {h['so_what']}")
+```
+
+Sentiment should be a **filter, not a trigger**. For example, skip a technical long setup when the ticker's shift is ≤ −1, or flag it for review when it's a mover. Don't buy just because news is positive: those headlines are usually already priced in.
+
+## Reading the numbers
+
+- **Score** is today's weighted average, from −2 to +2. Labels run from Bearish (≤ −0.75) through Neutral to Bullish (≥ +0.75).
+- **Shift** is today minus the average of the previous 5 run days. Days with no news count as 0.
+- **z** is the shift divided by the 20-day spread. It appears once a name has 8 days of history. A |z| of 1.5 or more makes it a **mover**.
+- **Validation** shows "too early" until about 40 trading days of history exist. Don't trust any edge before then.
+
+## Changing things
+
+- Add stocks: add rows to `universe.csv`.
+- Add feeds: edit `MARKET_FEEDS`, `THEME_FEEDS` or `PER_TICKER_SEARCH` in `config.py`. A dead feed is skipped and shown with ✗ on the page.
+- Change the model: set a repository **variable** `SENTIMENT_MODEL`, for example `claude-sonnet-5-5` for sharper judgement at about 20× the cost (still a few dollars a month).
+- If you change how scoring works, raise `RULES_VERSION` in `config.py`. Signals and validation then only compare like with like.
+
+## Tests
+
+```
+pip install -r requirements.txt pytest
+python -m pytest -q
+```
+
+The workflow runs the tests before every daily run, so a broken change never writes bad data.
+
+*Educational news-sentiment screen. Not financial advice.*

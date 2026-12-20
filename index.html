@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IDX Sentiment</title>
+<style>
+  :root { --bg:#0f1115; --card:#171a21; --line:#262a33; --text:#e7e9ee; --mute:#8b92a1;
+          --pos:#2fb67c; --neg:#e5534b; --neu:#8b92a1; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f6f7f9; --card:#fff; --line:#e3e6eb; --text:#16181d; --mute:#5f6675; }
+  }
+  * { box-sizing:border-box }
+  body { margin:0; font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text) }
+  main { max-width:1000px; margin:0 auto; padding:20px 16px 60px }
+  h1 { font-size:22px; margin:0 0 4px } h2 { font-size:16px; margin:28px 0 10px }
+  .sub { color:var(--mute); font-size:13px }
+  .row { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px }
+  .big { font-size:26px; font-weight:650 }
+  .pos { color:var(--pos) } .neg { color:var(--neg) } .neu { color:var(--neu) }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden }
+  th,td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top }
+  th { font-size:12px; color:var(--mute); font-weight:600; cursor:pointer; user-select:none }
+  td.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap }
+  tr.click { cursor:pointer } tr.click:hover { background:rgba(127,127,127,.07) }
+  .hl { font-size:13px; color:var(--mute); padding:4px 0 }
+  .hl a { color:var(--text); text-decoration:none } .hl a:hover { text-decoration:underline }
+  .tag { display:inline-block; font-size:11px; padding:1px 6px; border:1px solid var(--line); border-radius:99px; color:var(--mute); margin-left:6px }
+  .mover { font-weight:650 }
+  .warn { background:#e5534b22; border:1px solid #e5534b55; padding:8px 12px; border-radius:8px; margin-top:12px; font-size:13px }
+  input { background:var(--card); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:7px 10px; width:220px }
+  footer { color:var(--mute); font-size:12px; margin-top:30px }
+</style>
+</head>
+<body>
+<main>
+  <h1>IDX Sentiment</h1>
+  <div class="sub" id="meta">Loading…</div>
+  <div id="warn"></div>
+
+  <h2>Market and sectors</h2>
+  <div class="row" id="cards"></div>
+
+  <h2>Movers <span class="sub">(unusual change vs the last 5 days)</span></h2>
+  <div id="movers"></div>
+
+  <h2>All tickers with news <input id="q" placeholder="Filter, e.g. BBRI or Banks"></h2>
+  <table>
+    <thead><tr>
+      <th data-k="key">Ticker</th><th data-k="sector">Sector</th>
+      <th data-k="score" class="num">Today</th><th data-k="shift" class="num">Shift</th>
+      <th data-k="z" class="num">z</th><th data-k="n_today" class="num">News</th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <h2>Does it work?</h2>
+  <div class="card" id="valid">No validation run yet. It runs every Friday.</div>
+
+  <h2>Feeds</h2>
+  <div class="sub" id="feeds"></div>
+
+  <footer id="disc"></footer>
+</main>
+<script>
+const fmt = (x, d=2) => x === null || x === undefined ? "–" : (x > 0 ? "+" : "") + Number(x).toFixed(d);
+const cls = x => x >= 0.25 ? "pos" : (x <= -0.25 ? "neg" : "neu");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let DATA, sortKey = "shift", sortDir = -1;
+
+function headlines(list) {
+  return (list || []).map(h => `<div class="hl"><span class="${cls(h.score)}">${fmt(h.score,0)}</span>
+    <a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.title)}</a>
+    <span class="tag">${esc(h.source)}</span>${h.event ? `<span class="tag">${esc(h.event)}</span>` : ""}
+    ${h.so_what ? `<div>${esc(h.so_what)}</div>` : ""}</div>`).join("");
+}
+
+function card(title, s) {
+  return `<div class="card"><div class="sub">${esc(title)}</div>
+    <div class="big ${cls(s.score)}">${fmt(s.score)}</div>
+    <div class="sub">${esc(s.label)} · shift ${fmt(s.shift)}${s.z !== null ? ` · z ${fmt(s.z,1)}` : ""} · ${s.n_today} news</div></div>`;
+}
+
+function renderRows() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const movers = new Set(DATA.movers);
+  let rows = DATA.tickers.filter(t => !q || t.key.toLowerCase().includes(q) || (t.sector||"").toLowerCase().includes(q) || (t.name||"").toLowerCase().includes(q));
+  rows.sort((a, b) => {
+    const va = a[sortKey] ?? -999, vb = b[sortKey] ?? -999;
+    return (typeof va === "string" ? va.localeCompare(vb) : (sortKey === "shift" || sortKey === "z" ? Math.abs(va) - Math.abs(vb) : va - vb)) * sortDir;
+  });
+  document.getElementById("rows").innerHTML = rows.map(t => `
+    <tr class="click" data-k="${t.key}">
+      <td class="${movers.has(t.key) ? "mover" : ""}">${t.key}<div class="sub">${esc(t.name)}</div></td>
+      <td>${esc(t.sector)}</td>
+      <td class="num ${cls(t.score)}">${fmt(t.score)}</td>
+      <td class="num ${cls(t.shift)}">${fmt(t.shift)}</td>
+      <td class="num">${fmt(t.z,1)}</td>
+      <td class="num">${t.n_today}</td>
+    </tr>
+    <tr class="detail" data-for="${t.key}" hidden><td colspan="6">${headlines(t.headlines)}</td></tr>`).join("");
+}
+
+function renderValidation(v) {
+  if (!v) return;
+  const h = v.horizons || {};
+  const row = (k, f) => { const x = (h[k]||{})[f]; if (!x) return "";
+    return `<tr><td>${k} ${f}</td><td class="num">${fmt(x.mean_ic,3)}</td><td class="num">${fmt(x.ic_t_stat,1)}</td>
+      <td class="num">${x.days}</td><td class="num">${fmt(x.positive_bucket.avg_excess*100,2)}% (${x.positive_bucket.n})</td>
+      <td class="num">${fmt(x.negative_bucket.avg_excess*100,2)}% (${x.negative_bucket.n})</td></tr>`; };
+  document.getElementById("valid").innerHTML = `<p><b>${esc(v.verdict)}</b></p>
+    <table><thead><tr><th>Signal</th><th class="num">Mean IC</th><th class="num">t</th><th class="num">Days</th>
+    <th class="num">After ≥ +0.5</th><th class="num">After ≤ −0.5</th></tr></thead>
+    <tbody>${["1d","5d"].map(k => row(k,"score") + row(k,"shift")).join("")}</tbody></table>
+    <p class="sub">Excess return vs IHSG, entering at the next open. IC = rank correlation between signal and return across names with news that day.</p>`;
+}
+
+fetch("latest.json", {cache: "no-store"}).then(r => r.json()).then(d => {
+  DATA = d;
+  const okFeeds = d.feeds.filter(f => f.ok).length;
+  document.getElementById("meta").textContent =
+    `${d.date} · ${d.headlines_scored} headlines · scored by ${d.scorer} · ${okFeeds}/${d.feeds.length} feeds · updated ${new Date(d.generated_at).toLocaleString()}`;
+  if (d.scorer !== "claude") document.getElementById("warn").innerHTML =
+    `<div class="warn">Scored with the word-list fallback, not Claude. Add the ANTHROPIC_API_KEY secret for real scores.</div>`;
+  const cards = [];
+  if (d.market) cards.push(card("Market", d.market));
+  d.sectors.forEach(s => cards.push(card(s.name, s)));
+  document.getElementById("cards").innerHTML = cards.join("") || `<div class="sub">No sector news today.</div>`;
+  const byKey = Object.fromEntries(d.tickers.map(t => [t.key, t]));
+  document.getElementById("movers").innerHTML = d.movers.length ? d.movers.map(k => {
+    const t = byKey[k];
+    return `<div class="card" style="margin-bottom:8px"><b>${k}</b> <span class="sub">${esc(t.name)} · ${esc(t.sector)}</span>
+      <span class="${cls(t.score)}" style="float:right">${fmt(t.score)} (shift ${fmt(t.shift)}${t.z!==null?`, z ${fmt(t.z,1)}`:""})</span>
+      ${headlines(t.headlines.slice(0,3))}</div>`; }).join("") : `<div class="sub">No unusual moves today.</div>`;
+  renderRows();
+  renderValidation(d.validation);
+  document.getElementById("feeds").innerHTML = d.feeds.map(f =>
+    `${f.ok ? "✓" : "✗"} ${esc(f.feed)} (${f.items})${f.error ? ` <span title="${esc(f.error)}">⚠</span>` : ""}`).join(" · ");
+  document.getElementById("disc").textContent = d.disclaimer;
+}).catch(e => { document.getElementById("meta").textContent = "No data yet. Run the workflow once."; });
+
+document.getElementById("q").addEventListener("input", renderRows);
+document.querySelectorAll("th[data-k]").forEach(th => th.addEventListener("click", () => {
+  const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : -1; sortKey = k; renderRows();
+}));
+document.getElementById("rows").addEventListener("click", e => {
+  const tr = e.target.closest("tr.click"); if (!tr) return;
+  const d = document.querySelector(`tr.detail[data-for="${tr.dataset.k}"]`); d.hidden = !d.hidden;
+});
+</script>
+</body>
+</html>

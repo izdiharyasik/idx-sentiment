@@ -1,0 +1,63 @@
+ticker,sector,name,aliases
+BBCA,Banks,Bank Central Asia,BCA|Bank BCA
+BBRI,Banks,Bank Rakyat Indonesia,BRI|Bank BRI
+BMRI,Banks,Bank Mandiri,Mandiri
+BBNI,Banks,Bank Negara Indonesia,BNI|Bank BNI
+BRIS,Banks,Bank Syariah Indonesia,BSI|Bank Syariah Indonesia
+BBTN,Banks,Bank Tabungan Negara,BTN|Bank BTN
+ARTO,Banks,Bank Jago,Bank Jago
+TLKM,Telco & Towers,Telkom Indonesia,Telkom
+ISAT,Telco & Towers,Indosat Ooredoo Hutchison,Indosat
+EXCL,Telco & Towers,XLSmart,XL Axiata|XLSmart
+TOWR,Telco & Towers,Sarana Menara Nusantara,Sarana Menara|Protelindo
+MTEL,Telco & Towers,Dayamitra Telekomunikasi,Mitratel
+UNVR,Consumer,Unilever Indonesia,Unilever Indonesia
+ICBP,Consumer,Indofood CBP,Indofood CBP
+INDF,Consumer,Indofood Sukses Makmur,Indofood
+MYOR,Consumer,Mayora Indah,Mayora
+KLBF,Consumer,Kalbe Farma,Kalbe
+CPIN,Consumer,Charoen Pokphand Indonesia,Charoen Pokphand
+JPFA,Consumer,Japfa Comfeed,Japfa
+AMRT,Consumer,Sumber Alfaria Trijaya,Alfamart|Alfaria
+SIDO,Consumer,Sido Muncul,Sido Muncul
+HMSP,Consumer,HM Sampoerna,Sampoerna
+GGRM,Consumer,Gudang Garam,Gudang Garam
+MAPI,Consumer,Mitra Adiperkasa,Mitra Adiperkasa
+ADRO,Coal & Energy,AlamTri Resources Indonesia,AlamTri|Adaro Energy
+AADI,Coal & Energy,Adaro Andalan Indonesia,Adaro Andalan
+PTBA,Coal & Energy,Bukit Asam,Bukit Asam
+ITMG,Coal & Energy,Indo Tambangraya Megah,Indo Tambangraya
+BUMI,Coal & Energy,Bumi Resources,Bumi Resources
+HRUM,Coal & Energy,Harum Energy,Harum Energy
+PGAS,Coal & Energy,Perusahaan Gas Negara,PGN|Perusahaan Gas Negara
+MEDC,Coal & Energy,Medco Energi,Medco
+AKRA,Coal & Energy,AKR Corporindo,AKR Corporindo
+ANTM,Metals & Nickel,Aneka Tambang,Antam|Aneka Tambang
+INCO,Metals & Nickel,Vale Indonesia,Vale Indonesia
+MDKA,Metals & Nickel,Merdeka Copper Gold,Merdeka Copper
+NCKL,Metals & Nickel,Trimegah Bangun Persada,Harita Nickel|Trimegah Bangun
+MBMA,Metals & Nickel,Merdeka Battery Materials,Merdeka Battery
+TINS,Metals & Nickel,Timah,PT Timah
+AMMN,Metals & Nickel,Amman Mineral,Amman Mineral
+AALI,Plantation (CPO),Astra Agro Lestari,Astra Agro
+LSIP,Plantation (CPO),PP London Sumatra,London Sumatra|Lonsum
+DSNG,Plantation (CPO),Dharma Satya Nusantara,Dharma Satya
+TAPG,Plantation (CPO),Triputra Agro Persada,Triputra Agro
+JSMR,Infrastructure,Jasa Marga,Jasa Marga
+SMGR,Infrastructure,Semen Indonesia,Semen Indonesia|SIG
+INTP,Infrastructure,Indocement Tunggal Prakarsa,Indocement
+ASII,Conglomerates,Astra International,Astra International
+UNTR,Conglomerates,United Tractors,United Tractors
+BRPT,Conglomerates,Barito Pacific,Barito Pacific
+TPIA,Conglomerates,Chandra Asri,Chandra Asri
+CUAN,Conglomerates,Petrindo Jaya Kreasi,Petrindo
+BSDE,Property,Bumi Serpong Damai,Bumi Serpong Damai|Sinar Mas Land
+PWON,Property,Pakuwon Jati,Pakuwon
+CTRA,Property,Ciputra Development,Ciputra
+SMRA,Property,Summarecon Agung,Summarecon
+PANI,Property,Pantai Indah Kapuk Dua,Pantai Indah Kapuk|PIK2
+GOTO,Tech,GoTo Gojek Tokopedia,GoTo|Gojek
+BUKA,Tech,Bukalapak,Bukalapak
+EMTK,Tech,Elang Mahkota Teknologi,Emtek
+HEAL,Healthcare,Medikaloka Hermina,Hermina
+MIKA,Healthcare,Mitra Keluarga,Mitra Keluarga
