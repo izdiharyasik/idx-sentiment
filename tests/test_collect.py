@@ -49,3 +49,20 @@ def test_collect_dedupes_and_reports_dead_feeds():
     assert sum(1 for h in heads if h.title.startswith("Laba BBRI")) == 1   # syndicated copy merged
     coal = next(h for h in heads if "Batubara" in h.title)
     assert coal.theme is not None                                         # came via a theme feed too
+
+
+def test_fetch_retries_once_on_429(monkeypatch):
+    calls, sleeps = [], []
+
+    class R:
+        def __init__(self, code):
+            self.status_code, self.content = code, b"ok"
+
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise IOError(str(self.status_code))
+
+    codes = iter([429, 200])
+    monkeypatch.setattr(collect.requests, "get", lambda *a, **k: calls.append(1) or R(next(codes)))
+    assert collect.fetch_feed("https://news.google.com/rss/x", sleep=sleeps.append) == b"ok"
+    assert len(calls) == 2 and len(sleeps) == 2   # polite pause + retry wait

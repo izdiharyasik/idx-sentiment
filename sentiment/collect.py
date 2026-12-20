@@ -5,6 +5,7 @@ import csv
 import hashlib
 import html
 import re
+import time
 from calendar import timegm
 from dataclasses import dataclass, field, asdict
 from datetime import datetime, timedelta, timezone
@@ -105,8 +106,17 @@ def _published(entry) -> datetime | None:
     return None
 
 
-def fetch_feed(url: str) -> bytes:
-    r = requests.get(url, timeout=config.HTTP_TIMEOUT, headers={"User-Agent": config.USER_AGENT})
+def fetch_feed(url: str, sleep=time.sleep) -> bytes:
+    """GET with a polite pause for Google News and one retry on 429/5xx."""
+    if "news.google.com" in url:
+        sleep(config.GOOGLE_PAUSE_SECONDS)
+    for attempt in range(2):
+        r = requests.get(url, timeout=config.HTTP_TIMEOUT, headers={"User-Agent": config.USER_AGENT})
+        if r.status_code in (429, 500, 502, 503) and attempt == 0:
+            sleep(config.RETRY_WAIT_SECONDS)
+            continue
+        r.raise_for_status()
+        return r.content
     r.raise_for_status()
     return r.content
 

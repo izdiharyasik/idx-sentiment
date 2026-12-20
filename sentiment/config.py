@@ -66,4 +66,7 @@ PER_TICKER_SEARCH = [
 ]
 
 HTTP_TIMEOUT = 20
+GOOGLE_PAUSE_SECONDS = 1.5   # Google News rate-limits bursts (429)
+RETRY_WAIT_SECONDS = 20
+MIN_HISTORY_FOR_SHIFT = 3    # no "movers" until a baseline exists
 USER_AGENT = "Mozilla/5.0 (compatible; idx-sentiment/1.0)"

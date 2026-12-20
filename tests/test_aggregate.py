@@ -51,10 +51,14 @@ def test_history_upsert_and_signals():
 
 
 def test_signals_early_days_use_shift_rule():
-    hist = aggregate.update_history(pd.DataFrame(columns=aggregate.HISTORY_COLS),
-                                    {"PTBA": {"kind": "ticker", "score": -1.5, "n": 3}}, "2026-12-21")
+    hist = pd.DataFrame(columns=aggregate.HISTORY_COLS)
+    first = aggregate.update_history(hist, {"PTBA": {"kind": "ticker", "score": -1.5, "n": 3}}, "2026-12-21")
+    assert aggregate.movers(aggregate.signals(first, "2026-12-21", U)) == []   # day 1: no baseline, no movers
+    for d in ["2026-12-14", "2026-12-15", "2026-12-16"]:
+        hist = aggregate.update_history(hist, {"market": {"kind": "market", "score": 0.0, "n": 5}}, d)
+    hist = aggregate.update_history(hist, {"PTBA": {"kind": "ticker", "score": -1.5, "n": 3}}, "2026-12-21")
     sigs = aggregate.signals(hist, "2026-12-21", U)
-    assert sigs[0]["z"] is None
+    assert next(s for s in sigs if s["key"] == "PTBA")["z"] is None
     assert [m["key"] for m in aggregate.movers(sigs)] == ["PTBA"]
 
 

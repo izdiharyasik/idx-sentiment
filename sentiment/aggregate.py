@@ -158,7 +158,8 @@ def movers(sigs: list[dict]) -> list[dict]:
         if s["z"] is not None:
             if abs(s["z"]) >= config.ALERT_Z and s["n_today"] >= 1:
                 picks.append(s)
-        elif abs(s["shift"]) >= 1.0 and s["n_today"] >= 2:
+        elif (s["days_of_history"] >= config.MIN_HISTORY_FOR_SHIFT
+              and abs(s["shift"]) >= 1.0 and s["n_today"] >= 2):
             picks.append(s)  # early days, before z-scores exist
     return picks[:10]
 
