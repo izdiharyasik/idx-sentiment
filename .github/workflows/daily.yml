@@ -1,4 +1,4 @@
-name: Daily IDX sentiment
+name: Daily IDX sentiment + swing screen
 
 on:
   schedule:
@@ -33,6 +33,7 @@ jobs:
       - run: pip install -r requirements.txt pytest
 
       - name: Tests
+        id: tests
         run: python -m pytest -q
 
       - name: Run sentiment
@@ -50,7 +51,19 @@ jobs:
             python -m sentiment.run
           fi
 
+      - name: Swing screen
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        continue-on-error: true   # a Yahoo hiccup must not lose the sentiment results
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RISK_IDR: ${{ vars.RISK_IDR }}
+          MAX_POSITION_IDR: ${{ vars.MAX_POSITION_IDR }}
+          PAGE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/#swing
+        run: python -m swing.screen
+
       - name: Commit results
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: |
           git config user.name "sentiment-bot"
           git config user.email "sentiment-bot@users.noreply.github.com"

@@ -55,6 +55,9 @@
     <tbody id="rows"></tbody>
   </table>
 
+  <h2 id="swing">Swing screen <span class="sub" id="swmeta"></span></h2>
+  <div id="swrows" class="sub">No swing screen yet.</div>
+
   <h2>Does it work?</h2>
   <div class="card" id="valid">No validation run yet. It runs every Friday.</div>
 
@@ -139,6 +142,28 @@ fetch("latest.json", {cache: "no-store"}).then(r => r.json()).then(d => {
     `${f.ok ? "✓" : "✗"} ${esc(f.feed)} (${f.items})${f.error ? ` <span title="${esc(f.error)}">⚠</span>` : ""}`).join(" · ");
   document.getElementById("disc").textContent = d.disclaimer;
 }).catch(e => { document.getElementById("meta").textContent = "No data yet. Run the workflow once."; });
+
+const rp = x => x === null || x === undefined ? "–" : Math.round(x).toLocaleString("id-ID");
+fetch("swing.json", {cache: "no-store"}).then(r => r.json()).then(s => {
+  const c = s.counts, sc = s.scorecard || {};
+  document.getElementById("swmeta").textContent =
+    `${s.date} · ${c.universe} checked → ${c.leaders} leaders → ${c.vcp} VCPs → ${c.qualified} setups`;
+  const rows = s.rows.map(r => `<tr>
+      <td><b>${r.ticker}</b>${r.veto ? ' <span class="tag neg">veto</span>' : ""}</td>
+      <td>${esc(r.status)}</td>
+      <td class="num">${rp(r.close)}</td><td class="num pos"><b>${rp(r.trigger)}</b></td>
+      <td class="num neg">${rp(r.stop)}</td><td class="num">${rp(r.target)}</td>
+      <td class="num">${r.risk.toFixed(1)}%</td><td class="num">${r.lots}</td>
+      <td>${esc((r.news && r.news.text) || "")}${r.news && r.news.reasons && r.news.reasons.length ? `<div class="neg">${esc(r.news.reasons.join(", "))}</div>` : ""}</td></tr>`).join("");
+  const card = sc.closed ? `<p class="sub"><b>Scorecard:</b> ${sc.closed} closed · ${sc.win_rate}% hit target · avg ${fmt(sc.avg_r)}R
+      ${sc.vetoed && sc.vetoed.closed ? ` · clean ${fmt(sc.clean.avg_r)}R (${sc.clean.closed}) vs vetoed ${fmt(sc.vetoed.avg_r)}R (${sc.vetoed.closed})` : ""}</p>`
+    : `<p class="sub">No closed trades yet. The scorecard fills in as picks hit target or stop.</p>`;
+  document.getElementById("swrows").innerHTML = (rows ? `<table><thead><tr><th>Ticker</th><th>Status</th>
+      <th class="num">Close</th><th class="num">Trigger</th><th class="num">Stop</th><th class="num">Target</th>
+      <th class="num">Risk</th><th class="num">Lots</th><th>News</th></tr></thead><tbody>${rows}</tbody></table>`
+      : `<div class="card">No setups pass the rules today.</div>`) + card +
+    `<p class="sub">VCP rules from Swing Radar, IDX tick sizes, lots sized for Rp ${rp(s.risk_idr)} risk. Costs (0.15% buy, 0.25% sell) included in R. Not advice.</p>`;
+}).catch(() => {});
 
 document.getElementById("q").addEventListener("input", renderRows);
 document.querySelectorAll("th[data-k]").forEach(th => th.addEventListener("click", () => {

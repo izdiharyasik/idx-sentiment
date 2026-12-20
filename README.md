@@ -21,6 +21,7 @@ RSS feeds ──► collect ──► score (Claude) ──► aggregate ──�
 | `sentiment/validate.py` | Every Friday it checks whether the signal led returns. Entry is at the next open (no look-ahead), and returns are measured as excess over the IHSG. The output is the rank IC, its t-stat, and the returns after strong positive or negative readings. |
 | `sentiment/report.py` | Builds `latest.json` and the Telegram digest. |
 | `docs/index.html` | The daily page: market and sector cards, movers, a sortable ticker table (click a row for its headlines), the validation result and feed health. |
+| `swing/screen.py` | The IDX swing screen: VCP picks with a news veto, sent to Telegram. See below. |
 | `dashboard_client.py` | Drop it into any Streamlit dashboard: `get_sentiment("BBRI")`. |
 
 ## Set-up (about 10 minutes)
@@ -51,6 +52,20 @@ if s:
 ```
 
 Sentiment should be a **filter, not a trigger**. For example, skip a technical long setup when the ticker's shift is ≤ −1, or flag it for review when it's a mover. Don't buy just because news is positive: those headlines are usually already priced in.
+
+## Swing screen (Telegram picks)
+
+Right after the sentiment run, `swing/screen.py` runs the Swing Radar rules on IDX stocks and sends the picks to Telegram. Stockbit has no API, so you place the orders yourself.
+
+- **Universe:** `universe.csv` plus `swing/extra_universe.txt`, about 130 names. Each one must trade at Rp 200 or more and average at least Rp 5bn a day.
+- **Rules:** all 7 Stage-2 checks, beats the IHSG over 6 months, a valid VCP (vendored detector, MIT), close within −5% to +3% of the pivot, and a stop no wider than 8%.
+- **Levels** are rounded to IDX tick sizes. The trigger is the pivot + 0.1%, rounded up. The stop is the final contraction low − 1%, rounded down. The target is 2R.
+- **Size:** lots of 100 shares, so a stop-out costs about `RISK_IDR` (default Rp 100.000). Set the repo variables `RISK_IDR` and `MAX_POSITION_IDR` to change this.
+- **News veto:** a pick is marked ⚠️ when its news score is ≤ −0.75, its sentiment fell by 1 or more, or there's a negative rights issue or legal/governance headline. **Vetoed picks are still tracked**, so the scorecard shows whether the veto actually saves money: clean vs vetoed average R.
+- **Costs:** R multiples include 0.15% on the buy and 0.25% on the sell, roughly Stockbit's rates.
+- **Telegram message:** today's events, then "Orders for tomorrow" (buy-stop at the trigger, the stop, the target and the lots), then the picks skipped on news, then open positions.
+
+In Stockbit, place a buy at the trigger price only once it trades there, then set the stop right after the fill. A gap down can open below your stop, and ARB days can stop you from selling at all. Size for that.
 
 ## Reading the numbers
 

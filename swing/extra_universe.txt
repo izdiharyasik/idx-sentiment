@@ -1,0 +1,25 @@
+# Extra IDX names the swing screen checks on top of universe.csv.
+# Codes only, one or more per line. Bad or delisted codes are skipped
+# automatically. The liquidity filter (price >= Rp 200, 20-day traded value
+# >= Rp 5bn) removes anything too thin to trade.
+
+# Energy, coal, metals, oil & gas
+BREN PGEO ADMR ENRG DEWA BRMS PSAB ELSA RAJA ESSA INDY MBAP DSSA GEMS
+# Basic materials, paper, chemicals
+INKP TKIM AGII
+# Banks and finance
+BNGA BDMN PNBN NISP BTPS BJTM BJBR MEGA BBYB BFIN ADMF SRTG
+# Consumer and retail
+ACES ERAA MAPA MIDI ROTI ULTJ CMRY GOOD AUTO DRMA SMSM LPPF
+# Plantation
+SSMS BWPT SIMP TBLA
+# Media, telco, tech
+MNCN SCMA TBIG WIFI DCII MTDL BELI
+# Construction, cement, materials
+PTPP WIKA ADHI WTON AVIA
+# Transport and logistics
+SMDR TMAS ASSA BIRD
+# Property and industrial estates
+LPKR KIJA DMAS BEST SSIA APLN MKPI
+# Healthcare
+SILO PRDA
