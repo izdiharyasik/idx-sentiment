@@ -6,12 +6,11 @@ date,key,kind,score,n,rules
 2026-12-21,AMRT,ticker,0.0,1,1
 2026-12-21,ANTM,ticker,-0.345,11,1
 2026-12-21,ARTO,ticker,-1.0,1,1
-2026-12-21,ASII,ticker,-1.0,1,1
-2026-12-21,BBCA,ticker,0.585,13,1
+2026-12-21,BBCA,ticker,0.695,13,1
 2026-12-21,BBNI,ticker,0.738,3,1
-2026-12-21,BBRI,ticker,0.664,13,1
-2026-12-21,BBTN,ticker,-1.0,1,1
-2026-12-21,BMRI,ticker,0.592,16,1
+2026-12-21,BBRI,ticker,0.759,12,1
+2026-12-21,BBTN,ticker,-0.529,2,1
+2026-12-21,BMRI,ticker,0.534,17,1
 2026-12-21,BRIS,ticker,1.0,1,1
 2026-12-21,BRPT,ticker,-1.0,1,1
 2026-12-21,BSDE,ticker,-0.388,2,1
@@ -30,23 +29,23 @@ date,key,kind,score,n,rules
 2026-12-21,MEDC,ticker,-1.0,1,1
 2026-12-21,NCKL,ticker,-0.597,6,1
 2026-12-21,PANI,ticker,1.0,1,1
-2026-12-21,PGAS,ticker,0.7,3,1
+2026-12-21,PGAS,ticker,0.757,4,1
 2026-12-21,PTBA,ticker,1.0,2,1
 2026-12-21,PWON,ticker,-1.0,3,1
 2026-12-21,SMGR,ticker,0.0,1,1
 2026-12-21,SMRA,ticker,-1.0,3,1
 2026-12-21,TAPG,ticker,-0.09,6,1
-2026-12-21,TLKM,ticker,0.096,7,1
-2026-12-21,TPIA,ticker,0.0,2,1
+2026-12-21,TLKM,ticker,0.181,9,1
+2026-12-21,TPIA,ticker,0.0,3,1
 2026-12-21,UNTR,ticker,0.0,1,1
-2026-12-21,market,market,-0.108,271,1
-2026-12-21,sector:Banks,sector,-0.143,79,1
-2026-12-21,sector:Coal & Energy,sector,0.404,26,1
-2026-12-21,sector:Conglomerates,sector,-0.314,5,1
-2026-12-21,sector:Consumer,sector,0.429,5,1
-2026-12-21,sector:Infrastructure,sector,-0.515,8,1
-2026-12-21,sector:Metals & Nickel,sector,-0.467,24,1
-2026-12-21,sector:Plantation (CPO),sector,-0.109,15,1
-2026-12-21,sector:Property,sector,-0.718,35,1
+2026-12-21,market,market,-0.092,282,1
+2026-12-21,sector:Banks,sector,-0.164,83,1
+2026-12-21,sector:Coal & Energy,sector,0.344,29,1
+2026-12-21,sector:Conglomerates,sector,-0.192,5,1
+2026-12-21,sector:Consumer,sector,0.351,9,1
+2026-12-21,sector:Infrastructure,sector,-0.369,9,1
+2026-12-21,sector:Metals & Nickel,sector,-0.441,25,1
+2026-12-21,sector:Plantation (CPO),sector,-0.007,16,1
+2026-12-21,sector:Property,sector,-0.741,37,1
 2026-12-21,sector:Tech,sector,0.0,3,1
-2026-12-21,sector:Telco & Towers,sector,0.24,10,1
+2026-12-21,sector:Telco & Towers,sector,0.23,13,1

@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-20T23:45+00:00",
+ "counts": {
+  "universe": 130,
+  "liquid": 54,
+  "leaders": 1,
+  "vcp": 1,
+  "qualified": 0
+ },
+ "scorecard": {
+  "closed": 0
+ },
+ "rows": [],
+ "near_misses": [
+  {
+   "ticker": "AALI",
+   "close": 9425.0,
+   "high": 9525.0,
+   "low": 9400.0,
+   "trend": 7,
+   "rs_6m": 68.2,
+   "pivot": 9775.0,
+   "dist": -3.6,
+   "contractions": 2,
+   "base_weeks": 4.0,
+   "t1": 10.2,
+   "depth": 7.2,
+   "vol_dryup": 0.36,
+   "avg_value_bn": 13.1,
+   "breakout": false,
+   "trigger": 9800.0,
+   "stop": 8975.0,
+   "target": 11450.0,
+   "risk": 8.4,
+   "lots": 1,
+   "leader": true,
+   "valid_vcp": true,
+   "qualifies": false,
+   "why": "stop 8% away"
+  }
+ ],
+ "events": [],
+ "sentiment_status": "stale",
+ "risk_idr": 100000.0
+}
