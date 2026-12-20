@@ -1,0 +1,2395 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-20T23:30:04+00:00",
+  "scorer": "claude",
+  "usage": {
+    "input_tokens": 40733,
+    "output_tokens": 65328,
+    "calls": 11
+  },
+  "headlines_scored": 406,
+  "market": {
+    "key": "market",
+    "kind": "market",
+    "name": "market",
+    "sector": null,
+    "score": -0.108,
+    "baseline": 0.0,
+    "shift": -0.108,
+    "z": null,
+    "n_today": 271,
+    "n_window": 271,
+    "days_of_history": 0,
+    "label": "Neutral",
+    "headlines": [
+      {
+        "title": "MSCI Indonesia Terancam Standalone, Outflow Bisa 14 Miliar Dolar",
+        "source": "JournalArta",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEQ3UnAzaVUyN1RoZzQxMVk2NlhwNGZPWnRlUnQyLS1ldE5HNzVQLU1mblVBT3E4a08zVGhGcnAtcUlxUFJZNjJpMHpMUWxYakk3TU1ROGUydU1heVlmeXRnODFWeUV5U19vUDNiWFMzQUI0NGlab2dONjE1S0poU1dNVTNGZlItN1Q0?oc=5",
+        "published": "2026-12-19T23:39:25+00:00",
+        "score": -2,
+        "event": "flows",
+        "so_what": "Possible MSCI standalone status could trigger large foreign outflows from Indonesian equities."
+      },
+      {
+        "title": "IHSG Diramal Lesu Awali Pekan Ini",
+        "source": "CNN Indonesia",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM3J1MngwbEtzalN4eWlCQkd0OGpYVkdsOWVhSS1XM0JxY1NwNGNQa0cwX3JJcHA3bGxGdUtUR3puMTNwUDFOY2pRNXlsenNnYlN0RU9ydkxpZE1TMWhYbmlINWE3TVl4ZS1MR2tWODZuU0ZUd2dDaGU3VmFKQ09SYjRZYzhQeXZMT0ZPS09kRzJRdDJZYi1Gd3RINETSAaIBQVVfeXFMTXRHZDNJQndtXzlBNC1fMDBFTnJ3UmN6NXQyX2lwbmpLRWpHNkhVRzJOeWdFM3JkVXNOWnZKUHpkOHVuYmFGUk4zd2lNV3RFMndlN0lDT3RSeHB0VTFHQXVVTGJIZVFjWkRHT0FpMzNRYjZXUzhpSzBzYndPalFIUHdkRktCQ3VxWEsyZ2xPd3VYbHlOVkUwTTBuczNrUEdEWEhR?oc=5",
+        "published": "2026-12-20T23:20:56+00:00",
+        "score": -1,
+        "event": "macro",
+        "so_what": "Forecast of sluggish index opening suggests mild near-term market pressure."
+      },
+      {
+        "title": "FTSE Russell dan SdanP DJI Depak Saham HSC RI, Berlaku Mulai Hari Ini!",
+        "source": "CNBC Indonesia Market",
+        "url": "https://www.cnbcindonesia.com/market/20261220222040-17-795798/ftse-russell-dan-sp-dji-depak-saham-hsc-ri-berlaku-mulai-hari-ini",
+        "published": "2026-12-20T23:20:34+00:00",
+        "score": -1,
+        "event": "flows",
+        "so_what": "Removal of HSC stocks from FTSE and S&P indices likely triggers passive selling."
+      },
+      {
+        "title": "Modal Asing Berpotensi Mengalir ke Asia pada 2027, Saham Indonesia Ikut Dilirik?",
+        "source": "kontan.co.id",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZWY3Z0ZMaU1yVXNsU1lJWEZBSE8wM1Z0ZWhjclpMT2d6eWh5RGFJSWZjTDl5OXhVN2o2cmY1UV9rUzRuazRIc3ZpZ0ZyNWNESXN3YnR3cTUxckY4M051VF9NczBzQTctWFpHSW9EUDFGT1J0dXdCSGNqWk5nVjVyWDlXZ3ltOEx5a3RXd2ROdklKOTljVUNzS0NySTQybkZNRDZyQnBLNG1aR2FEcmR3dEJMVm9fd2doNlHSAawBQVVfeXFMT2JQdzk0Ul95akM3RHFkWFQxWnJ3R1B6T19oTTJ6cUJRanRHWkxCbUVjSHhKeFRrYzZoemtWUFdON1V0SWp4amNmS29wVW05dGNUWC1DUkdRZ3pJb0J6VXpOZzFTeHc3eDNCNVBPbnNxQjYzWHBlOWdYR0VqaUhYRURLNnVRNXhVc0FiMngyYWRCYTdhUy1VQ2REeDJxVlR4Q3Rqc25FcFg1MVFOeQ?oc=5",
+        "published": "2026-12-20T23:01:08+00:00",
+        "score": 1,
+        "event": "flows",
+        "so_what": "Possible foreign capital inflows to Asia in 2027 could lift Indonesian equities."
+      },
+      {
+        "title": "Bursa RI Menunggu Keajaiban Natal, Kabar AS-China Bikin Investor Cemas",
+        "source": "CNBC Indonesia",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc0tqMm9wQ3YtRksxNTZkLWZKdndRQnJuQ21wQ3JMM2xoVGdpeHoyblBLU196ZmtxelNaekplVlRRUHZaWXhlNVZqN2NKVGJnN2lmWl9XMWM3UGJtNkZienRlQjQ4dV95YVo2Tmd3TFdLXzhiQ3dlZDEyUHZqMU9Zd2Z0WG5kdDd2WGwzQW1pcmk3b0FsQlVzbXZ4aGJHbVJVTjhsdE5fNTF0N200OVhUcDdRWk5ydGZTVnBYQVV0ME9yZzJZM1ZLN3BhSV9uWVk?oc=5",
+        "published": "2026-12-20T22:49:43+00:00",
+        "score": -1,
+        "event": "macro",
+        "so_what": "US-China tensions and investor caution could pressure the IDX near term."
+      }
+    ]
+  },
+  "movers": [
+    "ADRO",
+    "HRUM",
+    "ITMG",
+    "MBMA",
+    "PTBA",
+    "PWON",
+    "SMRA"
+  ],
+  "sectors": [
+    {
+      "key": "sector:Property",
+      "kind": "sector",
+      "name": "Property",
+      "sector": null,
+      "score": -0.718,
+      "baseline": 0.0,
+      "shift": -0.718,
+      "z": null,
+      "n_today": 35,
+      "n_window": 35,
+      "days_of_history": 0,
+      "label": "Leaning negative",
+      "headlines": [
+        {
+          "title": "Suku Bunga Naik Tantang Saham Properti pada 2027",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwY3VuWTNkZk1mYnV2bDBqUDkwSkY0czdjVTNES3E5SnQzbXdUa0k2XzFMRmNqYldESkN6end4aTBvUW9QTmRxUWo1NFg1SmlkN0hRZmhQaFVtX01tQ2tjb0pR?oc=5",
+          "published": "2026-12-20T22:52:00+00:00",
+          "score": -1,
+          "event": "macro",
+          "so_what": "Higher rates in 2027 weigh on property valuations and developer demand."
+        },
+        {
+          "title": "BI Naikkan Suku Bunga Acuan Jadi 6,25 Persen",
+          "source": "Peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1memtEbXhlakxULV9Zd0FlazJpVU5JeTJFVUFvT1dHa2hwNWxrZ25vdFBHYjRNQ2Nra0d5ajB3SHBVSlNwZktHLWNYQTBtOUx4aHlqYzYwZWJrRTlnbjQ5NXRUeEtjNFQwbWQ4aVY2Z1ZYUQ?oc=5",
+          "published": "2026-12-20T17:09:00+00:00",
+          "score": -1,
+          "event": "macro",
+          "so_what": "Rate hike raises funding costs and weighs on property demand; mildly negative."
+        },
+        {
+          "title": "BI Naikkan Suku Bunga Acuan Jadi 6,25 Persen untuk Jaga Rupiah",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDVGd2lwelh4QzFyQnFkZ0dYVGlPTVNLS2s1Y3dPWlpZV1V3dkI4UjhKdHZmb0R6R3RWenBwcjRXa2Y3RTBNeDFSRl8xbFRpdXNKNjk1a2dIMm1CejhJQ2d3WXlpbWh4ZlZob1FFY2RJTnFfUWpVR201QktiMEVEMVFENFN1WS1RY2wxbjh5bw?oc=5",
+          "published": "2026-12-20T17:09:00+00:00",
+          "score": -1,
+          "event": "macro",
+          "so_what": "Rate hike to defend rupiah pressures credit growth and property; mildly negative."
+        },
+        {
+          "title": "Upaya Jaga Stabilitas Rupiah, BI Rate Naik 6,25%",
+          "source": "detikFinance",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYkREdHBib2VKREQwMl9URjlzRm90MDRSaG5IQUVEOGNfaHg0OXJteC15bEZIUk9xMUZ5ak9lUFMtRzlMcThyclNHRjBLemdtVEQ1ZDc3Q2lMbHBWa00wU2VpeEJQZXk5S0Z3czJrTGhiSVdmY2V0eTRaMkc4NkMwLWVPdlNLTWkyY3NoSkRWMGxFTjNXdUVCYkZnYUk3ZHlqbGF4d193ZDc?oc=5",
+          "published": "2026-12-20T17:00:00+00:00",
+          "score": -1,
+          "event": "macro",
+          "so_what": "BI rate hike to stabilize rupiah weighs on rate-sensitive banks and property."
+        },
+        {
+          "title": "BI-Rate ke 6,00%, Kenaikan Harga Rumah Seken Tertahan di Bawah Inflasi - Bisnis.com",
+          "source": "Ekonomi",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaXdPX1g4MW1kNlhVSzVMSENNVmk1NERIRjB1UTJfSHh6XzQ2TWlMQjJJZk9ZbUZfc2FMS1I4Q1dTWUNhRi1qLTVNbHZzekt2R1N4RkxBUUtzTXVQRzdQTFIyRUxGWndPUHQtUlhnQkVqTjdoZjJkVUhrTGx5VkdxUFFzaE8xeGVRTURPOGswQ0NPVW1PQTZnekthUjA5Qm5TTkQtUW1faDgzbmdIM0MtYkt0VVpxRW12UDRN?oc=5",
+          "published": "2026-12-20T15:20:05+00:00",
+          "score": -1,
+          "event": "macro",
+          "so_what": "Higher BI rate keeps used-home price growth constrained, weighing on property sentiment."
+        }
+      ]
+    },
+    {
+      "key": "sector:Infrastructure",
+      "kind": "sector",
+      "name": "Infrastructure",
+      "sector": null,
+      "score": -0.515,
+      "baseline": 0.0,
+      "shift": -0.515,
+      "z": null,
+      "n_today": 8,
+      "n_window": 8,
+      "days_of_history": 0,
+      "label": "Leaning negative",
+      "headlines": [
+        {
+          "title": "Cari Dana di Pasar Modal Kian Mahal, Laju Ekspansi Emiten Risiko Mandek",
+          "source": "Bisnis Indonesia Premium",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHFwN2xtNWhMTTFMWFZxYmJhMkpDXzIwSWUwZDBTbFZyZ1A4dGNBU2hXVFlhN2dFZjZZaVotSnNzQ1lydFlJdFJad3JZbWdZSVEzNTYyZmpNQVlTWnhCQWZSejlXVldYaDA3QkpWcnM3ZWNyTDNMSW1aQ3l5T0VDTEduWlNNNHZJSHBnNWhDOGFuU1E5b3gzaXNaQ0RQT0xWemtEUGl1VmY4d0ZZQkVJUjRsM1JrOFQ2QlJwVU9Wb0E?oc=5",
+          "published": "2026-12-20T15:05:18+00:00",
+          "score": -1,
+          "event": "macro",
+          "so_what": "Costlier capital markets funding slows expansion plans of listed issuers."
+        },
+        {
+          "title": "Libur Nataru 2026/2027, Tarif Tol Cimanggis-Cibitung Dipangkas",
+          "source": "Kontan TV",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhakJlaVg2b2pad0lWV2t3b24xNGlCOE1RNU9ScFVfTUJlSXdwMUVIZC1NdkNtb2xqT1hXVUxmMmVEVU5XYnFzbmJLdnBGV3dEblU4?oc=5",
+          "published": "2026-12-20T10:00:35+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Toll tariff cut on Cimanggis-Cibitung reduces Jasa Marga toll revenue."
+        },
+        {
+          "title": "Libur Nataru 2026/2027, Tarif Tol Cimanggis-Cibitung Dipangkas",
+          "source": "Kontan TV",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhakJlaVg2b2pad0lWV2t3b24xNGlCOE1RNU9ScFVfTUJlSXdwMUVIZC1NdkNtb2xqT1hXVUxmMmVEVU5XYnFzbmJLdnBGV3dEblU4?oc=5",
+          "published": "2026-12-20T10:00:35+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Toll tariff cut on Cimanggis-Cibitung reduces Jasa Marga toll revenue."
+        },
+        {
+          "title": "Wacana Kenaikan Harga BBM Subsidi Bakal Memukul Kinerja Emiten Transportasi",
+          "source": "KONTAN",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdFAzeWIzSXpzWHpUalBnVlExNTg1bE9WRmNHVDVyQ1RxVGtKZU9uTm0yY3dYYmEydkJTMHFWZ0l4X3prcEZ3NUlqY3Z3UTAxLXdRNlRmSHhpa2Fnay1jY0JkU0x4Q1JQTkJ5aEVlTGxwaFFFc25lM09TeWRtdFlHSl9yUmJRclhMZFZSUE5YZi16NmpWY3BQY2h2cFc4MFVKSFMyZHd5NDlrclRZUFE?oc=5",
+          "published": "2026-12-20T03:00:52+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Possible subsidized fuel hike would pressure transport operator margins."
+        },
+        {
+          "title": "Pelindo Atur Jadwal Kapal Jaga Kelancaran Arus Kontainer Selama Libur Nataru2026 - Bisnis.com",
+          "source": "Ekonomi",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlVsVGVuNXhiWFZCTk9UYVhsM2VHbWM3NHpKM1lJWVlPRjE4TnBJcmt2dEl4UUQ2anBUX2k1TkFJRzV5Z0pXa3BwX0ZjOHFJeUFKeHFSeFVJSUpfZ3ljT2NUQU1hRjc4SkJBa0JFZ0pWSGJwTVdLQUowX0FJS29zamIyUmRpcmc1Vk1rUnEtVElnbEtfLXJqRV9JUUhGSGk3cXB4UlNSS3lPZ2FYNjBjTUNPWUtzM3dObEJncjJtYURtd0ItdkVRcnpYUzg?oc=5",
+          "published": "2026-12-20T13:45:44+00:00",
+          "score": 0,
+          "event": "other",
+          "so_what": "Port scheduling for holiday cargo flows; operational news with no material price effect."
+        }
+      ]
+    },
+    {
+      "key": "sector:Metals & Nickel",
+      "kind": "sector",
+      "name": "Metals & Nickel",
+      "sector": null,
+      "score": -0.467,
+      "baseline": 0.0,
+      "shift": -0.467,
+      "z": null,
+      "n_today": 24,
+      "n_window": 24,
+      "days_of_history": 0,
+      "label": "Leaning negative",
+      "headlines": [
+        {
+          "title": "Royalti Nikel Naik dan Ubah Prospek Emiten pada 2027",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83T2xzbUFaZDlWYm5kVTdHWHB1MTJVVldWOTM2anFVMUxNTTEtN1hveXNqeTBENnNPRlcwNEpzVXdzUWNQRkliU1pzZ1hFWXBjOWhTU1ZEQzhNMEtJeXhNZDRqc2FVQW12RGc?oc=5",
+          "published": "2026-12-20T22:23:00+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties raise producer costs and weigh on 2027 margins."
+        },
+        {
+          "title": "Royalti Nikel Naik dan Ubah Prospek Emiten pada 2027",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83T2xzbUFaZDlWYm5kVTdHWHB1MTJVVldWOTM2anFVMUxNTTEtN1hveXNqeTBENnNPRlcwNEpzVXdzUWNQRkliU1pzZ1hFWXBjOWhTU1ZEQzhNMEtJeXhNZDRqc2FVQW12RGc?oc=5",
+          "published": "2026-12-20T22:23:00+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties raise producer costs and weigh on 2027 margins."
+        },
+        {
+          "title": "Intip Rekomendasi Saham Emiten Sektor Nikel Saat Royalti Naik Hingga 19%",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWYzVFdmWDBLSTF6UHVPTld2VXliTGw3V2VXV25EQkM3SGctWUw5ay00NFR2TXRESWFPYkxuQmwzZ284ZkhtLVgyeFB5Q3FzOXNDTHNuamF3YzczaHZYOHRyc1AxZVFTQTFid1duZjJkeWFjbnhiaGxOdVJwVUotTkRPODZYZHBQT3BKZGFEczkxRGg1VVAxOE5UbzlxdTN5QVppblNnWm5IRWfSAaMBQVVfeXFMTjlTMXZUSTdaLUhCVDNnYVN6d3NhSzRYcjJhOGQwajBEVFFpc3pkQW9adGVLeFZfUmpSOW1obWpRTHVuc0RiSTZUamxNUHdBYnhhWkZMZlk5elI1dThYUTZVeXhrVHA2bU9wUzZQUmlTU1dLTmVzVy02ZXlnRUlEOG9zaWpvemxzVFZPc2J6T1ppdzhNVnlvTjJhVmlPeDQwV3BMRQ?oc=5",
+          "published": "2026-12-20T22:15:27+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "A 19% royalty increase cuts nickel miners' margins and earnings prospects."
+        },
+        {
+          "title": "Intip Rekomendasi Saham Emiten Sektor Nikel Saat Royalti Naik Hingga 19%",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWYzVFdmWDBLSTF6UHVPTld2VXliTGw3V2VXV25EQkM3SGctWUw5ay00NFR2TXRESWFPYkxuQmwzZ284ZkhtLVgyeFB5Q3FzOXNDTHNuamF3YzczaHZYOHRyc1AxZVFTQTFid1duZjJkeWFjbnhiaGxOdVJwVUotTkRPODZYZHBQT3BKZGFEczkxRGg1VVAxOE5UbzlxdTN5QVppblNnWm5IRWfSAaMBQVVfeXFMTjlTMXZUSTdaLUhCVDNnYVN6d3NhSzRYcjJhOGQwajBEVFFpc3pkQW9adGVLeFZfUmpSOW1obWpRTHVuc0RiSTZUamxNUHdBYnhhWkZMZlk5elI1dThYUTZVeXhrVHA2bU9wUzZQUmlTU1dLTmVzVy02ZXlnRUlEOG9zaWpvemxzVFZPc2J6T1ppdzhNVnlvTjJhVmlPeDQwV3BMRQ?oc=5",
+          "published": "2026-12-20T22:15:27+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "A 19% royalty increase cuts nickel miners' margins and earnings prospects."
+        },
+        {
+          "title": "Royalti Nikel Naik hingga 19%, Analis Sebut Prospek Emiten Membaik pada 2027",
+          "source": "Inforiau",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkhzaGVvU29vOThOOEpZWmJjcXRQTWJnejUtdzdFRnpyX19DS3F3S0NiUTNLbk5yNThtT2lvRDBsc0R5Q2dnTzY4ZDM0ZHItU3E5MU5nNU1ZUUF6SFhqN1hHWndjV3JXOE10bVJURG5QNjlkTGRGdHI1VWxkZ0wyNTYzT3IyeU1RTXVIaXBpRnBSRDNJNHdLeVl5MjdtQ2JibHVveDJPZw?oc=5",
+          "published": "2026-12-20T19:32:02+00:00",
+          "score": 1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties are a cost headwind, but analysts see improved 2027 outlook."
+        }
+      ]
+    },
+    {
+      "key": "sector:Consumer",
+      "kind": "sector",
+      "name": "Consumer",
+      "sector": null,
+      "score": 0.429,
+      "baseline": 0.0,
+      "shift": 0.429,
+      "z": null,
+      "n_today": 5,
+      "n_window": 5,
+      "days_of_history": 0,
+      "label": "Leaning positive",
+      "headlines": [
+        {
+          "title": "Pemerintah Siapkan Program Penguatan Kelas Menengah yang Masuk Desil 5-8",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUzdJTEx2TnBZcEplamtwZ25hUXhlS3lYMWpaZlJIM2dlNk9mZnRIX3p3YS04TkswUElleEVRRTRHMmQ5dURSMVpkY2xEY2pZN2toQm5KME5Eak5ndEd6aHNDc3JPRmVvdzBPZ2MwaEROVnVCZDVSOUh5R1R2RGlXWmFfOU9QYWN4R3VnQ0NZdk9FdVRGY0ZqRzZqQlJneVVGWGZ4eWhMRWpIekXSAaQBQVVfeXFMUHJldVFOaXhsRFR4R1lGWlNna2tjV3REREI5RDUyajlMcFFhQUpOUkRoa3RFMmhaODlyV1J1MmlQaS1RX3RNS3dJQXEtWTh5d2U0OFRaSndCUTI0LVlmZjB0ZXE1cTFLV19KbGFfY3QwZDIxSkNJSE12dWRtNmktR2J1MzQ5YnQ2R2NnRlh2MmtFVG9BR0IyVFJkdFZNMGdtZ2VWSlQ?oc=5",
+          "published": "2026-12-20T08:19:56+00:00",
+          "score": 1,
+          "event": "macro",
+          "so_what": "Middle-class support program may lift consumer spending over time."
+        },
+        {
+          "title": "RI-AS Sepakati Batas Tarif Tambahan Impor Produk RI 18% - Bisnis.com",
+          "source": "Ekonomi",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFMxSzB6azFPUEZYamRuazlMVVlaVkdFYU9GcVVFeFhiYW44NUdybTlLQm9GNnB4c24way13Q00yMDJoc2NtanVmMmNOd0tEN3ZtZUoyb3FPUGk3aEh0SXJVbTZhQ2dIVW0taDBabURzTTNWVUlIdDZtRWxQT1FEX3RnaFJSNzRzcVcwNnlTLXFkS2ZzWVdYZVBhM0lScEFneElORFRkaHZGUQ?oc=5",
+          "published": "2026-12-20T06:30:00+00:00",
+          "score": 1,
+          "event": "macro",
+          "so_what": "Agreed US tariff cap on Indonesian imports lowers export headwinds, mildly supportive for the market."
+        },
+        {
+          "title": "Emiten Hapsoro RATU Bakal Private Placement, Potensi Dilusi Capai 9,09%",
+          "source": "Fenesia Media Digital",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnRfWjlwYWlhTS14RWVac3hfSnI2MV9oRk5KRTFiTFRUMHI2VTZScWdJZldaNkRxSTdGT1hUZTNsVjNhWkF1MVNZampIRTJBWUY4NmxVNGdWaUh5TzZlbGRCaXFkSXJwVG0wT3dSQjZ4bWFXQWE5SzNNQjVSQXg5OUZ1bjRBeTFCanFUS3FDVklKTHfSAZgBQVVfeXFMUHd5N2xyNENxcVNwYjljYVlydUxZSnhndS1fY3JsMlozX1N0bmR4STBHMU5acUNZb295TTVTYjloWEZLY1pPNFJNUGpiM3dGNmt3YW0xMVlJZnRTRTJjOHZ6MUVNTFNPbXZiMFczb204VkdLWEFHZk5HWmgzTVFDT1F2STd4SWRkaXZoaC10Zk1pajZqUUdnOGU?oc=5",
+          "published": "2026-12-20T16:14:43+00:00",
+          "score": 0,
+          "event": "corporate_action_other",
+          "so_what": "RATU private placement implies dilution; RATU is not on coverage list, so IDX impact is limited."
+        },
+        {
+          "title": "Kisah Jatuhnya Raja Ritel RI yang 'Menyerah' pada Keluarga Riady",
+          "source": "CNBC Indonesia Market",
+          "url": "https://www.cnbcindonesia.com/market/20261220170638-17-795764/kisah-jatuhnya-raja-ritel-ri-yang-menyerah-pada-keluarga-riady",
+          "published": "2026-12-20T14:20:43+00:00",
+          "score": 0,
+          "event": "other",
+          "so_what": "Retail sector history story with no new earnings or corporate catalyst."
+        },
+        {
+          "title": "Kisah Jatuhnya Raja Ritel RI yang 'Menyerah' pada Keluarga Riady",
+          "source": "CNBC Indonesia Market",
+          "url": "https://www.cnbcindonesia.com/market/20261220170638-17-795764/kisah-jatuhnya-raja-ritel-ri-yang-menyerah-pada-keluarga-riady",
+          "published": "2026-12-20T14:20:43+00:00",
+          "score": 0,
+          "event": "other",
+          "so_what": "Retail sector history story with no new earnings or corporate catalyst."
+        }
+      ]
+    },
+    {
+      "key": "sector:Coal & Energy",
+      "kind": "sector",
+      "name": "Coal & Energy",
+      "sector": null,
+      "score": 0.404,
+      "baseline": 0.0,
+      "shift": 0.404,
+      "z": null,
+      "n_today": 26,
+      "n_window": 26,
+      "days_of_history": 0,
+      "label": "Leaning positive",
+      "headlines": [
+        {
+          "title": "Harga Batu Bara Acuan Tembus US$136,48 per Ton, Tertinggi dalam 3 Tahun",
+          "source": "ValoraNews.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGZ0TXl3S2JVRi0tZGlIbE5nbVRESkNoMTVKUjVlM2FVaHNmZjJteVlnVGJsejdWVUxYMm9OVy12S1pJY19JNW9qS0JVbXBMWXBzSXQ2aWtOZ2d3SDhjSFNXRElUQjNGMFNhNE5GUEpnYU91c2ZRVk1jWlAxRXNEOFFrWEhrckhqUFQ4VGVKLXFFa2JPcHVqakMwNV9QcjJDdHZWVEpQR0lrM2Fs?oc=5",
+          "published": "2026-12-20T20:00:00+00:00",
+          "score": 2,
+          "event": "commodity_price",
+          "so_what": "Coal benchmark at three-year high lifts producer earnings and share prices."
+        },
+        {
+          "title": "PGN (PGAS) Bidik Pertumbuhan 2027, Mini LNG Jadi Senjata Baru Ekspansi",
+          "source": "Bisnis Indonesia Premium",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUWdFcnNfaGZPUnhlcmE5QTlNUXowWFYxZ2FNLXBBcjloejUxdHZPOVp4dVluUXEtXzJvS0o1cVpuRWN2SGlyeHFaQjhUd1lzUzFTQ3hocEttRmRaTHJNM3ZfdUx2QXpmVGVMaE93OFlFZXdKSUpaRmpPaXdxQkp2YUF0ajFzOUpubWpROUxfSVN4REFweE1pNnRXWFVaUlhpamNZT0ktSFdydFNVbExMWlQ0UktYdmVKNGwtRw?oc=5",
+          "published": "2026-12-20T23:25:40+00:00",
+          "score": 1,
+          "event": "guidance",
+          "so_what": "Growth targets and mini LNG expansion could support PGAS earnings outlook over time."
+        },
+        {
+          "title": "PGN (PGAS) Bidik Pertumbuhan 2027, Mini LNG Jadi Senjata Baru Ekspansi",
+          "source": "Bisnis Indonesia Premium",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUWdFcnNfaGZPUnhlcmE5QTlNUXowWFYxZ2FNLXBBcjloejUxdHZPOVp4dVluUXEtXzJvS0o1cVpuRWN2SGlyeHFaQjhUd1lzUzFTQ3hocEttRmRaTHJNM3ZfdUx2QXpmVGVMaE93OFlFZXdKSUpaRmpPaXdxQkp2YUF0ajFzOUpubWpROUxfSVN4REFweE1pNnRXWFVaUlhpamNZT0ktSFdydFNVbExMWlQ0UktYdmVKNGwtRw?oc=5",
+          "published": "2026-12-20T23:25:40+00:00",
+          "score": 1,
+          "event": "guidance",
+          "so_what": "Growth targets and mini LNG expansion could support PGAS earnings outlook over time."
+        },
+        {
+          "title": "FTSE Coret MEDC dan BRPT dari Dua Indeks Global, Berlaku 21 Desember 2026",
+          "source": "Ajaib",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHZSYkxTNDU5LWN0eTFuWm9BME5feFJvSkREaG1yRVJpZklHSUtqM2wxQW5jUkhvMUo2SmlEV282bkw5dU1WTnFoTVgyNDlUby1UMkU2S29kdG1MUTQxVFQ5MnBsWS1uVEI3NDNhREhCbS15R1dheTlkMkJoQ3VwUHhUWExXUTlVdVA0OWdvNEQ4QUJrVVl3dEFWYUg2cDI2c0xmQ0pxR29PZG8?oc=5",
+          "published": "2026-12-20T21:32:55+00:00",
+          "score": -1,
+          "event": "flows",
+          "so_what": "Removal from FTSE global indices likely triggers passive fund selling in MEDC and BRPT."
+        },
+        {
+          "title": "Harga Batu Bara Acuan Tembus US$136,48 per Ton, Tertinggi dalam 3 Tahun",
+          "source": "ValoraNews.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGZ0TXl3S2JVRi0tZGlIbE5nbVRESkNoMTVKUjVlM2FVaHNmZjJteVlnVGJsejdWVUxYMm9OVy12S1pJY19JNW9qS0JVbXBMWXBzSXQ2aWtOZ2d3SDhjSFNXRElUQjNGMFNhNE5GUEpnYU91c2ZRVk1jWlAxRXNEOFFrWEhrckhqUFQ4VGVKLXFFa2JPcHVqakMwNV9QcjJDdHZWVEpQR0lrM2Fs?oc=5",
+          "published": "2026-12-20T20:00:00+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Coal benchmark at three-year high lifts producer earnings and share prices."
+        }
+      ]
+    },
+    {
+      "key": "sector:Conglomerates",
+      "kind": "sector",
+      "name": "Conglomerates",
+      "sector": null,
+      "score": -0.314,
+      "baseline": 0.0,
+      "shift": -0.314,
+      "z": null,
+      "n_today": 5,
+      "n_window": 5,
+      "days_of_history": 0,
+      "label": "Leaning negative",
+      "headlines": [
+        {
+          "title": "FTSE Coret MEDC dan BRPT dari Dua Indeks Global, Berlaku 21 Desember 2026",
+          "source": "Ajaib",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHZSYkxTNDU5LWN0eTFuWm9BME5feFJvSkREaG1yRVJpZklHSUtqM2wxQW5jUkhvMUo2SmlEV282bkw5dU1WTnFoTVgyNDlUby1UMkU2S29kdG1MUTQxVFQ5MnBsWS1uVEI3NDNhREhCbS15R1dheTlkMkJoQ3VwUHhUWExXUTlVdVA0OWdvNEQ4QUJrVVl3dEFWYUg2cDI2c0xmQ0pxR29PZG8?oc=5",
+          "published": "2026-12-20T21:32:55+00:00",
+          "score": -1,
+          "event": "flows",
+          "so_what": "Removal from FTSE global indices likely triggers passive fund selling in MEDC and BRPT."
+        },
+        {
+          "title": "MSCI Indonesia Terancam Standalone, Outflow Bisa 14 Miliar Dolar",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEQ3UnAzaVUyN1RoZzQxMVk2NlhwNGZPWnRlUnQyLS1ldE5HNzVQLU1mblVBT3E4a08zVGhGcnAtcUlxUFJZNjJpMHpMUWxYakk3TU1ROGUydU1heVlmeXRnODFWeUV5U19vUDNiWFMzQUI0NGlab2dONjE1S0poU1dNVTNGZlItN1Q0?oc=5",
+          "published": "2026-12-19T23:39:25+00:00",
+          "score": -1,
+          "event": "flows",
+          "so_what": "Possible MSCI standalone status could trigger large foreign outflows from Indonesian equities."
+        },
+        {
+          "title": "IHSG Cenderung Lanjutkan Technical Rebound Menuju 5.205, Tiga Saham Pilihan TLKM hingga TPIA",
+          "source": "InvestorTrust",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUi1LRm4zUnQ0cVh6SVJYczE0RTlkcEg4aUdOZlVYX2ktdFdMMktIV0kxanlraWY0b3p6NEpVblBza2Ewamk1NjJ5T2hRSFNBRGljWXJuZllia09nRk9DVXBleW90X3ItNmQ0cjdud0NHS1liYVlScU14T3J3VWluVU9ucVZVVkJ2OXZ4dXUxR1ZSdWRNY2xEMDdTa2NCRDhVcktZTFhRdTBtNi1qQU5JMDRfM2JPcXo5amtaTU4xYTUwdWNNTzM2cw?oc=5",
+          "published": "2026-12-20T23:18:00+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "Technical rebound target and stock picks carry no new fundamental catalyst."
+        },
+        {
+          "title": "IHSG Berpeluang Rebound ke 5.273, Simak Rekomendasi Saham TLKM, BMRI dan TPIA",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYnRjUEFuRzhwOUE5OUhnWnhiaXF5TC1QLXdCUnJ2NG4xQ0xCaWh3d29SdUlDUUlBZWR0TnFhZ2VnRkN2LVdRX3duN0dzNEg4YlpJNy03OGxJTEhpX3FYZWVZcUxQRHRDLWNNemtVRWhmdm43MXBWdGR2OC0ya3VQZGFDN0NCNy1VYjNTTTNnZlRLVHh2WGQ5dlVqN01yNzVoY0lFYlNTSkllYmhLX2dN0gGnAUFVX3lxTE1ucFJFaW93aWpuUHZlV1g3czQySk9ISnladGNMd1lwVTZBb3hINXJfOGVreXphUEZlOXl5YjZHSmtFYzRHVGhESTg5YW1Wdkg3QzhsR0tIWXJRYkFmczVkT2VVSUtFY0JLRTFsRkVTeVpjVWZMb3N0cTZsbWJoSVpMTVFYYmZPMUxIU2FFSnJweWwxRVhINGRSYk1GQkxYYzR1NjFwclJ3?oc=5",
+          "published": "2026-12-20T23:11:11+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "Technical rebound forecast and stock picks with no new company news."
+        },
+        {
+          "title": "BBCA Melonjak 6,70 Persen Saat UNTR Terkoreksi di BEI",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13UW9rNlpBM082R25ZQy02RmlRdGZ2VkhNSGJtLWJiZjF6X3ExRzRYWDRqVS11OHhhZ3h1dzcyQmV1TEI1eElxVnlPaDR4aWNjRldyY0RJMzRYWllKNVVRVHAxak1yeUIzVlE?oc=5",
+          "published": "2026-12-20T21:26:00+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "Price moves reported without a cause; do not chase."
+        }
+      ]
+    },
+    {
+      "key": "sector:Telco & Towers",
+      "kind": "sector",
+      "name": "Telco & Towers",
+      "sector": null,
+      "score": 0.24,
+      "baseline": 0.0,
+      "shift": 0.24,
+      "z": null,
+      "n_today": 10,
+      "n_window": 10,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Cek Rekomendasi Saham Emiten Telekomunikasi Hadapi Lonjakan Trafik Nataru 2026/2027",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMFNhZDRrNUZvRDVib1RTUklLVHhyTkxueU4wWkxhSmprTnBOZ19jUFA4NFBITUwyQVRlNHU1bnFBT1JFTzltU2lHTVVDNF94NVJvUWlwNThHYllMbXJ3d1hlOWxhQm1DZ1JQaTYzeU04M1RmdlV1aEtEUXhIcjg4QmplZE5Qb1lMVDNvNnRRYlpoc1dqUnRqOTAtdEhDVTZDdmtSZEF6YnZwSi1TWkcxYjhoRUY1Uk96NFHSAbIBQVVfeXFMT3B2d092RnFTVGNhTWg3eDYzVHM0OTBFLTFkTnVFSVJxZ0xOVXZRVFF4bG0wRDRTekhoWDhib2RVRm9kR09qNHZMLVRDY2tSeVlNMkswUlQ2TnJpOUM2eHpCSXNjSnFSLWhmY284ZnNZOWJTcno4Tm9jdzNXNnhtTXpnYm9aaDRBbm5BYVdVU0lTd0cyQmpEWWtTQW5famN4NVZLNXNWZ09seVlNa2l2SU9Vdw?oc=5",
+          "published": "2026-12-20T22:40:02+00:00",
+          "score": 1,
+          "event": "other",
+          "so_what": "Holiday traffic surge may lift telco data usage and near-term revenue."
+        },
+        {
+          "title": "Investor Asing Borong Saham BBCA dan TLKM di Tengah Aksi Jual",
+          "source": "rayatimes.id",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNThhbzNidUlRQURTNF92QzNrYXVDUU5fQS1EVVc3eHZNd2hqSjEyMUN5dVRHTE55dGtTVnNOLUhRdTh5U0h3QlpCdjU0aVFRUXY4VktwSlZwcjlrRlFWMEJzVWpoemg5LTdVVUV5UVBFTnhFSFZiRzRFNVBNb2dPb0hZOWl6MGxGMWdaZ3gxcFlpM0Q0?oc=5",
+          "published": "2026-12-20T21:08:23+00:00",
+          "score": 1,
+          "event": "flows",
+          "so_what": "Foreign buying of BBCA and TLKM amid selling supports these large caps short term."
+        },
+        {
+          "title": "MSCI Indonesia Terancam Standalone, Outflow Bisa 14 Miliar Dolar",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEQ3UnAzaVUyN1RoZzQxMVk2NlhwNGZPWnRlUnQyLS1ldE5HNzVQLU1mblVBT3E4a08zVGhGcnAtcUlxUFJZNjJpMHpMUWxYakk3TU1ROGUydU1heVlmeXRnODFWeUV5U19vUDNiWFMzQUI0NGlab2dONjE1S0poU1dNVTNGZlItN1Q0?oc=5",
+          "published": "2026-12-19T23:39:25+00:00",
+          "score": -1,
+          "event": "flows",
+          "so_what": "Possible MSCI standalone status could trigger large foreign outflows from Indonesian equities."
+        },
+        {
+          "title": "IHSG Cenderung Lanjutkan Technical Rebound Menuju 5.205, Tiga Saham Pilihan TLKM hingga TPIA",
+          "source": "InvestorTrust",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUi1LRm4zUnQ0cVh6SVJYczE0RTlkcEg4aUdOZlVYX2ktdFdMMktIV0kxanlraWY0b3p6NEpVblBza2Ewamk1NjJ5T2hRSFNBRGljWXJuZllia09nRk9DVXBleW90X3ItNmQ0cjdud0NHS1liYVlScU14T3J3VWluVU9ucVZVVkJ2OXZ4dXUxR1ZSdWRNY2xEMDdTa2NCRDhVcktZTFhRdTBtNi1qQU5JMDRfM2JPcXo5amtaTU4xYTUwdWNNTzM2cw?oc=5",
+          "published": "2026-12-20T23:18:00+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "Technical rebound target and stock picks carry no new fundamental catalyst."
+        },
+        {
+          "title": "IHSG Berpeluang Rebound ke 5.273, Simak Rekomendasi Saham TLKM, BMRI dan TPIA",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYnRjUEFuRzhwOUE5OUhnWnhiaXF5TC1QLXdCUnJ2NG4xQ0xCaWh3d29SdUlDUUlBZWR0TnFhZ2VnRkN2LVdRX3duN0dzNEg4YlpJNy03OGxJTEhpX3FYZWVZcUxQRHRDLWNNemtVRWhmdm43MXBWdGR2OC0ya3VQZGFDN0NCNy1VYjNTTTNnZlRLVHh2WGQ5dlVqN01yNzVoY0lFYlNTSkllYmhLX2dN0gGnAUFVX3lxTE1ucFJFaW93aWpuUHZlV1g3czQySk9ISnladGNMd1lwVTZBb3hINXJfOGVreXphUEZlOXl5YjZHSmtFYzRHVGhESTg5YW1Wdkg3QzhsR0tIWXJRYkFmczVkT2VVSUtFY0JLRTFsRkVTeVpjVWZMb3N0cTZsbWJoSVpMTVFYYmZPMUxIU2FFSnJweWwxRVhINGRSYk1GQkxYYzR1NjFwclJ3?oc=5",
+          "published": "2026-12-20T23:11:11+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "Technical rebound forecast and stock picks with no new company news."
+        }
+      ]
+    },
+    {
+      "key": "sector:Banks",
+      "kind": "sector",
+      "name": "Banks",
+      "sector": null,
+      "score": -0.143,
+      "baseline": 0.0,
+      "shift": -0.143,
+      "z": null,
+      "n_today": 79,
+      "n_window": 79,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Bank Mandiri dan BRI Tingkatkan Dividen Interim 2026",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMlctd3J3eGJhNll6ZEVmUzZRUFItMXNWRmZ1UVhoR3E2bmdYanJkOHZzV3FtcTdpdTRBYVhXMHFoWU56aHhib3duVjlWVkdRUlAyRWE1MUxRR2w2dW8tRThIdVRUSVpnYW50NHJzNUNjRzkwQTV6d0pGNzNvSWYtTFBPTQ?oc=5",
+          "published": "2026-12-20T11:46:29+00:00",
+          "score": 2,
+          "event": "dividend",
+          "so_what": "Raised interim dividends for BBRI and BMRI are clearly positive for shareholder returns."
+        },
+        {
+          "title": "Kinerja Solid, BBRI dan BMRI Pertebal Dividen Interim",
+          "source": "investor.id",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHVOaC1PcmtBbVNwdFBpNVY5X3lZUEkzUFJKZlJKb0FWRzF6MmpwRGxKUE9kX0VwcG1Kd18wWmEtZm5jcTdRT0lDY2MwY2JJMnl4R0FFdHNvTnRUWk9ObFE3c0ZSWFBSRFoydzRPTHNXcl9QT25ndFRrd2s3OFBxa0poVEJJWWhKdldUcmtFMkI?oc=5",
+          "published": "2026-12-20T11:43:00+00:00",
+          "score": 2,
+          "event": "dividend",
+          "so_what": "Solid results and higher interim dividends support BBRI and BMRI share prices."
+        },
+        {
+          "title": "​8 Saham Cum Dividen Akhir Desember 2026, Ada BBRI dan BMRI, Yield Tembus 11,4%",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjVPdXRmaWwzRHNRSXllNzRHMVF6WnhtMk5IbHpfUWFhS2pSaEpPZHVxYlV6eEVwV0dqT21ES25WdXd2MnVTbHdpbGdQX01xRTNOSjlRclRJVms4U3hNbnNtbEVzaWxQTUJWMnNTSUVTT3RxWGg3RVhvekFCZ0dMU0owWVR0WkdHVG0yTGJBSVBuWXdFdVBQNjNQOS1XelJKTk9KMXhLbFdqMlNqUjI00gGnAUFVX3lxTFA2QllKNmZnbFptRVJzMVluX0xtbG01Z1VTb0R0Vk83LTNoTnVlaXF1dFBiT1phTTJLRGxHY3c3TktubWl0czhGTWZqWWxCdEdaS05VUGhTNXAyenltNkpmTTJpeFRQNUktYng4VWZ3c1RoVjZtZG9WWl9IRjItYmpxRnVxd1cyZmtnSzFrbXBiQ3Zub1B5TVRaN1JUV2pUaHJfcmI2dTJZ?oc=5",
+          "published": "2026-12-20T22:00:46+00:00",
+          "score": 1,
+          "event": "dividend",
+          "so_what": "Strong year-end cum-dividend yields attract dividend buyers to BBRI and BMRI."
+        },
+        {
+          "title": "​8 Saham Cum Dividen Akhir Desember 2026, Ada BBRI dan BMRI, Yield Tembus 11,4%",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjVPdXRmaWwzRHNRSXllNzRHMVF6WnhtMk5IbHpfUWFhS2pSaEpPZHVxYlV6eEVwV0dqT21ES25WdXd2MnVTbHdpbGdQX01xRTNOSjlRclRJVms4U3hNbnNtbEVzaWxQTUJWMnNTSUVTT3RxWGg3RVhvekFCZ0dMU0owWVR0WkdHVG0yTGJBSVBuWXdFdVBQNjNQOS1XelJKTk9KMXhLbFdqMlNqUjI00gGnAUFVX3lxTFA2QllKNmZnbFptRVJzMVluX0xtbG01Z1VTb0R0Vk83LTNoTnVlaXF1dFBiT1phTTJLRGxHY3c3TktubWl0czhGTWZqWWxCdEdaS05VUGhTNXAyenltNkpmTTJpeFRQNUktYng4VWZ3c1RoVjZtZG9WWl9IRjItYmpxRnVxd1cyZmtnSzFrbXBiQ3Zub1B5TVRaN1JUV2pUaHJfcmI2dTJZ?oc=5",
+          "published": "2026-12-20T22:00:46+00:00",
+          "score": 1,
+          "event": "dividend",
+          "so_what": "Strong year-end cum-dividend yields attract dividend buyers to BBRI and BMRI."
+        },
+        {
+          "title": "Investor Asing Borong Saham BBCA dan TLKM di Tengah Aksi Jual",
+          "source": "rayatimes.id",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNThhbzNidUlRQURTNF92QzNrYXVDUU5fQS1EVVc3eHZNd2hqSjEyMUN5dVRHTE55dGtTVnNOLUhRdTh5U0h3QlpCdjU0aVFRUXY4VktwSlZwcjlrRlFWMEJzVWpoemg5LTdVVUV5UVBFTnhFSFZiRzRFNVBNb2dPb0hZOWl6MGxGMWdaZ3gxcFlpM0Q0?oc=5",
+          "published": "2026-12-20T21:08:23+00:00",
+          "score": 1,
+          "event": "flows",
+          "so_what": "Foreign buying of BBCA and TLKM amid selling supports these large caps short term."
+        }
+      ]
+    },
+    {
+      "key": "sector:Plantation (CPO)",
+      "kind": "sector",
+      "name": "Plantation (CPO)",
+      "sector": null,
+      "score": -0.109,
+      "baseline": 0.0,
+      "shift": -0.109,
+      "z": null,
+      "n_today": 15,
+      "n_window": 15,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Ekspor Sawit RI Anjlok 34,80 Persen di Oktober 2026, InI Penjelasan GAPKI",
+          "source": "agrofarm.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZXVVl2UnliUUJldy1kTXR2WV9ZTlNNLXJJdVZFNk1IYnRGbjBJeXZIUmlWMW9CMHFuYWd1UDNla0ZPcm9wMXlma1hoMkFuMWp0dWM3OTA1WkMxa0haeURtbUctcG1kc1JxdjhxLWh0YlZvYmdLRk8zTWlJaDZra0puU3FtTVdVQzlPd3Q4dE1Ianl1d181dU04RGl4OUg4SjNPQThfTlRYUQ?oc=5",
+          "published": "2026-12-20T10:43:30+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "A 34.8% drop in palm exports signals weaker CPO demand and pressure on plantation earnings."
+        },
+        {
+          "title": "Ekspor Sawit RI Anjlok 34,80 Persen di Oktober 2026, InI Penjelasan GAPKI",
+          "source": "agrofarm.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZXVVl2UnliUUJldy1kTXR2WV9ZTlNNLXJJdVZFNk1IYnRGbjBJeXZIUmlWMW9CMHFuYWd1UDNla0ZPcm9wMXlma1hoMkFuMWp0dWM3OTA1WkMxa0haeURtbUctcG1kc1JxdjhxLWh0YlZvYmdLRk8zTWlJaDZra0puU3FtTVdVQzlPd3Q4dE1Ianl1d181dU04RGl4OUg4SjNPQThfTlRYUQ?oc=5",
+          "published": "2026-12-20T10:43:30+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "A 34.8% drop in palm exports signals weaker CPO demand and pressure on plantation earnings."
+        },
+        {
+          "title": "IEU-CEPA Berlaku 1 Januari, Hambatan Dagang Masih Menghantui",
+          "source": "Kontan TV",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mU21DU1lPRHU4a05aQUJWSW1zUDBlT2ZWRXR6aWZKYkRCY2NZOFJyYmF4bE0xQ282WHhFRnlvY1ZTSDhxT2pkS0hDeTczR2pZNDRz?oc=5",
+          "published": "2026-12-20T09:30:24+00:00",
+          "score": 1,
+          "event": "regulation",
+          "so_what": "IEU-CEPA tariff cuts help palm oil exports, though some trade barriers remain."
+        },
+        {
+          "title": "Harga TBS Sawit Babel Periode 16–31 Desember 2026 Turun Menjadi Rp3.401/Kg, Berikut Daftar Harganya - https://jambiekspres.disway.id/",
+          "source": "Jambi Ekspres",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNzlIYXNUZDhLTW5VVVk3WWg0OS1nVVlKUVJJNlJXelhHeHdxV1lVUEFlWnlRZG9UVXoyZVo1X0Roa0k4U3M0cmpTamt0XzhDd2w4TUFhQVhaU1FnN3RFdVBuNjVnelp2aDZlOG4wcFdxdGN3LVNZcTQtRmxXTnNWb1dHZkN3RkU5bGg0em5mS0RaSjJWUFEyY3hnMU5MSEp4TUFiQi1tTktaM3RBbXdZQ3FaTFpJMUlMcE1yVjlCTnJvOFdTQUZSMnpsS1JFWktyc1hTSV81SWFEUzY0S0E5cHdfX05SUdIB0wFBVV95cUxQbW5HYjdGeUlHNUJyRm1ONndhaHFHRlBmRlQ4MURtYm9DUkwyVW14cW1iVkZRMHNTTjRkRFBldktTX1NYREZUS29TSzdwS3pad0J1WlBWY2xlWU9JSW1pRmliY2pUVVN5RDdZQjNnbzgxRHB3c0FHMmJVWVpSQXk3N3F5cVFuRnhONjB3TlRKUFVNWDVIZGZyc0R0RGpmNzZQNkFQN0otVl8zdVBFRzFHWThrY0NMaEt5dlp4ejNZazB3YjNySERCaXBJNHd4LUdIaHJn?oc=5",
+          "published": "2026-12-20T07:53:00+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "Lower fresh palm fruit prices in Sumatra trim planters' revenue outlook."
+        },
+        {
+          "title": "Harga TBS Sawit Babel Periode 16–31 Desember 2026 Turun Menjadi Rp3.401/Kg, Berikut Daftar Harganya - https://jambiekspres.disway.id/",
+          "source": "Jambi Ekspres",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNzlIYXNUZDhLTW5VVVk3WWg0OS1nVVlKUVJJNlJXelhHeHdxV1lVUEFlWnlRZG9UVXoyZVo1X0Roa0k4U3M0cmpTamt0XzhDd2w4TUFhQVhaU1FnN3RFdVBuNjVnelp2aDZlOG4wcFdxdGN3LVNZcTQtRmxXTnNWb1dHZkN3RkU5bGg0em5mS0RaSjJWUFEyY3hnMU5MSEp4TUFiQi1tTktaM3RBbXdZQ3FaTFpJMUlMcE1yVjlCTnJvOFdTQUZSMnpsS1JFWktyc1hTSV81SWFEUzY0S0E5cHdfX05SUdIB0wFBVV95cUxQbW5HYjdGeUlHNUJyRm1ONndhaHFHRlBmRlQ4MURtYm9DUkwyVW14cW1iVkZRMHNTTjRkRFBldktTX1NYREZUS29TSzdwS3pad0J1WlBWY2xlWU9JSW1pRmliY2pUVVN5RDdZQjNnbzgxRHB3c0FHMmJVWVpSQXk3N3F5cVFuRnhONjB3TlRKUFVNWDVIZGZyc0R0RGpmNzZQNkFQN0otVl8zdVBFRzFHWThrY0NMaEt5dlp4ejNZazB3YjNySERCaXBJNHd4LUdIaHJn?oc=5",
+          "published": "2026-12-20T07:53:00+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "Lower fresh palm fruit prices in Sumatra trim planters' revenue outlook."
+        }
+      ]
+    },
+    {
+      "key": "sector:Tech",
+      "kind": "sector",
+      "name": "Tech",
+      "sector": null,
+      "score": 0.0,
+      "baseline": 0.0,
+      "shift": 0.0,
+      "z": null,
+      "n_today": 3,
+      "n_window": 3,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "peraturan pajak digital",
+          "source": "KONTAN",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ra3E0M2VKdW1xNUkxSUdvZFY2RlJrLUszaDJTdUFjUDR3emp6Wm12RERZU0x5Z0JaS3ppLUQtUlpfSng5OE9GOHVkbW5ENTA3OFF2enlWd1ZOM2dpd2NaNGxIM2sydDE5VnNKZg?oc=5",
+          "published": "2026-12-20T22:11:40+00:00",
+          "score": 0,
+          "event": "regulation",
+          "so_what": "Digital tax rule details are unclear, so price impact on tech names is uncertain."
+        },
+        {
+          "title": "Equity Development (GSMF) Gas PMTHMETD Tahap II 193,22 Juta Saham, Harga Rp100",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVBLYUpDQzJDQkFhNFk5M0lsTlo0cFJyUm11V2dVYUFDT1I2cE1hRWQzdTZDV2E4U0wyaTRsM05pdXNmdDBmV0tROFFMbFpnRlNkYzM1Tmx2UFlXOFIxMlpLNTV3SERZMnFpLV8xVHp5NnFacnlqeFJjUmpUUXpkbjdybTBNamFuYlhCZ3ZmanBJQm5YVzd1YXdCY2NmVEFEVVpUNktCaDFMTTM3SDdvY0NiWHhtQQ?oc=5",
+          "published": "2026-12-20T21:29:44+00:00",
+          "score": 0,
+          "event": "corporate_action_other",
+          "so_what": "Gas-related private placement at Rp100 with no link to listed IDX names; minimal price impact."
+        },
+        {
+          "title": "Saham GOTO melonjak 4,35% ke Rp24, masih dekat dasar setahun",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQU5CYVhfSXQtcHRncDF5Vnd6SnBYRVdNTmZHYlcwZUE3TTJsZEMxcF9YNDhkYWVOSzlHNkUtclQ1dDI5QUVMeFA3OVV2REEzS1JJb1FIY0Jua2d1TE11V0VUZVlZcm5VMHBUY2tFT0owYUpRNk1Qa1pybkJPbWxWNXZRaWc0cE1hamhYcXBTM1k4d3FlbjlRZHVxc3JOdU0?oc=5",
+          "published": "2026-12-20T01:46:37+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "GOTO rose on no disclosed news, so the move is not price-relevant."
+        }
+      ]
+    }
+  ],
+  "tickers": [
+    {
+      "key": "AADI",
+      "kind": "ticker",
+      "name": "Adaro Andalan Indonesia",
+      "sector": "Coal & Energy",
+      "score": 1.0,
+      "baseline": 0.0,
+      "shift": 1.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Bullish",
+      "headlines": [
+        {
+          "title": "Harga Batu Bara Acuan Tembus US$136,48 per Ton, Tertinggi dalam 3 Tahun",
+          "source": "ValoraNews.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGZ0TXl3S2JVRi0tZGlIbE5nbVRESkNoMTVKUjVlM2FVaHNmZjJteVlnVGJsejdWVUxYMm9OVy12S1pJY19JNW9qS0JVbXBMWXBzSXQ2aWtOZ2d3SDhjSFNXRElUQjNGMFNhNE5GUEpnYU91c2ZRVk1jWlAxRXNEOFFrWEhrckhqUFQ4VGVKLXFFa2JPcHVqakMwNV9QcjJDdHZWVEpQR0lrM2Fs?oc=5",
+          "published": "2026-12-20T20:00:00+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Coal benchmark at three-year high lifts producer earnings and share prices."
+        }
+      ]
+    },
+    {
+      "key": "ADRO",
+      "kind": "ticker",
+      "name": "AlamTri Resources Indonesia",
+      "sector": "Coal & Energy",
+      "score": 1.0,
+      "baseline": 0.0,
+      "shift": 1.0,
+      "z": null,
+      "n_today": 2,
+      "n_window": 2,
+      "days_of_history": 0,
+      "label": "Bullish",
+      "headlines": [
+        {
+          "title": "Harga Batu Bara Acuan Tembus US$136,48 per Ton, Tertinggi dalam 3 Tahun",
+          "source": "ValoraNews.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGZ0TXl3S2JVRi0tZGlIbE5nbVRESkNoMTVKUjVlM2FVaHNmZjJteVlnVGJsejdWVUxYMm9OVy12S1pJY19JNW9qS0JVbXBMWXBzSXQ2aWtOZ2d3SDhjSFNXRElUQjNGMFNhNE5GUEpnYU91c2ZRVk1jWlAxRXNEOFFrWEhrckhqUFQ4VGVKLXFFa2JPcHVqakMwNV9QcjJDdHZWVEpQR0lrM2Fs?oc=5",
+          "published": "2026-12-20T20:00:00+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Coal benchmark at three-year high lifts producer earnings and share prices."
+        },
+        {
+          "title": "Pembatasan RKAB 2027 dan Impor Satu Pintu, China dan India Pindah ke Batu Bara Rusia",
+          "source": "telisik.id",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMER6X0RueW5ldDZXbm5xbzgwcTZEY3poZ3BpaXV2dlBpNVhyMFhkbzd3aFU4bmxZUEVqQ2MxQkRCdkFJSG1RelluRER3SklSQXpQaEZ2QjEzdDlqZlQ3MHk0UHpIUW5BUmwzUWhXcU1vQWhGMkRGWUpzb1NJTzVDOUlwNUNGR09SSVVaVkxSWmdJS3JYNzBOSUJBaUZPb3VLMVpiN0pXTVJvc0N1dXc3M0IxVmNCMTA?oc=5",
+          "published": "2026-12-20T11:01:59+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Tighter RKAB quotas and import rules support coal supply discipline and prices."
+        }
+      ]
+    },
+    {
+      "key": "ARTO",
+      "kind": "ticker",
+      "name": "Bank Jago",
+      "sector": "Banks",
+      "score": -1.0,
+      "baseline": 0.0,
+      "shift": -1.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Bearish",
+      "headlines": [
+        {
+          "title": "Bank Saqu Turunkan Limit Transfer selama Nataru, Ini Penjelasan Manajemen",
+          "source": "Bisnis.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN2NVUXROV1lnWUNQbDAzZmx0U3FjMnhmNkVkUzZMcUo4bkc5WHJhYzBnMWlzVUltcGx4cHlGYzdfSWdqSlBnSExUdi1lNFBYVVdaSnkwb3ljVXA5dDFTUkJ1WERJMVQ5Yl90bW5kSHVUYjEtNHJ6blFkdmFZWG0ybnUtbHNta1lieXJnRFpNZkRMRnVJS25KNTB0RExScm9Md1lCN09oMzh3T19uY3dlSktBQzV3ME9raGNJY1dDUjVlU0RZ?oc=5",
+          "published": "2026-12-20T09:13:18+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Bank Jago transfer limit cut during holidays hurts digital banking transaction activity."
+        }
+      ]
+    },
+    {
+      "key": "ASII",
+      "kind": "ticker",
+      "name": "Astra International",
+      "sector": "Conglomerates",
+      "score": -1.0,
+      "baseline": 0.0,
+      "shift": -1.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Bearish",
+      "headlines": [
+        {
+          "title": "MSCI Indonesia Terancam Standalone, Outflow Bisa 14 Miliar Dolar",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEQ3UnAzaVUyN1RoZzQxMVk2NlhwNGZPWnRlUnQyLS1ldE5HNzVQLU1mblVBT3E4a08zVGhGcnAtcUlxUFJZNjJpMHpMUWxYakk3TU1ROGUydU1heVlmeXRnODFWeUV5U19vUDNiWFMzQUI0NGlab2dONjE1S0poU1dNVTNGZlItN1Q0?oc=5",
+          "published": "2026-12-19T23:39:25+00:00",
+          "score": -1,
+          "event": "flows",
+          "so_what": "Possible MSCI standalone status could trigger large foreign outflows from Indonesian equities."
+        }
+      ]
+    },
+    {
+      "key": "BBTN",
+      "kind": "ticker",
+      "name": "Bank Tabungan Negara",
+      "sector": "Banks",
+      "score": -1.0,
+      "baseline": 0.0,
+      "shift": -1.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Bearish",
+      "headlines": [
+        {
+          "title": "Pemilik KPR Dihadapkan dengan Cicilan Lebih Mahal",
+          "source": "BeritaSatu.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZFJlMXZBSTV2TEhtMmlYTDZfbGNYblc1dkNrRGN6VDdJQk9rcUJfM1NvakRMS2xWaU00ZFNzd3k0ZjhyWWxYRVVlb1ctUHc2Q0tHaVdJaXFPM2M1Nk5teEoydWtha0NXMFc1WUZRMGFaTFBpMUkyekt0VnJCckRCNXVVdTNZdU1mTlVlSXpMS3h6aUYtZlBr?oc=5",
+          "published": "2026-12-20T14:36:54+00:00",
+          "score": -1,
+          "event": "macro",
+          "so_what": "Higher mortgage installments may slow KPR demand and mortgage lender growth."
+        }
+      ]
+    },
+    {
+      "key": "BRIS",
+      "kind": "ticker",
+      "name": "Bank Syariah Indonesia",
+      "sector": "Banks",
+      "score": 1.0,
+      "baseline": 0.0,
+      "shift": 1.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Bullish",
+      "headlines": [
+        {
+          "title": "Aset Kelolaan Kustodian BSI Tembus Rp 116 Triliun hingga November 2026",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdGFraE01WmtnNktSUEMzVnZIQmV0Vl9aZXNSc0JQU0puZzRQVEE3U1RtN0ROZzZvSmNVQWgydlg3djJuczVOYTI4YXJEWmNxWVltM1FpRE1NZG56QzVZMDkzTnJ2T1NwdmNWRk9wOG1ac2tCSXp0Vkc5OHBsVFBOX2k3VXdkWFo2RVVCZjgwU043QkI1MDR4LTVaVTlNYldzdnBYenRGLVjSAaIBQVVfeXFMTjFfZmFlSEhnSzhPU190S3pORnhPWE9RbDB1M0VlNlkyNldmSlh5NVFoYWJjVHJfWGt2cnNGY0VOM0MxeXU0UmRjT0ZXdlh4OVVxRzZUWUFCRjM3YUhxaFEtOVM1TThzMF9iUHZWQWtqWWJURWdYMGZ1a3J4djM4dXUyX09mcW55QmJjTjVZUEw1NE5hYVhKYU5ueHl2MHJxTHdn?oc=5",
+          "published": "2026-12-20T04:40:23+00:00",
+          "score": 1,
+          "event": "other",
+          "so_what": "Custody assets growth signals fee income expansion for Bank Syariah Indonesia."
+        }
+      ]
+    },
+    {
+      "key": "BRPT",
+      "kind": "ticker",
+      "name": "Barito Pacific",
+      "sector": "Conglomerates",
+      "score": -1.0,
+      "baseline": 0.0,
+      "shift": -1.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Bearish",
+      "headlines": [
+        {
+          "title": "FTSE Coret MEDC dan BRPT dari Dua Indeks Global, Berlaku 21 Desember 2026",
+          "source": "Ajaib",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHZSYkxTNDU5LWN0eTFuWm9BME5feFJvSkREaG1yRVJpZklHSUtqM2wxQW5jUkhvMUo2SmlEV282bkw5dU1WTnFoTVgyNDlUby1UMkU2S29kdG1MUTQxVFQ5MnBsWS1uVEI3NDNhREhCbS15R1dheTlkMkJoQ3VwUHhUWExXUTlVdVA0OWdvNEQ4QUJrVVl3dEFWYUg2cDI2c0xmQ0pxR29PZG8?oc=5",
+          "published": "2026-12-20T21:32:55+00:00",
+          "score": -1,
+          "event": "flows",
+          "so_what": "Removal from FTSE global indices likely triggers passive fund selling in MEDC and BRPT."
+        }
+      ]
+    },
+    {
+      "key": "BUMI",
+      "kind": "ticker",
+      "name": "Bumi Resources",
+      "sector": "Coal & Energy",
+      "score": 1.0,
+      "baseline": 0.0,
+      "shift": 1.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Bullish",
+      "headlines": [
+        {
+          "title": "Harga Batu Bara Acuan Tembus US$136,48 per Ton, Tertinggi dalam 3 Tahun",
+          "source": "ValoraNews.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGZ0TXl3S2JVRi0tZGlIbE5nbVRESkNoMTVKUjVlM2FVaHNmZjJteVlnVGJsejdWVUxYMm9OVy12S1pJY19JNW9qS0JVbXBMWXBzSXQ2aWtOZ2d3SDhjSFNXRElUQjNGMFNhNE5GUEpnYU91c2ZRVk1jWlAxRXNEOFFrWEhrckhqUFQ4VGVKLXFFa2JPcHVqakMwNV9QcjJDdHZWVEpQR0lrM2Fs?oc=5",
+          "published": "2026-12-20T20:00:00+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Coal benchmark at three-year high lifts producer earnings and share prices."
+        }
+      ]
+    },
+    {
+      "key": "HRUM",
+      "kind": "ticker",
+      "name": "Harum Energy",
+      "sector": "Coal & Energy",
+      "score": 1.0,
+      "baseline": 0.0,
+      "shift": 1.0,
+      "z": null,
+      "n_today": 2,
+      "n_window": 2,
+      "days_of_history": 0,
+      "label": "Bullish",
+      "headlines": [
+        {
+          "title": "Harga Batu Bara Acuan Tembus US$136,48 per Ton, Tertinggi dalam 3 Tahun",
+          "source": "ValoraNews.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGZ0TXl3S2JVRi0tZGlIbE5nbVRESkNoMTVKUjVlM2FVaHNmZjJteVlnVGJsejdWVUxYMm9OVy12S1pJY19JNW9qS0JVbXBMWXBzSXQ2aWtOZ2d3SDhjSFNXRElUQjNGMFNhNE5GUEpnYU91c2ZRVk1jWlAxRXNEOFFrWEhrckhqUFQ4VGVKLXFFa2JPcHVqakMwNV9QcjJDdHZWVEpQR0lrM2Fs?oc=5",
+          "published": "2026-12-20T20:00:00+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Coal benchmark at three-year high lifts producer earnings and share prices."
+        },
+        {
+          "title": "Pembatasan RKAB 2027 dan Impor Satu Pintu, China dan India Pindah ke Batu Bara Rusia",
+          "source": "telisik.id",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMER6X0RueW5ldDZXbm5xbzgwcTZEY3poZ3BpaXV2dlBpNVhyMFhkbzd3aFU4bmxZUEVqQ2MxQkRCdkFJSG1RelluRER3SklSQXpQaEZ2QjEzdDlqZlQ3MHk0UHpIUW5BUmwzUWhXcU1vQWhGMkRGWUpzb1NJTzVDOUlwNUNGR09SSVVaVkxSWmdJS3JYNzBOSUJBaUZPb3VLMVpiN0pXTVJvc0N1dXc3M0IxVmNCMTA?oc=5",
+          "published": "2026-12-20T11:01:59+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Tighter RKAB quotas and import rules support coal supply discipline and prices."
+        }
+      ]
+    },
+    {
+      "key": "ITMG",
+      "kind": "ticker",
+      "name": "Indo Tambangraya Megah",
+      "sector": "Coal & Energy",
+      "score": 1.0,
+      "baseline": 0.0,
+      "shift": 1.0,
+      "z": null,
+      "n_today": 2,
+      "n_window": 2,
+      "days_of_history": 0,
+      "label": "Bullish",
+      "headlines": [
+        {
+          "title": "Harga Batu Bara Acuan Tembus US$136,48 per Ton, Tertinggi dalam 3 Tahun",
+          "source": "ValoraNews.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGZ0TXl3S2JVRi0tZGlIbE5nbVRESkNoMTVKUjVlM2FVaHNmZjJteVlnVGJsejdWVUxYMm9OVy12S1pJY19JNW9qS0JVbXBMWXBzSXQ2aWtOZ2d3SDhjSFNXRElUQjNGMFNhNE5GUEpnYU91c2ZRVk1jWlAxRXNEOFFrWEhrckhqUFQ4VGVKLXFFa2JPcHVqakMwNV9QcjJDdHZWVEpQR0lrM2Fs?oc=5",
+          "published": "2026-12-20T20:00:00+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Coal benchmark at three-year high lifts producer earnings and share prices."
+        },
+        {
+          "title": "Pembatasan RKAB 2027 dan Impor Satu Pintu, China dan India Pindah ke Batu Bara Rusia",
+          "source": "telisik.id",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMER6X0RueW5ldDZXbm5xbzgwcTZEY3poZ3BpaXV2dlBpNVhyMFhkbzd3aFU4bmxZUEVqQ2MxQkRCdkFJSG1RelluRER3SklSQXpQaEZ2QjEzdDlqZlQ3MHk0UHpIUW5BUmwzUWhXcU1vQWhGMkRGWUpzb1NJTzVDOUlwNUNGR09SSVVaVkxSWmdJS3JYNzBOSUJBaUZPb3VLMVpiN0pXTVJvc0N1dXc3M0IxVmNCMTA?oc=5",
+          "published": "2026-12-20T11:01:59+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Tighter RKAB quotas and import rules support coal supply discipline and prices."
+        }
+      ]
+    },
+    {
+      "key": "JSMR",
+      "kind": "ticker",
+      "name": "Jasa Marga",
+      "sector": "Infrastructure",
+      "score": -1.0,
+      "baseline": 0.0,
+      "shift": -1.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Bearish",
+      "headlines": [
+        {
+          "title": "Libur Nataru 2026/2027, Tarif Tol Cimanggis-Cibitung Dipangkas",
+          "source": "Kontan TV",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhakJlaVg2b2pad0lWV2t3b24xNGlCOE1RNU9ScFVfTUJlSXdwMUVIZC1NdkNtb2xqT1hXVUxmMmVEVU5XYnFzbmJLdnBGV3dEblU4?oc=5",
+          "published": "2026-12-20T10:00:35+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Toll tariff cut on Cimanggis-Cibitung reduces Jasa Marga toll revenue."
+        }
+      ]
+    },
+    {
+      "key": "MBMA",
+      "kind": "ticker",
+      "name": "Merdeka Battery Materials",
+      "sector": "Metals & Nickel",
+      "score": -1.0,
+      "baseline": 0.0,
+      "shift": -1.0,
+      "z": null,
+      "n_today": 3,
+      "n_window": 3,
+      "days_of_history": 0,
+      "label": "Bearish",
+      "headlines": [
+        {
+          "title": "Emiten Nikel Hadapi Kenaikan Royalti dan Peluang Pemulihan 2027",
+          "source": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzaUFqdjRYa2cwVVZKRV8tWFJ5ZFRzYVhPbXZ0V1FXeEVsdDVQZnVtckNRUThqWi1RUDRxVkVKMjhBQ0pEbHBHRi14UUNRX1cwRzNFbl9USDk2SURMd2FQMENoUUl0X0xK?oc=5",
+          "published": "2026-12-20T06:48:11+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties squeeze producer margins, partly offset by recovery hopes."
+        },
+        {
+          "title": "Kenaikan Royalti Nikel Tekan Margin Emiten pada 2027",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PemhNcVZlNXZpNThJWFVDLUJvNnhWNmdiakl2eU9kNUxCMGxhTk5SNklOS1hnR0JSRkZHanhIYzlES3JVd0ZpWFloZk1MUWJNamJseVRqMUE0enc4V1JCT01Hb2ROaVAwMGc?oc=5",
+          "published": "2026-12-20T06:44:27+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties reduce producer margins heading into 2027."
+        },
+        {
+          "title": "RKAB Nikel Dipangkas, Prospek NCKL, MBMA dan HRUM Dibayangi Kenaikan Biaya Bahan Baku",
+          "source": "KONTAN",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNkNzd2IxdDQ0VnhCN2lVMVRmcmRBNk1qQTVyWktTTDdzdkpoT1dXdTFuV3BRd1lET0hjeGFfT1JFT012ekk2S2JlUkRIODFrb1hZcVVubjVJZTQwblBFTkgyVTVLb056dDY4ZFZhekVEc3B1M0QtVkZqQ1NyTnc5bTl6b2JqR3JDX2owd25Tdzh2U3h4c2FWelBuclU0X2hiSUJWY2hKQVBTZTBDM1FtR3lrNExNV0NG?oc=5",
+          "published": "2026-12-20T02:00:32+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Nickel quota cuts raise raw material costs, pressuring NCKL and MBMA margins."
+        }
+      ]
+    },
+    {
+      "key": "MEDC",
+      "kind": "ticker",
+      "name": "Medco Energi",
+      "sector": "Coal & Energy",
+      "score": -1.0,
+      "baseline": 0.0,
+      "shift": -1.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Bearish",
+      "headlines": [
+        {
+          "title": "FTSE Coret MEDC dan BRPT dari Dua Indeks Global, Berlaku 21 Desember 2026",
+          "source": "Ajaib",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHZSYkxTNDU5LWN0eTFuWm9BME5feFJvSkREaG1yRVJpZklHSUtqM2wxQW5jUkhvMUo2SmlEV282bkw5dU1WTnFoTVgyNDlUby1UMkU2S29kdG1MUTQxVFQ5MnBsWS1uVEI3NDNhREhCbS15R1dheTlkMkJoQ3VwUHhUWExXUTlVdVA0OWdvNEQ4QUJrVVl3dEFWYUg2cDI2c0xmQ0pxR29PZG8?oc=5",
+          "published": "2026-12-20T21:32:55+00:00",
+          "score": -1,
+          "event": "flows",
+          "so_what": "Removal from FTSE global indices likely triggers passive fund selling in MEDC and BRPT."
+        }
+      ]
+    },
+    {
+      "key": "PANI",
+      "kind": "ticker",
+      "name": "Pantai Indah Kapuk Dua",
+      "sector": "Property",
+      "score": 1.0,
+      "baseline": 0.0,
+      "shift": 1.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Bullish",
+      "headlines": [
+        {
+          "title": "Kontrak berjangka emas turun 1,52%, EMAS teken konstruksi Pani Rp1,72 triliun",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObVdDYVZXcVcyRlVJVUJfMS01Y0FXY2F2N2NuSjRxeDdqN3ctd0VwRXFSUGZQZThsa0lWTDBzUTI4LXA2ZW0zT0JZNWktUmlpVzVad0pDemtXVFFhMkpWRWQ2OERTbGRnVUFaM2hRYzNtS0w5S25IYkFiNXNHT1pOOFNYRHFxR3VYYkVIVzVlaEJrbjZzZl8yaTRqMEZuU0g0NnJ5Vm1HUFFOZktUSFpfaWg5LWg?oc=5",
+          "published": "2026-12-20T04:26:31+00:00",
+          "score": 1,
+          "event": "other",
+          "so_what": "Rp1.72T construction contract for PANI's project adds visible development work."
+        }
+      ]
+    },
+    {
+      "key": "PTBA",
+      "kind": "ticker",
+      "name": "Bukit Asam",
+      "sector": "Coal & Energy",
+      "score": 1.0,
+      "baseline": 0.0,
+      "shift": 1.0,
+      "z": null,
+      "n_today": 2,
+      "n_window": 2,
+      "days_of_history": 0,
+      "label": "Bullish",
+      "headlines": [
+        {
+          "title": "Harga Batu Bara Acuan Tembus US$136,48 per Ton, Tertinggi dalam 3 Tahun",
+          "source": "ValoraNews.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGZ0TXl3S2JVRi0tZGlIbE5nbVRESkNoMTVKUjVlM2FVaHNmZjJteVlnVGJsejdWVUxYMm9OVy12S1pJY19JNW9qS0JVbXBMWXBzSXQ2aWtOZ2d3SDhjSFNXRElUQjNGMFNhNE5GUEpnYU91c2ZRVk1jWlAxRXNEOFFrWEhrckhqUFQ4VGVKLXFFa2JPcHVqakMwNV9QcjJDdHZWVEpQR0lrM2Fs?oc=5",
+          "published": "2026-12-20T20:00:00+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Coal benchmark at three-year high lifts producer earnings and share prices."
+        },
+        {
+          "title": "Pembatasan RKAB 2027 dan Impor Satu Pintu, China dan India Pindah ke Batu Bara Rusia",
+          "source": "telisik.id",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMER6X0RueW5ldDZXbm5xbzgwcTZEY3poZ3BpaXV2dlBpNVhyMFhkbzd3aFU4bmxZUEVqQ2MxQkRCdkFJSG1RelluRER3SklSQXpQaEZ2QjEzdDlqZlQ3MHk0UHpIUW5BUmwzUWhXcU1vQWhGMkRGWUpzb1NJTzVDOUlwNUNGR09SSVVaVkxSWmdJS3JYNzBOSUJBaUZPb3VLMVpiN0pXTVJvc0N1dXc3M0IxVmNCMTA?oc=5",
+          "published": "2026-12-20T11:01:59+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Tighter RKAB quotas and import rules support coal supply discipline and prices."
+        }
+      ]
+    },
+    {
+      "key": "PWON",
+      "kind": "ticker",
+      "name": "Pakuwon Jati",
+      "sector": "Property",
+      "score": -1.0,
+      "baseline": 0.0,
+      "shift": -1.0,
+      "z": null,
+      "n_today": 3,
+      "n_window": 3,
+      "days_of_history": 0,
+      "label": "Bearish",
+      "headlines": [
+        {
+          "title": "BI Naikkan Suku Bunga 6,25 Persen PWON dan SMRA Tertekan",
+          "source": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oVUk1LUo2bTh2SXFqN3BSNzNxVExDb2g3OU9kZXdmTFF1NGhLT1FfY3FTYTJPZ01rczZmT2ZRYXF6czNPNVA2VExxWVp1T0ZjQkgzNXFkbzlEVHRDb3ZFbFh6My1faU1ieXc?oc=5",
+          "published": "2026-12-20T00:55:01+00:00",
+          "score": -1,
+          "event": "macro",
+          "so_what": "BI rate hike raises financing costs and weighs on property developers."
+        },
+        {
+          "title": "PWON dan SMRA Hadapi Tekanan Kinerja Properti",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtQXpLTkVVTWlLNnZDTVZUWnZMWW84MGk4Ty1iVFlpTFd2dl95RUhXX250MXcwQXp5dGVzeTZZUldwaFRNQTNzT3o3Tk90Zk5hNGJsdXZMY0FQRkFJbTVJdA?oc=5",
+          "published": "2026-12-20T00:38:28+00:00",
+          "score": -1,
+          "event": "earnings",
+          "so_what": "Reported performance pressure at PWON and SMRA signals weaker property earnings."
+        },
+        {
+          "title": "Menakar Prospek PWON dan SMRA Setelah BI Rate Naik Lagi Jadi 6,25%",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOS1QVTlfMnhkYmp0UkhTdHFfeWUzaEo4T2d5SW1HU2MwTW1jRDYyQk9YdWN2X0toaWxWZ0lBMU0xQVBrX0NKeTR4dGszams4eFVFZk45bXh5VndicU8zUzc0NFl5NWIyMTNnRk5RZHFLeWQzcEtXdklNMUh1WU9BbkU1cmNDb2RhY1NpUmlzWXh0R2ZGZ0U5VGVqMlVKWGlTcGfSAZoBQVVfeXFMTm1LT1VDeDJldkw5a3R6a3RXNEJMZjk0RnIyTUkxTDgtTDJqWHl0MFYzQ3d2aFYzMmdCNG04ekd6UmN3WHAxSGVjNWlBNFhFMHA5dDBhU0ZnTlhibl8wbERfQ0ZwZ0NvTkZzSDIxNXcwMzV0Q1kzLUFtbVdQZnlveFhVeXhqLWRLNmtCRXlvODdPZFFWQTNVTUtzdw?oc=5",
+          "published": "2026-12-20T00:36:26+00:00",
+          "score": -1,
+          "event": "macro",
+          "so_what": "Higher BI rate raises financing costs and pressures property developers' margins and demand."
+        }
+      ]
+    },
+    {
+      "key": "SMRA",
+      "kind": "ticker",
+      "name": "Summarecon Agung",
+      "sector": "Property",
+      "score": -1.0,
+      "baseline": 0.0,
+      "shift": -1.0,
+      "z": null,
+      "n_today": 3,
+      "n_window": 3,
+      "days_of_history": 0,
+      "label": "Bearish",
+      "headlines": [
+        {
+          "title": "BI Naikkan Suku Bunga 6,25 Persen PWON dan SMRA Tertekan",
+          "source": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oVUk1LUo2bTh2SXFqN3BSNzNxVExDb2g3OU9kZXdmTFF1NGhLT1FfY3FTYTJPZ01rczZmT2ZRYXF6czNPNVA2VExxWVp1T0ZjQkgzNXFkbzlEVHRDb3ZFbFh6My1faU1ieXc?oc=5",
+          "published": "2026-12-20T00:55:01+00:00",
+          "score": -1,
+          "event": "macro",
+          "so_what": "BI rate hike raises financing costs and weighs on property developers."
+        },
+        {
+          "title": "PWON dan SMRA Hadapi Tekanan Kinerja Properti",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtQXpLTkVVTWlLNnZDTVZUWnZMWW84MGk4Ty1iVFlpTFd2dl95RUhXX250MXcwQXp5dGVzeTZZUldwaFRNQTNzT3o3Tk90Zk5hNGJsdXZMY0FQRkFJbTVJdA?oc=5",
+          "published": "2026-12-20T00:38:28+00:00",
+          "score": -1,
+          "event": "earnings",
+          "so_what": "Reported performance pressure at PWON and SMRA signals weaker property earnings."
+        },
+        {
+          "title": "Menakar Prospek PWON dan SMRA Setelah BI Rate Naik Lagi Jadi 6,25%",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOS1QVTlfMnhkYmp0UkhTdHFfeWUzaEo4T2d5SW1HU2MwTW1jRDYyQk9YdWN2X0toaWxWZ0lBMU0xQVBrX0NKeTR4dGszams4eFVFZk45bXh5VndicU8zUzc0NFl5NWIyMTNnRk5RZHFLeWQzcEtXdklNMUh1WU9BbkU1cmNDb2RhY1NpUmlzWXh0R2ZGZ0U5VGVqMlVKWGlTcGfSAZoBQVVfeXFMTm1LT1VDeDJldkw5a3R6a3RXNEJMZjk0RnIyTUkxTDgtTDJqWHl0MFYzQ3d2aFYzMmdCNG04ekd6UmN3WHAxSGVjNWlBNFhFMHA5dDBhU0ZnTlhibl8wbERfQ0ZwZ0NvTkZzSDIxNXcwMzV0Q1kzLUFtbVdQZnlveFhVeXhqLWRLNmtCRXlvODdPZFFWQTNVTUtzdw?oc=5",
+          "published": "2026-12-20T00:36:26+00:00",
+          "score": -1,
+          "event": "macro",
+          "so_what": "Higher BI rate raises financing costs and pressures property developers' margins and demand."
+        }
+      ]
+    },
+    {
+      "key": "BBNI",
+      "kind": "ticker",
+      "name": "Bank Negara Indonesia",
+      "sector": "Banks",
+      "score": 0.738,
+      "baseline": 0.0,
+      "shift": 0.738,
+      "z": null,
+      "n_today": 3,
+      "n_window": 3,
+      "days_of_history": 0,
+      "label": "Leaning positive",
+      "headlines": [
+        {
+          "title": "Saham Bank Meledak, IHSG Loncat 2,57 Persen Jelang Libur Natal",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUW95R1U2eTZmU0JuVkVEN2k1eWFfWTFXOUhoMXpfZ0taOEdTd0t4VWt5dmItd3B4Ym1aNWtMMEFnOFd6YjBEM0lCTWhYdkRUWVA3dkRmN1ZLMVpGa1JyakNCT3JQRWNfZTF2Z1NKRDFlZ2hiM0tJLW8zMWpobnl2ZTVqNExOd3c?oc=5",
+          "published": "2026-12-20T14:33:04+00:00",
+          "score": 1,
+          "event": "price_move_only",
+          "so_what": "Bank stocks rallied into holiday; cause not stated, modest positive momentum."
+        },
+        {
+          "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
+          "source": "investor.id",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
+          "published": "2026-12-20T01:26:27+00:00",
+          "score": 1,
+          "event": "dividend",
+          "so_what": "Potential BBNI dividend announcement could support the stock near term."
+        },
+        {
+          "title": "Berburu Dividen Big Bank, BBCA, BMRI, BBRI atau BBNI Paling Menggiurkan?",
+          "source": "InvestorTrust",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFBDelpLZTdEWVF2dVB6eE5rRlZZVHVCaUMtOVQ0em5NNllVbGR4OURiUmN3bTdFUGdYTHBIN195WGNkM3BOS21aNExITkpMMW5RVkhFZFBnNHNCNDExaUNSVjlER1I4ckw2cUV3WGU3ZmtEaXlvb2tOTW1FREt3OFhaZXhCM3FVdUdvd29qQTNvUGRHdEphTWFQZHNaN09VQ09sUGdNaWVpamc?oc=5",
+          "published": "2026-12-19T23:53:00+00:00",
+          "score": 0,
+          "event": "dividend",
+          "so_what": "Dividend comparison article offers opinion rather than new company news."
+        }
+      ]
+    },
+    {
+      "key": "PGAS",
+      "kind": "ticker",
+      "name": "Perusahaan Gas Negara",
+      "sector": "Coal & Energy",
+      "score": 0.7,
+      "baseline": 0.0,
+      "shift": 0.7,
+      "z": null,
+      "n_today": 3,
+      "n_window": 3,
+      "days_of_history": 0,
+      "label": "Leaning positive",
+      "headlines": [
+        {
+          "title": "PGN (PGAS) Bidik Pertumbuhan 2027, Mini LNG Jadi Senjata Baru Ekspansi",
+          "source": "Bisnis Indonesia Premium",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUWdFcnNfaGZPUnhlcmE5QTlNUXowWFYxZ2FNLXBBcjloejUxdHZPOVp4dVluUXEtXzJvS0o1cVpuRWN2SGlyeHFaQjhUd1lzUzFTQ3hocEttRmRaTHJNM3ZfdUx2QXpmVGVMaE93OFlFZXdKSUpaRmpPaXdxQkp2YUF0ajFzOUpubWpROUxfSVN4REFweE1pNnRXWFVaUlhpamNZT0ktSFdydFNVbExMWlQ0UktYdmVKNGwtRw?oc=5",
+          "published": "2026-12-20T23:25:40+00:00",
+          "score": 1,
+          "event": "guidance",
+          "so_what": "Growth targets and mini LNG expansion could support PGAS earnings outlook over time."
+        },
+        {
+          "title": "Implementasi CNG Pengganti LPG Perlu Didukung Pengembangan Infrastruktur Gas - Bisnis.com",
+          "source": "Ekonomi",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbnY4UDYxeU1tbFNyck5hdEZ0VUR4UlkwbGdsOWV0Mm1FSWtiRW05Z19lSEFGbjltR0MyakNNZW0zLVhnc2JHYmRlMG1TWExNV2syLWt3YldwajJRTE44TWs3QjAyaDJlZ21lRmEwQ1YxSU5mcjVRTFlEQm5XckpmT1dwVVlaSUp2bjlaX0lxNXhyUmpQUXpSeENtdE9hSjhTYko1b01QdmpQS3Fqak1NUUtTdl9KUTg3N1lsWVBFMDJVdE5IcWZR?oc=5",
+          "published": "2026-12-20T11:18:05+00:00",
+          "score": 1,
+          "event": "other",
+          "so_what": "CNG push needs gas infrastructure, a modest tailwind for PGAS volumes."
+        },
+        {
+          "title": "Hitung-hitungan Ekonom soal Penghematan Subsidi dari Implementasi CNG 3 Kg - Bisnis.com",
+          "source": "Ekonomi",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSC1zN0FMZk8zbUJXU1RLUVBlVng2eEd0bmF4Ync1WHdEZU5yTFUyVXUzNXllZDFXNllJX1RWbUZzRUowTG9kenc3aXkyMVZ5VnA3eXVRN0d1UjRyeGpSYV9UYktwdkFVUE9NRnNhX0k2Z3VVc3JpczlDMldMYW5tSlV2MjlzY3UzM2VZTm56YkhrM1FyemstRExkTnM3eGxsSF9YaWhweWpERnNMUzdzbVBEeEZoZzVMXzFRZXdSRkNySHNR?oc=5",
+          "published": "2026-12-20T14:00:47+00:00",
+          "score": 0,
+          "event": "regulation",
+          "so_what": "CNG 3 kg subsidy savings are a policy discussion with unclear near-term PGAS impact."
+        }
+      ]
+    },
+    {
+      "key": "BBRI",
+      "kind": "ticker",
+      "name": "Bank Rakyat Indonesia",
+      "sector": "Banks",
+      "score": 0.664,
+      "baseline": 0.0,
+      "shift": 0.664,
+      "z": null,
+      "n_today": 13,
+      "n_window": 13,
+      "days_of_history": 0,
+      "label": "Leaning positive",
+      "headlines": [
+        {
+          "title": "Bank Mandiri dan BRI Tingkatkan Dividen Interim 2026",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMlctd3J3eGJhNll6ZEVmUzZRUFItMXNWRmZ1UVhoR3E2bmdYanJkOHZzV3FtcTdpdTRBYVhXMHFoWU56aHhib3duVjlWVkdRUlAyRWE1MUxRR2w2dW8tRThIdVRUSVpnYW50NHJzNUNjRzkwQTV6d0pGNzNvSWYtTFBPTQ?oc=5",
+          "published": "2026-12-20T11:46:29+00:00",
+          "score": 2,
+          "event": "dividend",
+          "so_what": "Raised interim dividends for BBRI and BMRI are clearly positive for shareholder returns."
+        },
+        {
+          "title": "Kinerja Solid, BBRI dan BMRI Pertebal Dividen Interim",
+          "source": "investor.id",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHVOaC1PcmtBbVNwdFBpNVY5X3lZUEkzUFJKZlJKb0FWRzF6MmpwRGxKUE9kX0VwcG1Kd18wWmEtZm5jcTdRT0lDY2MwY2JJMnl4R0FFdHNvTnRUWk9ObFE3c0ZSWFBSRFoydzRPTHNXcl9QT25ndFRrd2s3OFBxa0poVEJJWWhKdldUcmtFMkI?oc=5",
+          "published": "2026-12-20T11:43:00+00:00",
+          "score": 2,
+          "event": "dividend",
+          "so_what": "Solid results and higher interim dividends support BBRI and BMRI share prices."
+        },
+        {
+          "title": "​8 Saham Cum Dividen Akhir Desember 2026, Ada BBRI dan BMRI, Yield Tembus 11,4%",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjVPdXRmaWwzRHNRSXllNzRHMVF6WnhtMk5IbHpfUWFhS2pSaEpPZHVxYlV6eEVwV0dqT21ES25WdXd2MnVTbHdpbGdQX01xRTNOSjlRclRJVms4U3hNbnNtbEVzaWxQTUJWMnNTSUVTT3RxWGg3RVhvekFCZ0dMU0owWVR0WkdHVG0yTGJBSVBuWXdFdVBQNjNQOS1XelJKTk9KMXhLbFdqMlNqUjI00gGnAUFVX3lxTFA2QllKNmZnbFptRVJzMVluX0xtbG01Z1VTb0R0Vk83LTNoTnVlaXF1dFBiT1phTTJLRGxHY3c3TktubWl0czhGTWZqWWxCdEdaS05VUGhTNXAyenltNkpmTTJpeFRQNUktYng4VWZ3c1RoVjZtZG9WWl9IRjItYmpxRnVxd1cyZmtnSzFrbXBiQ3Zub1B5TVRaN1JUV2pUaHJfcmI2dTJZ?oc=5",
+          "published": "2026-12-20T22:00:46+00:00",
+          "score": 1,
+          "event": "dividend",
+          "so_what": "Strong year-end cum-dividend yields attract dividend buyers to BBRI and BMRI."
+        },
+        {
+          "title": "Pemilik KPR Dihadapkan dengan Cicilan Lebih Mahal",
+          "source": "BeritaSatu.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZFJlMXZBSTV2TEhtMmlYTDZfbGNYblc1dkNrRGN6VDdJQk9rcUJfM1NvakRMS2xWaU00ZFNzd3k0ZjhyWWxYRVVlb1ctUHc2Q0tHaVdJaXFPM2M1Nk5teEoydWtha0NXMFc1WUZRMGFaTFBpMUkyekt0VnJCckRCNXVVdTNZdU1mTlVlSXpMS3h6aUYtZlBr?oc=5",
+          "published": "2026-12-20T14:36:54+00:00",
+          "score": -1,
+          "event": "macro",
+          "so_what": "Higher mortgage installments may slow KPR demand and mortgage lender growth."
+        },
+        {
+          "title": "Saham Bank Meledak, IHSG Loncat 2,57 Persen Jelang Libur Natal",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUW95R1U2eTZmU0JuVkVEN2k1eWFfWTFXOUhoMXpfZ0taOEdTd0t4VWt5dmItd3B4Ym1aNWtMMEFnOFd6YjBEM0lCTWhYdkRUWVA3dkRmN1ZLMVpGa1JyakNCT3JQRWNfZTF2Z1NKRDFlZ2hiM0tJLW8zMWpobnl2ZTVqNExOd3c?oc=5",
+          "published": "2026-12-20T14:33:04+00:00",
+          "score": 1,
+          "event": "price_move_only",
+          "so_what": "Bank stocks rallied into holiday; cause not stated, modest positive momentum."
+        }
+      ]
+    },
+    {
+      "key": "NCKL",
+      "kind": "ticker",
+      "name": "Trimegah Bangun Persada",
+      "sector": "Metals & Nickel",
+      "score": -0.597,
+      "baseline": 0.0,
+      "shift": -0.597,
+      "z": null,
+      "n_today": 6,
+      "n_window": 6,
+      "days_of_history": 0,
+      "label": "Leaning negative",
+      "headlines": [
+        {
+          "title": "Royalti Nikel Naik dan Ubah Prospek Emiten pada 2027",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83T2xzbUFaZDlWYm5kVTdHWHB1MTJVVldWOTM2anFVMUxNTTEtN1hveXNqeTBENnNPRlcwNEpzVXdzUWNQRkliU1pzZ1hFWXBjOWhTU1ZEQzhNMEtJeXhNZDRqc2FVQW12RGc?oc=5",
+          "published": "2026-12-20T22:23:00+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties raise producer costs and weigh on 2027 margins."
+        },
+        {
+          "title": "Intip Rekomendasi Saham Emiten Sektor Nikel Saat Royalti Naik Hingga 19%",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWYzVFdmWDBLSTF6UHVPTld2VXliTGw3V2VXV25EQkM3SGctWUw5ay00NFR2TXRESWFPYkxuQmwzZ284ZkhtLVgyeFB5Q3FzOXNDTHNuamF3YzczaHZYOHRyc1AxZVFTQTFid1duZjJkeWFjbnhiaGxOdVJwVUotTkRPODZYZHBQT3BKZGFEczkxRGg1VVAxOE5UbzlxdTN5QVppblNnWm5IRWfSAaMBQVVfeXFMTjlTMXZUSTdaLUhCVDNnYVN6d3NhSzRYcjJhOGQwajBEVFFpc3pkQW9adGVLeFZfUmpSOW1obWpRTHVuc0RiSTZUamxNUHdBYnhhWkZMZlk5elI1dThYUTZVeXhrVHA2bU9wUzZQUmlTU1dLTmVzVy02ZXlnRUlEOG9zaWpvemxzVFZPc2J6T1ppdzhNVnlvTjJhVmlPeDQwV3BMRQ?oc=5",
+          "published": "2026-12-20T22:15:27+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "A 19% royalty increase cuts nickel miners' margins and earnings prospects."
+        },
+        {
+          "title": "Royalti Nikel Naik hingga 19%, Analis Sebut Prospek Emiten Membaik pada 2027",
+          "source": "Inforiau",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkhzaGVvU29vOThOOEpZWmJjcXRQTWJnejUtdzdFRnpyX19DS3F3S0NiUTNLbk5yNThtT2lvRDBsc0R5Q2dnTzY4ZDM0ZHItU3E5MU5nNU1ZUUF6SFhqN1hHWndjV3JXOE10bVJURG5QNjlkTGRGdHI1VWxkZ0wyNTYzT3IyeU1RTXVIaXBpRnBSRDNJNHdLeVl5MjdtQ2JibHVveDJPZw?oc=5",
+          "published": "2026-12-20T19:32:02+00:00",
+          "score": 1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties are a cost headwind, but analysts see improved 2027 outlook."
+        },
+        {
+          "title": "Emiten Nikel Hadapi Kenaikan Royalti dan Peluang Pemulihan 2027",
+          "source": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzaUFqdjRYa2cwVVZKRV8tWFJ5ZFRzYVhPbXZ0V1FXeEVsdDVQZnVtckNRUThqWi1RUDRxVkVKMjhBQ0pEbHBHRi14UUNRX1cwRzNFbl9USDk2SURMd2FQMENoUUl0X0xK?oc=5",
+          "published": "2026-12-20T06:48:11+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties squeeze producer margins, partly offset by recovery hopes."
+        },
+        {
+          "title": "Kenaikan Royalti Nikel Tekan Margin Emiten pada 2027",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PemhNcVZlNXZpNThJWFVDLUJvNnhWNmdiakl2eU9kNUxCMGxhTk5SNklOS1hnR0JSRkZHanhIYzlES3JVd0ZpWFloZk1MUWJNamJseVRqMUE0enc4V1JCT01Hb2ROaVAwMGc?oc=5",
+          "published": "2026-12-20T06:44:27+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties reduce producer margins heading into 2027."
+        }
+      ]
+    },
+    {
+      "key": "BMRI",
+      "kind": "ticker",
+      "name": "Bank Mandiri",
+      "sector": "Banks",
+      "score": 0.592,
+      "baseline": 0.0,
+      "shift": 0.592,
+      "z": null,
+      "n_today": 16,
+      "n_window": 16,
+      "days_of_history": 0,
+      "label": "Leaning positive",
+      "headlines": [
+        {
+          "title": "Bank Mandiri dan BRI Tingkatkan Dividen Interim 2026",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMlctd3J3eGJhNll6ZEVmUzZRUFItMXNWRmZ1UVhoR3E2bmdYanJkOHZzV3FtcTdpdTRBYVhXMHFoWU56aHhib3duVjlWVkdRUlAyRWE1MUxRR2w2dW8tRThIdVRUSVpnYW50NHJzNUNjRzkwQTV6d0pGNzNvSWYtTFBPTQ?oc=5",
+          "published": "2026-12-20T11:46:29+00:00",
+          "score": 2,
+          "event": "dividend",
+          "so_what": "Raised interim dividends for BBRI and BMRI are clearly positive for shareholder returns."
+        },
+        {
+          "title": "Kinerja Solid, BBRI dan BMRI Pertebal Dividen Interim",
+          "source": "investor.id",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHVOaC1PcmtBbVNwdFBpNVY5X3lZUEkzUFJKZlJKb0FWRzF6MmpwRGxKUE9kX0VwcG1Kd18wWmEtZm5jcTdRT0lDY2MwY2JJMnl4R0FFdHNvTnRUWk9ObFE3c0ZSWFBSRFoydzRPTHNXcl9QT25ndFRrd2s3OFBxa0poVEJJWWhKdldUcmtFMkI?oc=5",
+          "published": "2026-12-20T11:43:00+00:00",
+          "score": 2,
+          "event": "dividend",
+          "so_what": "Solid results and higher interim dividends support BBRI and BMRI share prices."
+        },
+        {
+          "title": "​8 Saham Cum Dividen Akhir Desember 2026, Ada BBRI dan BMRI, Yield Tembus 11,4%",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjVPdXRmaWwzRHNRSXllNzRHMVF6WnhtMk5IbHpfUWFhS2pSaEpPZHVxYlV6eEVwV0dqT21ES25WdXd2MnVTbHdpbGdQX01xRTNOSjlRclRJVms4U3hNbnNtbEVzaWxQTUJWMnNTSUVTT3RxWGg3RVhvekFCZ0dMU0owWVR0WkdHVG0yTGJBSVBuWXdFdVBQNjNQOS1XelJKTk9KMXhLbFdqMlNqUjI00gGnAUFVX3lxTFA2QllKNmZnbFptRVJzMVluX0xtbG01Z1VTb0R0Vk83LTNoTnVlaXF1dFBiT1phTTJLRGxHY3c3TktubWl0czhGTWZqWWxCdEdaS05VUGhTNXAyenltNkpmTTJpeFRQNUktYng4VWZ3c1RoVjZtZG9WWl9IRjItYmpxRnVxd1cyZmtnSzFrbXBiQ3Zub1B5TVRaN1JUV2pUaHJfcmI2dTJZ?oc=5",
+          "published": "2026-12-20T22:00:46+00:00",
+          "score": 1,
+          "event": "dividend",
+          "so_what": "Strong year-end cum-dividend yields attract dividend buyers to BBRI and BMRI."
+        },
+        {
+          "title": "Saham Bank Meledak, IHSG Loncat 2,57 Persen Jelang Libur Natal",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUW95R1U2eTZmU0JuVkVEN2k1eWFfWTFXOUhoMXpfZ0taOEdTd0t4VWt5dmItd3B4Ym1aNWtMMEFnOFd6YjBEM0lCTWhYdkRUWVA3dkRmN1ZLMVpGa1JyakNCT3JQRWNfZTF2Z1NKRDFlZ2hiM0tJLW8zMWpobnl2ZTVqNExOd3c?oc=5",
+          "published": "2026-12-20T14:33:04+00:00",
+          "score": 1,
+          "event": "price_move_only",
+          "so_what": "Bank stocks rallied into holiday; cause not stated, modest positive momentum."
+        },
+        {
+          "title": "Dirut Bank Mandiri Riduan Beli 302.200 Saham BMRI Senilai Rp1,18 Miliar",
+          "source": "Journalist Independent",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFZNTTJibU56SzV3SnRzTmhlbkstRXFxT2kxVmp2elJwYklTOEs1TlpBSzJ3eXlpMTRGenhwOXFUcnVISWhodkJ5eWQzSTJmLWJHN0RhX1VFV3lHUTFYZlJScUpVRGd0b0RudWpzVXV3dDN6STMzdVBNdDlmcktrSGV4QVR1eGd6ZWhIZmZyNGVzSHQzSVFwbWNfLUhzRUJiMWlnTEhnLV9pTEhVOUVHMTZPLTBENzA?oc=5",
+          "published": "2026-12-20T13:16:14+00:00",
+          "score": 1,
+          "event": "flows",
+          "so_what": "Director share purchase signals insider confidence, mildly supportive for BMRI."
+        }
+      ]
+    },
+    {
+      "key": "BBCA",
+      "kind": "ticker",
+      "name": "Bank Central Asia",
+      "sector": "Banks",
+      "score": 0.585,
+      "baseline": 0.0,
+      "shift": 0.585,
+      "z": null,
+      "n_today": 13,
+      "n_window": 13,
+      "days_of_history": 0,
+      "label": "Leaning positive",
+      "headlines": [
+        {
+          "title": "Investor Asing Borong Saham BBCA dan TLKM di Tengah Aksi Jual",
+          "source": "rayatimes.id",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNThhbzNidUlRQURTNF92QzNrYXVDUU5fQS1EVVc3eHZNd2hqSjEyMUN5dVRHTE55dGtTVnNOLUhRdTh5U0h3QlpCdjU0aVFRUXY4VktwSlZwcjlrRlFWMEJzVWpoemg5LTdVVUV5UVBFTnhFSFZiRzRFNVBNb2dPb0hZOWl6MGxGMWdaZ3gxcFlpM0Q0?oc=5",
+          "published": "2026-12-20T21:08:23+00:00",
+          "score": 1,
+          "event": "flows",
+          "so_what": "Foreign buying of BBCA and TLKM amid selling supports these large caps short term."
+        },
+        {
+          "title": "Saham Bank Meledak, IHSG Loncat 2,57 Persen Jelang Libur Natal",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUW95R1U2eTZmU0JuVkVEN2k1eWFfWTFXOUhoMXpfZ0taOEdTd0t4VWt5dmItd3B4Ym1aNWtMMEFnOFd6YjBEM0lCTWhYdkRUWVA3dkRmN1ZLMVpGa1JyakNCT3JQRWNfZTF2Z1NKRDFlZ2hiM0tJLW8zMWpobnl2ZTVqNExOd3c?oc=5",
+          "published": "2026-12-20T14:33:04+00:00",
+          "score": 1,
+          "event": "price_move_only",
+          "so_what": "Bank stocks rallied into holiday; cause not stated, modest positive momentum."
+        },
+        {
+          "title": "Foto : Investor Asing Borong BBCA Rp 822 Miliar, Saham BMRI Dilepas Rp 1 Triliun Halaman 2",
+          "source": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdUxoemE1Um8zdGQ1Zllfc0g5c2VIVVR4YVlTaHNjVENpTGlqZjQwTi1BUklZU3VEbVJnQjVWT1d1Q2VCLTA3dGktRmVWOVM5UFlKUGFCYmJFZVNUalBKa0dFRXVFSDBWcmJ5SHUxdGxWd3lmc3BkQTJSM0N3WFBZcm9VZW5oWU9kbFpnSEhrVndfSmk1OGh3MWRnbDhYZlE5Q2hiWVJQWG9lMWw4RUZPNHlFWnQ1MlZSUjA5SlJ0Ym1sN0FNM0c2bng5aw?oc=5",
+          "published": "2026-12-20T06:52:19+00:00",
+          "score": 1,
+          "event": "flows",
+          "so_what": "Foreign buying of BBCA alongside selling of BMRI shifts relative bank sentiment."
+        },
+        {
+          "title": "Investor Asing Borong BBCA dan Lepas Saham BMRI",
+          "source": "cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEaWNscXNGTGpfbmFzRkx5QmJ2NGlaQWpDbGY5c2IxdUdCMmozZzY2Z2l4SW9EcjM0NDhxUUJCRUR5UG1Kb2dUOVZsNDF5QWQ3VzNEekZTaFpqMVRu?oc=5",
+          "published": "2026-12-20T06:45:52+00:00",
+          "score": 1,
+          "event": "flows",
+          "so_what": "Foreign buying of BBCA and selling of BMRI shifts relative bank sentiment."
+        },
+        {
+          "title": "Investor Asing Borong BBCA Rp 822 Miliar, Saham BMRI Dilepas Rp 1 Triliun",
+          "source": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOTlmSGtjZVpqOEx4dnBCRF9ldkRqQ3JrRGZ1dWVWejJlY1RoMFZmblBCSXlTUzJWMmxMLVU2NHNDWURLSFVtMzdVM2E0cVltVzZmQTRjVlJFem9vb2VsTVhoWkRENGlnc21RaVRiYURVWG5jUHpKbGtObDU0X2wzalZyY19tM29FZ183aDdSai10Y24tSnJGY09xYXhhSVpMYWtKOHNPYWIwQUdYZTczaTBwa1lYVWZubGFQZU5tZzZtTmpITFRvTWtzZnQ?oc=5",
+          "published": "2026-12-20T06:40:00+00:00",
+          "score": 1,
+          "event": "flows",
+          "so_what": "Foreign net buying in BBCA supports the stock while BMRI sees offsetting foreign selling."
+        }
+      ]
+    },
+    {
+      "key": "INCO",
+      "kind": "ticker",
+      "name": "Vale Indonesia",
+      "sector": "Metals & Nickel",
+      "score": -0.448,
+      "baseline": 0.0,
+      "shift": -0.448,
+      "z": null,
+      "n_today": 6,
+      "n_window": 6,
+      "days_of_history": 0,
+      "label": "Leaning negative",
+      "headlines": [
+        {
+          "title": "Royalti Nikel Naik dan Ubah Prospek Emiten pada 2027",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83T2xzbUFaZDlWYm5kVTdHWHB1MTJVVldWOTM2anFVMUxNTTEtN1hveXNqeTBENnNPRlcwNEpzVXdzUWNQRkliU1pzZ1hFWXBjOWhTU1ZEQzhNMEtJeXhNZDRqc2FVQW12RGc?oc=5",
+          "published": "2026-12-20T22:23:00+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties raise producer costs and weigh on 2027 margins."
+        },
+        {
+          "title": "Intip Rekomendasi Saham Emiten Sektor Nikel Saat Royalti Naik Hingga 19%",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWYzVFdmWDBLSTF6UHVPTld2VXliTGw3V2VXV25EQkM3SGctWUw5ay00NFR2TXRESWFPYkxuQmwzZ284ZkhtLVgyeFB5Q3FzOXNDTHNuamF3YzczaHZYOHRyc1AxZVFTQTFid1duZjJkeWFjbnhiaGxOdVJwVUotTkRPODZYZHBQT3BKZGFEczkxRGg1VVAxOE5UbzlxdTN5QVppblNnWm5IRWfSAaMBQVVfeXFMTjlTMXZUSTdaLUhCVDNnYVN6d3NhSzRYcjJhOGQwajBEVFFpc3pkQW9adGVLeFZfUmpSOW1obWpRTHVuc0RiSTZUamxNUHdBYnhhWkZMZlk5elI1dThYUTZVeXhrVHA2bU9wUzZQUmlTU1dLTmVzVy02ZXlnRUlEOG9zaWpvemxzVFZPc2J6T1ppdzhNVnlvTjJhVmlPeDQwV3BMRQ?oc=5",
+          "published": "2026-12-20T22:15:27+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "A 19% royalty increase cuts nickel miners' margins and earnings prospects."
+        },
+        {
+          "title": "Royalti Nikel Naik hingga 19%, Analis Sebut Prospek Emiten Membaik pada 2027",
+          "source": "Inforiau",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkhzaGVvU29vOThOOEpZWmJjcXRQTWJnejUtdzdFRnpyX19DS3F3S0NiUTNLbk5yNThtT2lvRDBsc0R5Q2dnTzY4ZDM0ZHItU3E5MU5nNU1ZUUF6SFhqN1hHWndjV3JXOE10bVJURG5QNjlkTGRGdHI1VWxkZ0wyNTYzT3IyeU1RTXVIaXBpRnBSRDNJNHdLeVl5MjdtQ2JibHVveDJPZw?oc=5",
+          "published": "2026-12-20T19:32:02+00:00",
+          "score": 1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties are a cost headwind, but analysts see improved 2027 outlook."
+        },
+        {
+          "title": "Emiten Nikel Hadapi Kenaikan Royalti dan Peluang Pemulihan 2027",
+          "source": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzaUFqdjRYa2cwVVZKRV8tWFJ5ZFRzYVhPbXZ0V1FXeEVsdDVQZnVtckNRUThqWi1RUDRxVkVKMjhBQ0pEbHBHRi14UUNRX1cwRzNFbl9USDk2SURMd2FQMENoUUl0X0xK?oc=5",
+          "published": "2026-12-20T06:48:11+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties squeeze producer margins, partly offset by recovery hopes."
+        },
+        {
+          "title": "Kenaikan Royalti Nikel Tekan Margin Emiten pada 2027",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PemhNcVZlNXZpNThJWFVDLUJvNnhWNmdiakl2eU9kNUxCMGxhTk5SNklOS1hnR0JSRkZHanhIYzlES3JVd0ZpWFloZk1MUWJNamJseVRqMUE0enc4V1JCT01Hb2ROaVAwMGc?oc=5",
+          "published": "2026-12-20T06:44:27+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties reduce producer margins heading into 2027."
+        }
+      ]
+    },
+    {
+      "key": "BSDE",
+      "kind": "ticker",
+      "name": "Bumi Serpong Damai",
+      "sector": "Property",
+      "score": -0.388,
+      "baseline": 0.0,
+      "shift": -0.388,
+      "z": null,
+      "n_today": 2,
+      "n_window": 2,
+      "days_of_history": 0,
+      "label": "Leaning negative",
+      "headlines": [
+        {
+          "title": "Pengembang BSD City Digugat Rp2 Miliar ke PN Jaksel, Penggugat Enam Orang",
+          "source": "Rmol.id",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkl1VUtpRGhkaGNkMmVwaHFQS19HOGhfQTcwRVMzaHhKSl9fSWh6RDhLSHRxaWdXYzFNWTdvY1h2Y1R5T1UzcUtKZGtTUUVxbEhNMVd6T0VZOXVvWFJnOVhlMjMwbFdDQjhzRkZhYkIwaXVBLTBGNkZRUF9wcS1CSkhfb29ZdllVZkdzVGF5a2h3S1NTay1qR00ySGJGVzhQX3ozUEZ4R1A2d2ZsMm1MZWRR?oc=5",
+          "published": "2026-12-20T06:48:00+00:00",
+          "score": -1,
+          "event": "legal_or_governance",
+          "so_what": "Small Rp2 billion lawsuit against BSD City developer is immaterial to valuation."
+        },
+        {
+          "title": "Pengembang BSD City Hadapi Gugatan Perdata Rp2 Miliar",
+          "source": "terkenal.co.id",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcHpXdXJobC1fNlZGZjBlaWFaQjFoS3JhcjFFM1hkVHJQZ0tiRDZ3RW5xX0JLbk01V0hBVVJQaTYyMlBMM2ZsMG1STi1qeWhpMFlFZzl4X1JlbkhNSEVBVkN3WkpBaWVkSk1fNC1KUGpNbXY5OXVkdHZEamVUVkIwdWVBRjhJejBGbnFHaA?oc=5",
+          "published": "2026-12-20T18:40:25+00:00",
+          "score": 0,
+          "event": "legal_or_governance",
+          "so_what": "Small Rp2 billion lawsuit against BSDE developer is immaterial to valuation."
+        }
+      ]
+    },
+    {
+      "key": "ANTM",
+      "kind": "ticker",
+      "name": "Aneka Tambang",
+      "sector": "Metals & Nickel",
+      "score": -0.345,
+      "baseline": 0.0,
+      "shift": -0.345,
+      "z": null,
+      "n_today": 11,
+      "n_window": 11,
+      "days_of_history": 0,
+      "label": "Leaning negative",
+      "headlines": [
+        {
+          "title": "Royalti Nikel Naik dan Ubah Prospek Emiten pada 2027",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83T2xzbUFaZDlWYm5kVTdHWHB1MTJVVldWOTM2anFVMUxNTTEtN1hveXNqeTBENnNPRlcwNEpzVXdzUWNQRkliU1pzZ1hFWXBjOWhTU1ZEQzhNMEtJeXhNZDRqc2FVQW12RGc?oc=5",
+          "published": "2026-12-20T22:23:00+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties raise producer costs and weigh on 2027 margins."
+        },
+        {
+          "title": "Intip Rekomendasi Saham Emiten Sektor Nikel Saat Royalti Naik Hingga 19%",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWYzVFdmWDBLSTF6UHVPTld2VXliTGw3V2VXV25EQkM3SGctWUw5ay00NFR2TXRESWFPYkxuQmwzZ284ZkhtLVgyeFB5Q3FzOXNDTHNuamF3YzczaHZYOHRyc1AxZVFTQTFid1duZjJkeWFjbnhiaGxOdVJwVUotTkRPODZYZHBQT3BKZGFEczkxRGg1VVAxOE5UbzlxdTN5QVppblNnWm5IRWfSAaMBQVVfeXFMTjlTMXZUSTdaLUhCVDNnYVN6d3NhSzRYcjJhOGQwajBEVFFpc3pkQW9adGVLeFZfUmpSOW1obWpRTHVuc0RiSTZUamxNUHdBYnhhWkZMZlk5elI1dThYUTZVeXhrVHA2bU9wUzZQUmlTU1dLTmVzVy02ZXlnRUlEOG9zaWpvemxzVFZPc2J6T1ppdzhNVnlvTjJhVmlPeDQwV3BMRQ?oc=5",
+          "published": "2026-12-20T22:15:27+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "A 19% royalty increase cuts nickel miners' margins and earnings prospects."
+        },
+        {
+          "title": "Royalti Nikel Naik hingga 19%, Analis Sebut Prospek Emiten Membaik pada 2027",
+          "source": "Inforiau",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkhzaGVvU29vOThOOEpZWmJjcXRQTWJnejUtdzdFRnpyX19DS3F3S0NiUTNLbk5yNThtT2lvRDBsc0R5Q2dnTzY4ZDM0ZHItU3E5MU5nNU1ZUUF6SFhqN1hHWndjV3JXOE10bVJURG5QNjlkTGRGdHI1VWxkZ0wyNTYzT3IyeU1RTXVIaXBpRnBSRDNJNHdLeVl5MjdtQ2JibHVveDJPZw?oc=5",
+          "published": "2026-12-20T19:32:02+00:00",
+          "score": 1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties are a cost headwind, but analysts see improved 2027 outlook."
+        },
+        {
+          "title": "Emiten Nikel Hadapi Kenaikan Royalti dan Peluang Pemulihan 2027",
+          "source": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzaUFqdjRYa2cwVVZKRV8tWFJ5ZFRzYVhPbXZ0V1FXeEVsdDVQZnVtckNRUThqWi1RUDRxVkVKMjhBQ0pEbHBHRi14UUNRX1cwRzNFbl9USDk2SURMd2FQMENoUUl0X0xK?oc=5",
+          "published": "2026-12-20T06:48:11+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties squeeze producer margins, partly offset by recovery hopes."
+        },
+        {
+          "title": "Kenaikan Royalti Nikel Tekan Margin Emiten pada 2027",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PemhNcVZlNXZpNThJWFVDLUJvNnhWNmdiakl2eU9kNUxCMGxhTk5SNklOS1hnR0JSRkZHanhIYzlES3JVd0ZpWFloZk1MUWJNamJseVRqMUE0enc4V1JCT01Hb2ROaVAwMGc?oc=5",
+          "published": "2026-12-20T06:44:27+00:00",
+          "score": -1,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties reduce producer margins heading into 2027."
+        }
+      ]
+    },
+    {
+      "key": "TLKM",
+      "kind": "ticker",
+      "name": "Telkom Indonesia",
+      "sector": "Telco & Towers",
+      "score": 0.096,
+      "baseline": 0.0,
+      "shift": 0.096,
+      "z": null,
+      "n_today": 7,
+      "n_window": 7,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Investor Asing Borong Saham BBCA dan TLKM di Tengah Aksi Jual",
+          "source": "rayatimes.id",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNThhbzNidUlRQURTNF92QzNrYXVDUU5fQS1EVVc3eHZNd2hqSjEyMUN5dVRHTE55dGtTVnNOLUhRdTh5U0h3QlpCdjU0aVFRUXY4VktwSlZwcjlrRlFWMEJzVWpoemg5LTdVVUV5UVBFTnhFSFZiRzRFNVBNb2dPb0hZOWl6MGxGMWdaZ3gxcFlpM0Q0?oc=5",
+          "published": "2026-12-20T21:08:23+00:00",
+          "score": 1,
+          "event": "flows",
+          "so_what": "Foreign buying of BBCA and TLKM amid selling supports these large caps short term."
+        },
+        {
+          "title": "MSCI Indonesia Terancam Standalone, Outflow Bisa 14 Miliar Dolar",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEQ3UnAzaVUyN1RoZzQxMVk2NlhwNGZPWnRlUnQyLS1ldE5HNzVQLU1mblVBT3E4a08zVGhGcnAtcUlxUFJZNjJpMHpMUWxYakk3TU1ROGUydU1heVlmeXRnODFWeUV5U19vUDNiWFMzQUI0NGlab2dONjE1S0poU1dNVTNGZlItN1Q0?oc=5",
+          "published": "2026-12-19T23:39:25+00:00",
+          "score": -1,
+          "event": "flows",
+          "so_what": "Possible MSCI standalone status could trigger large foreign outflows from Indonesian equities."
+        },
+        {
+          "title": "IHSG Cenderung Lanjutkan Technical Rebound Menuju 5.205, Tiga Saham Pilihan TLKM hingga TPIA",
+          "source": "InvestorTrust",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUi1LRm4zUnQ0cVh6SVJYczE0RTlkcEg4aUdOZlVYX2ktdFdMMktIV0kxanlraWY0b3p6NEpVblBza2Ewamk1NjJ5T2hRSFNBRGljWXJuZllia09nRk9DVXBleW90X3ItNmQ0cjdud0NHS1liYVlScU14T3J3VWluVU9ucVZVVkJ2OXZ4dXUxR1ZSdWRNY2xEMDdTa2NCRDhVcktZTFhRdTBtNi1qQU5JMDRfM2JPcXo5amtaTU4xYTUwdWNNTzM2cw?oc=5",
+          "published": "2026-12-20T23:18:00+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "Technical rebound target and stock picks carry no new fundamental catalyst."
+        },
+        {
+          "title": "IHSG Berpeluang Rebound ke 5.273, Simak Rekomendasi Saham TLKM, BMRI dan TPIA",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYnRjUEFuRzhwOUE5OUhnWnhiaXF5TC1QLXdCUnJ2NG4xQ0xCaWh3d29SdUlDUUlBZWR0TnFhZ2VnRkN2LVdRX3duN0dzNEg4YlpJNy03OGxJTEhpX3FYZWVZcUxQRHRDLWNNemtVRWhmdm43MXBWdGR2OC0ya3VQZGFDN0NCNy1VYjNTTTNnZlRLVHh2WGQ5dlVqN01yNzVoY0lFYlNTSkllYmhLX2dN0gGnAUFVX3lxTE1ucFJFaW93aWpuUHZlV1g3czQySk9ISnladGNMd1lwVTZBb3hINXJfOGVreXphUEZlOXl5YjZHSmtFYzRHVGhESTg5YW1Wdkg3QzhsR0tIWXJRYkFmczVkT2VVSUtFY0JLRTFsRkVTeVpjVWZMb3N0cTZsbWJoSVpMTVFYYmZPMUxIU2FFSnJweWwxRVhINGRSYk1GQkxYYzR1NjFwclJ3?oc=5",
+          "published": "2026-12-20T23:11:11+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "Technical rebound forecast and stock picks with no new company news."
+        },
+        {
+          "title": "IHSG Diprediksi Naik Terkerek Santa Claus Rally, Cermati Saham ANTM hingga TLKM",
+          "source": "Katadata.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmp0bTdjTVpMUmZnYzFqTFlTanpCSVZ0U2htQk5Pc1VMdGVKWElqSTdGb2JnWVAzRE85X2VfTVl5dlNMY0x2SUROMkk3M0VvN2ZmeUlnbUxvUXVlODhIWkZTeW13R1hVSnVjdXNCVkprVHFhUi1OanE3QXlvRWpxb1B5b2ItMVpzbHZOTEJKcC1wOF9xMWNBTlV1Mjg3Y2hiYmo2aXN3QS05cGs2Vng1eTFHV1hXbWl0cWVrOGZpZnZsMWk5N2hjSlJXNNIB0AFBVV95cUxOcEl2S2VjZUNhMTdESldsWk9BTGotRkV2OEpib3RId0dMX09QcmhHUHpuY29NRmZSTld0UGx4THpURm5FczVGSzN1eGNiNHFMcW02QTViWDdvS0dWM3QtZl9ZeVJTZkJCdGpCelgzVVVQWDVkYk9janpGYTRzMlBJNXFQY0N6UFdWN3BKTlgtVlNYLWItQnVYVHRQNEtDRG9KcW51SVNIaUVraTJvQWh0d2NMVkpCNHcwY3lBaDgxTFlLWnpjaWRScGh0UEhNYU5q?oc=5",
+          "published": "2026-12-20T22:58:00+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "Seasonal rally call and stock picks offer no new company-specific information."
+        }
+      ]
+    },
+    {
+      "key": "AALI",
+      "kind": "ticker",
+      "name": "Astra Agro Lestari",
+      "sector": "Plantation (CPO)",
+      "score": -0.09,
+      "baseline": 0.0,
+      "shift": -0.09,
+      "z": null,
+      "n_today": 6,
+      "n_window": 6,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Ekspor Sawit RI Anjlok 34,80 Persen di Oktober 2026, InI Penjelasan GAPKI",
+          "source": "agrofarm.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZXVVl2UnliUUJldy1kTXR2WV9ZTlNNLXJJdVZFNk1IYnRGbjBJeXZIUmlWMW9CMHFuYWd1UDNla0ZPcm9wMXlma1hoMkFuMWp0dWM3OTA1WkMxa0haeURtbUctcG1kc1JxdjhxLWh0YlZvYmdLRk8zTWlJaDZra0puU3FtTVdVQzlPd3Q4dE1Ianl1d181dU04RGl4OUg4SjNPQThfTlRYUQ?oc=5",
+          "published": "2026-12-20T10:43:30+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "A 34.8% drop in palm exports signals weaker CPO demand and pressure on plantation earnings."
+        },
+        {
+          "title": "Harga TBS Sawit Babel Periode 16–31 Desember 2026 Turun Menjadi Rp3.401/Kg, Berikut Daftar Harganya - https://jambiekspres.disway.id/",
+          "source": "Jambi Ekspres",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNzlIYXNUZDhLTW5VVVk3WWg0OS1nVVlKUVJJNlJXelhHeHdxV1lVUEFlWnlRZG9UVXoyZVo1X0Roa0k4U3M0cmpTamt0XzhDd2w4TUFhQVhaU1FnN3RFdVBuNjVnelp2aDZlOG4wcFdxdGN3LVNZcTQtRmxXTnNWb1dHZkN3RkU5bGg0em5mS0RaSjJWUFEyY3hnMU5MSEp4TUFiQi1tTktaM3RBbXdZQ3FaTFpJMUlMcE1yVjlCTnJvOFdTQUZSMnpsS1JFWktyc1hTSV81SWFEUzY0S0E5cHdfX05SUdIB0wFBVV95cUxQbW5HYjdGeUlHNUJyRm1ONndhaHFHRlBmRlQ4MURtYm9DUkwyVW14cW1iVkZRMHNTTjRkRFBldktTX1NYREZUS29TSzdwS3pad0J1WlBWY2xlWU9JSW1pRmliY2pUVVN5RDdZQjNnbzgxRHB3c0FHMmJVWVpSQXk3N3F5cVFuRnhONjB3TlRKUFVNWDVIZGZyc0R0RGpmNzZQNkFQN0otVl8zdVBFRzFHWThrY0NMaEt5dlp4ejNZazB3YjNySERCaXBJNHd4LUdIaHJn?oc=5",
+          "published": "2026-12-20T07:53:00+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "Lower fresh palm fruit prices in Sumatra trim planters' revenue outlook."
+        },
+        {
+          "title": "Harga TBS Sawit Bengkulu Periode 15–31 Desember 2026 Turun Jadi Rp3.194,18/Kg, Ini Rincian Lengkapnya - https://jambiekspres.disway.id/",
+          "source": "Jambi Ekspres",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd0tfcDAxS0lrNEh2NUVLdXFIYUNTRFdOOTZrbFV4LVdZUGZjQVdJbE10cDVKTkRIVVhHamtPT2E2WHdoVks1Sk9acEpjdFpYSzRCbVprQml5MHAzVHdIZEtVWnQtaXlUOTQyUGJQM2lrNy1fYTdfLUNVanJzcmpSVDhfTENLcGFtNlIwcFBtMEsxZXFyemc5bHhJSlVPbk10WUd2WkdRVF9fLXoyUFBPR0lndzhHR0FVMEVMUU44XzZCdzZzOFA5X280RUFtalphNi1JVDI2bWM1OEI2RFpQcUNVVWY0TnPSAdQBQVVfeXFMT19oaV94cXUtaEUzS200WXVObXUzY25ocU0xUVFjNXh6UGVMd3ltdk9IdHM2RDBuQXRkSWlxVzctc1hEbk9yZTVic0VJdzNUOVlKMGE3aV9Na0ZhVDFrUHdsWFp3MTJHNWpiS0hDZHJTdVRkbzc4cGltVnppUFNIMG9mM3ltSjhONkhQRUxZdmpWX2lHMGNTUWRmcmZUM1hfaTVKRU9uVzJBVE04QXBENUpwTWtjVGs5eURJcW1RTVBqMEZyalZpN2thNHdxRXdORGZrWDA?oc=5",
+          "published": "2026-12-20T07:16:00+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "Lower Bengkulu fresh palm fruit prices pressure planter revenue expectations."
+        },
+        {
+          "title": "Harga CPO Hari Ini 20 Desember 2026: Naik 6,8% Sepekan ke MYR4.553 per Ton",
+          "source": "Industry.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYm5ua2lJb3JnSGk4V1I0OXNkMDFrZEJ6QkhrTzNVQ0l3Y0dXWHFJeHBlZDB6ejh1MmdFZWc1cWN5VERSYmU3TGNiUlZlTGg2YUpiVGM0TlBGelowNEpZRDJ1Z0hBbEV4emJTdkhuSXRRY25ScnJwSjlkckJfWVVSOGZZSTBsTTZnUUdRQTNHcWxLN3BaWHRaNE1MdUwzTVJOekJMejc3ckxsUExXZ3c?oc=5",
+          "published": "2026-12-20T05:38:00+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Sharp weekly CPO price gain lifts planters' revenue outlook."
+        },
+        {
+          "title": "Harga CPO Mulai Ugal-ugalan, Sepekan Melesat 6,8% - Pasar Komoditas | Harga Minyak Kelapa Sawit Berita",
+          "source": "Head Topics",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYllPUGdyYl9rczhIcDFQWDhzaUJ5VlRDaG0xc05aY2Jwa2JPMHh2NTUzazczLTc4YUJ4anpPYlBsZmdldWJLTTdvY3dKemN1c2l1Y0tqTlVvaW92dlhhQjJmajlPSWJkOVdsRVlzVHd0Mkl0T2VXX0JjQnNyX1lJNDRkUFNuM1F4Y3VkRmF5blA?oc=5",
+          "published": "2026-12-20T03:14:02+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Sharp weekly CPO price rally lifts margins for palm oil producers."
+        }
+      ]
+    },
+    {
+      "key": "DSNG",
+      "kind": "ticker",
+      "name": "Dharma Satya Nusantara",
+      "sector": "Plantation (CPO)",
+      "score": -0.09,
+      "baseline": 0.0,
+      "shift": -0.09,
+      "z": null,
+      "n_today": 6,
+      "n_window": 6,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Ekspor Sawit RI Anjlok 34,80 Persen di Oktober 2026, InI Penjelasan GAPKI",
+          "source": "agrofarm.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZXVVl2UnliUUJldy1kTXR2WV9ZTlNNLXJJdVZFNk1IYnRGbjBJeXZIUmlWMW9CMHFuYWd1UDNla0ZPcm9wMXlma1hoMkFuMWp0dWM3OTA1WkMxa0haeURtbUctcG1kc1JxdjhxLWh0YlZvYmdLRk8zTWlJaDZra0puU3FtTVdVQzlPd3Q4dE1Ianl1d181dU04RGl4OUg4SjNPQThfTlRYUQ?oc=5",
+          "published": "2026-12-20T10:43:30+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "A 34.8% drop in palm exports signals weaker CPO demand and pressure on plantation earnings."
+        },
+        {
+          "title": "Harga TBS Sawit Babel Periode 16–31 Desember 2026 Turun Menjadi Rp3.401/Kg, Berikut Daftar Harganya - https://jambiekspres.disway.id/",
+          "source": "Jambi Ekspres",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNzlIYXNUZDhLTW5VVVk3WWg0OS1nVVlKUVJJNlJXelhHeHdxV1lVUEFlWnlRZG9UVXoyZVo1X0Roa0k4U3M0cmpTamt0XzhDd2w4TUFhQVhaU1FnN3RFdVBuNjVnelp2aDZlOG4wcFdxdGN3LVNZcTQtRmxXTnNWb1dHZkN3RkU5bGg0em5mS0RaSjJWUFEyY3hnMU5MSEp4TUFiQi1tTktaM3RBbXdZQ3FaTFpJMUlMcE1yVjlCTnJvOFdTQUZSMnpsS1JFWktyc1hTSV81SWFEUzY0S0E5cHdfX05SUdIB0wFBVV95cUxQbW5HYjdGeUlHNUJyRm1ONndhaHFHRlBmRlQ4MURtYm9DUkwyVW14cW1iVkZRMHNTTjRkRFBldktTX1NYREZUS29TSzdwS3pad0J1WlBWY2xlWU9JSW1pRmliY2pUVVN5RDdZQjNnbzgxRHB3c0FHMmJVWVpSQXk3N3F5cVFuRnhONjB3TlRKUFVNWDVIZGZyc0R0RGpmNzZQNkFQN0otVl8zdVBFRzFHWThrY0NMaEt5dlp4ejNZazB3YjNySERCaXBJNHd4LUdIaHJn?oc=5",
+          "published": "2026-12-20T07:53:00+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "Lower fresh palm fruit prices in Sumatra trim planters' revenue outlook."
+        },
+        {
+          "title": "Harga TBS Sawit Bengkulu Periode 15–31 Desember 2026 Turun Jadi Rp3.194,18/Kg, Ini Rincian Lengkapnya - https://jambiekspres.disway.id/",
+          "source": "Jambi Ekspres",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd0tfcDAxS0lrNEh2NUVLdXFIYUNTRFdOOTZrbFV4LVdZUGZjQVdJbE10cDVKTkRIVVhHamtPT2E2WHdoVks1Sk9acEpjdFpYSzRCbVprQml5MHAzVHdIZEtVWnQtaXlUOTQyUGJQM2lrNy1fYTdfLUNVanJzcmpSVDhfTENLcGFtNlIwcFBtMEsxZXFyemc5bHhJSlVPbk10WUd2WkdRVF9fLXoyUFBPR0lndzhHR0FVMEVMUU44XzZCdzZzOFA5X280RUFtalphNi1JVDI2bWM1OEI2RFpQcUNVVWY0TnPSAdQBQVVfeXFMT19oaV94cXUtaEUzS200WXVObXUzY25ocU0xUVFjNXh6UGVMd3ltdk9IdHM2RDBuQXRkSWlxVzctc1hEbk9yZTVic0VJdzNUOVlKMGE3aV9Na0ZhVDFrUHdsWFp3MTJHNWpiS0hDZHJTdVRkbzc4cGltVnppUFNIMG9mM3ltSjhONkhQRUxZdmpWX2lHMGNTUWRmcmZUM1hfaTVKRU9uVzJBVE04QXBENUpwTWtjVGs5eURJcW1RTVBqMEZyalZpN2thNHdxRXdORGZrWDA?oc=5",
+          "published": "2026-12-20T07:16:00+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "Lower Bengkulu fresh palm fruit prices pressure planter revenue expectations."
+        },
+        {
+          "title": "Harga CPO Hari Ini 20 Desember 2026: Naik 6,8% Sepekan ke MYR4.553 per Ton",
+          "source": "Industry.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYm5ua2lJb3JnSGk4V1I0OXNkMDFrZEJ6QkhrTzNVQ0l3Y0dXWHFJeHBlZDB6ejh1MmdFZWc1cWN5VERSYmU3TGNiUlZlTGg2YUpiVGM0TlBGelowNEpZRDJ1Z0hBbEV4emJTdkhuSXRRY25ScnJwSjlkckJfWVVSOGZZSTBsTTZnUUdRQTNHcWxLN3BaWHRaNE1MdUwzTVJOekJMejc3ckxsUExXZ3c?oc=5",
+          "published": "2026-12-20T05:38:00+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Sharp weekly CPO price gain lifts planters' revenue outlook."
+        },
+        {
+          "title": "Harga CPO Mulai Ugal-ugalan, Sepekan Melesat 6,8% - Pasar Komoditas | Harga Minyak Kelapa Sawit Berita",
+          "source": "Head Topics",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYllPUGdyYl9rczhIcDFQWDhzaUJ5VlRDaG0xc05aY2Jwa2JPMHh2NTUzazczLTc4YUJ4anpPYlBsZmdldWJLTTdvY3dKemN1c2l1Y0tqTlVvaW92dlhhQjJmajlPSWJkOVdsRVlzVHd0Mkl0T2VXX0JjQnNyX1lJNDRkUFNuM1F4Y3VkRmF5blA?oc=5",
+          "published": "2026-12-20T03:14:02+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Sharp weekly CPO price rally lifts margins for palm oil producers."
+        }
+      ]
+    },
+    {
+      "key": "LSIP",
+      "kind": "ticker",
+      "name": "PP London Sumatra",
+      "sector": "Plantation (CPO)",
+      "score": -0.09,
+      "baseline": 0.0,
+      "shift": -0.09,
+      "z": null,
+      "n_today": 6,
+      "n_window": 6,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Ekspor Sawit RI Anjlok 34,80 Persen di Oktober 2026, InI Penjelasan GAPKI",
+          "source": "agrofarm.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZXVVl2UnliUUJldy1kTXR2WV9ZTlNNLXJJdVZFNk1IYnRGbjBJeXZIUmlWMW9CMHFuYWd1UDNla0ZPcm9wMXlma1hoMkFuMWp0dWM3OTA1WkMxa0haeURtbUctcG1kc1JxdjhxLWh0YlZvYmdLRk8zTWlJaDZra0puU3FtTVdVQzlPd3Q4dE1Ianl1d181dU04RGl4OUg4SjNPQThfTlRYUQ?oc=5",
+          "published": "2026-12-20T10:43:30+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "A 34.8% drop in palm exports signals weaker CPO demand and pressure on plantation earnings."
+        },
+        {
+          "title": "Harga TBS Sawit Babel Periode 16–31 Desember 2026 Turun Menjadi Rp3.401/Kg, Berikut Daftar Harganya - https://jambiekspres.disway.id/",
+          "source": "Jambi Ekspres",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNzlIYXNUZDhLTW5VVVk3WWg0OS1nVVlKUVJJNlJXelhHeHdxV1lVUEFlWnlRZG9UVXoyZVo1X0Roa0k4U3M0cmpTamt0XzhDd2w4TUFhQVhaU1FnN3RFdVBuNjVnelp2aDZlOG4wcFdxdGN3LVNZcTQtRmxXTnNWb1dHZkN3RkU5bGg0em5mS0RaSjJWUFEyY3hnMU5MSEp4TUFiQi1tTktaM3RBbXdZQ3FaTFpJMUlMcE1yVjlCTnJvOFdTQUZSMnpsS1JFWktyc1hTSV81SWFEUzY0S0E5cHdfX05SUdIB0wFBVV95cUxQbW5HYjdGeUlHNUJyRm1ONndhaHFHRlBmRlQ4MURtYm9DUkwyVW14cW1iVkZRMHNTTjRkRFBldktTX1NYREZUS29TSzdwS3pad0J1WlBWY2xlWU9JSW1pRmliY2pUVVN5RDdZQjNnbzgxRHB3c0FHMmJVWVpSQXk3N3F5cVFuRnhONjB3TlRKUFVNWDVIZGZyc0R0RGpmNzZQNkFQN0otVl8zdVBFRzFHWThrY0NMaEt5dlp4ejNZazB3YjNySERCaXBJNHd4LUdIaHJn?oc=5",
+          "published": "2026-12-20T07:53:00+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "Lower fresh palm fruit prices in Sumatra trim planters' revenue outlook."
+        },
+        {
+          "title": "Harga TBS Sawit Bengkulu Periode 15–31 Desember 2026 Turun Jadi Rp3.194,18/Kg, Ini Rincian Lengkapnya - https://jambiekspres.disway.id/",
+          "source": "Jambi Ekspres",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd0tfcDAxS0lrNEh2NUVLdXFIYUNTRFdOOTZrbFV4LVdZUGZjQVdJbE10cDVKTkRIVVhHamtPT2E2WHdoVks1Sk9acEpjdFpYSzRCbVprQml5MHAzVHdIZEtVWnQtaXlUOTQyUGJQM2lrNy1fYTdfLUNVanJzcmpSVDhfTENLcGFtNlIwcFBtMEsxZXFyemc5bHhJSlVPbk10WUd2WkdRVF9fLXoyUFBPR0lndzhHR0FVMEVMUU44XzZCdzZzOFA5X280RUFtalphNi1JVDI2bWM1OEI2RFpQcUNVVWY0TnPSAdQBQVVfeXFMT19oaV94cXUtaEUzS200WXVObXUzY25ocU0xUVFjNXh6UGVMd3ltdk9IdHM2RDBuQXRkSWlxVzctc1hEbk9yZTVic0VJdzNUOVlKMGE3aV9Na0ZhVDFrUHdsWFp3MTJHNWpiS0hDZHJTdVRkbzc4cGltVnppUFNIMG9mM3ltSjhONkhQRUxZdmpWX2lHMGNTUWRmcmZUM1hfaTVKRU9uVzJBVE04QXBENUpwTWtjVGs5eURJcW1RTVBqMEZyalZpN2thNHdxRXdORGZrWDA?oc=5",
+          "published": "2026-12-20T07:16:00+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "Lower Bengkulu fresh palm fruit prices pressure planter revenue expectations."
+        },
+        {
+          "title": "Harga CPO Hari Ini 20 Desember 2026: Naik 6,8% Sepekan ke MYR4.553 per Ton",
+          "source": "Industry.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYm5ua2lJb3JnSGk4V1I0OXNkMDFrZEJ6QkhrTzNVQ0l3Y0dXWHFJeHBlZDB6ejh1MmdFZWc1cWN5VERSYmU3TGNiUlZlTGg2YUpiVGM0TlBGelowNEpZRDJ1Z0hBbEV4emJTdkhuSXRRY25ScnJwSjlkckJfWVVSOGZZSTBsTTZnUUdRQTNHcWxLN3BaWHRaNE1MdUwzTVJOekJMejc3ckxsUExXZ3c?oc=5",
+          "published": "2026-12-20T05:38:00+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Sharp weekly CPO price gain lifts planters' revenue outlook."
+        },
+        {
+          "title": "Harga CPO Mulai Ugal-ugalan, Sepekan Melesat 6,8% - Pasar Komoditas | Harga Minyak Kelapa Sawit Berita",
+          "source": "Head Topics",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYllPUGdyYl9rczhIcDFQWDhzaUJ5VlRDaG0xc05aY2Jwa2JPMHh2NTUzazczLTc4YUJ4anpPYlBsZmdldWJLTTdvY3dKemN1c2l1Y0tqTlVvaW92dlhhQjJmajlPSWJkOVdsRVlzVHd0Mkl0T2VXX0JjQnNyX1lJNDRkUFNuM1F4Y3VkRmF5blA?oc=5",
+          "published": "2026-12-20T03:14:02+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Sharp weekly CPO price rally lifts margins for palm oil producers."
+        }
+      ]
+    },
+    {
+      "key": "TAPG",
+      "kind": "ticker",
+      "name": "Triputra Agro Persada",
+      "sector": "Plantation (CPO)",
+      "score": -0.09,
+      "baseline": 0.0,
+      "shift": -0.09,
+      "z": null,
+      "n_today": 6,
+      "n_window": 6,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Ekspor Sawit RI Anjlok 34,80 Persen di Oktober 2026, InI Penjelasan GAPKI",
+          "source": "agrofarm.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZXVVl2UnliUUJldy1kTXR2WV9ZTlNNLXJJdVZFNk1IYnRGbjBJeXZIUmlWMW9CMHFuYWd1UDNla0ZPcm9wMXlma1hoMkFuMWp0dWM3OTA1WkMxa0haeURtbUctcG1kc1JxdjhxLWh0YlZvYmdLRk8zTWlJaDZra0puU3FtTVdVQzlPd3Q4dE1Ianl1d181dU04RGl4OUg4SjNPQThfTlRYUQ?oc=5",
+          "published": "2026-12-20T10:43:30+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "A 34.8% drop in palm exports signals weaker CPO demand and pressure on plantation earnings."
+        },
+        {
+          "title": "Harga TBS Sawit Babel Periode 16–31 Desember 2026 Turun Menjadi Rp3.401/Kg, Berikut Daftar Harganya - https://jambiekspres.disway.id/",
+          "source": "Jambi Ekspres",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNzlIYXNUZDhLTW5VVVk3WWg0OS1nVVlKUVJJNlJXelhHeHdxV1lVUEFlWnlRZG9UVXoyZVo1X0Roa0k4U3M0cmpTamt0XzhDd2w4TUFhQVhaU1FnN3RFdVBuNjVnelp2aDZlOG4wcFdxdGN3LVNZcTQtRmxXTnNWb1dHZkN3RkU5bGg0em5mS0RaSjJWUFEyY3hnMU5MSEp4TUFiQi1tTktaM3RBbXdZQ3FaTFpJMUlMcE1yVjlCTnJvOFdTQUZSMnpsS1JFWktyc1hTSV81SWFEUzY0S0E5cHdfX05SUdIB0wFBVV95cUxQbW5HYjdGeUlHNUJyRm1ONndhaHFHRlBmRlQ4MURtYm9DUkwyVW14cW1iVkZRMHNTTjRkRFBldktTX1NYREZUS29TSzdwS3pad0J1WlBWY2xlWU9JSW1pRmliY2pUVVN5RDdZQjNnbzgxRHB3c0FHMmJVWVpSQXk3N3F5cVFuRnhONjB3TlRKUFVNWDVIZGZyc0R0RGpmNzZQNkFQN0otVl8zdVBFRzFHWThrY0NMaEt5dlp4ejNZazB3YjNySERCaXBJNHd4LUdIaHJn?oc=5",
+          "published": "2026-12-20T07:53:00+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "Lower fresh palm fruit prices in Sumatra trim planters' revenue outlook."
+        },
+        {
+          "title": "Harga TBS Sawit Bengkulu Periode 15–31 Desember 2026 Turun Jadi Rp3.194,18/Kg, Ini Rincian Lengkapnya - https://jambiekspres.disway.id/",
+          "source": "Jambi Ekspres",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd0tfcDAxS0lrNEh2NUVLdXFIYUNTRFdOOTZrbFV4LVdZUGZjQVdJbE10cDVKTkRIVVhHamtPT2E2WHdoVks1Sk9acEpjdFpYSzRCbVprQml5MHAzVHdIZEtVWnQtaXlUOTQyUGJQM2lrNy1fYTdfLUNVanJzcmpSVDhfTENLcGFtNlIwcFBtMEsxZXFyemc5bHhJSlVPbk10WUd2WkdRVF9fLXoyUFBPR0lndzhHR0FVMEVMUU44XzZCdzZzOFA5X280RUFtalphNi1JVDI2bWM1OEI2RFpQcUNVVWY0TnPSAdQBQVVfeXFMT19oaV94cXUtaEUzS200WXVObXUzY25ocU0xUVFjNXh6UGVMd3ltdk9IdHM2RDBuQXRkSWlxVzctc1hEbk9yZTVic0VJdzNUOVlKMGE3aV9Na0ZhVDFrUHdsWFp3MTJHNWpiS0hDZHJTdVRkbzc4cGltVnppUFNIMG9mM3ltSjhONkhQRUxZdmpWX2lHMGNTUWRmcmZUM1hfaTVKRU9uVzJBVE04QXBENUpwTWtjVGs5eURJcW1RTVBqMEZyalZpN2thNHdxRXdORGZrWDA?oc=5",
+          "published": "2026-12-20T07:16:00+00:00",
+          "score": -1,
+          "event": "commodity_price",
+          "so_what": "Lower Bengkulu fresh palm fruit prices pressure planter revenue expectations."
+        },
+        {
+          "title": "Harga CPO Hari Ini 20 Desember 2026: Naik 6,8% Sepekan ke MYR4.553 per Ton",
+          "source": "Industry.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYm5ua2lJb3JnSGk4V1I0OXNkMDFrZEJ6QkhrTzNVQ0l3Y0dXWHFJeHBlZDB6ejh1MmdFZWc1cWN5VERSYmU3TGNiUlZlTGg2YUpiVGM0TlBGelowNEpZRDJ1Z0hBbEV4emJTdkhuSXRRY25ScnJwSjlkckJfWVVSOGZZSTBsTTZnUUdRQTNHcWxLN3BaWHRaNE1MdUwzTVJOekJMejc3ckxsUExXZ3c?oc=5",
+          "published": "2026-12-20T05:38:00+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Sharp weekly CPO price gain lifts planters' revenue outlook."
+        },
+        {
+          "title": "Harga CPO Mulai Ugal-ugalan, Sepekan Melesat 6,8% - Pasar Komoditas | Harga Minyak Kelapa Sawit Berita",
+          "source": "Head Topics",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYllPUGdyYl9rczhIcDFQWDhzaUJ5VlRDaG0xc05aY2Jwa2JPMHh2NTUzazczLTc4YUJ4anpPYlBsZmdldWJLTTdvY3dKemN1c2l1Y0tqTlVvaW92dlhhQjJmajlPSWJkOVdsRVlzVHd0Mkl0T2VXX0JjQnNyX1lJNDRkUFNuM1F4Y3VkRmF5blA?oc=5",
+          "published": "2026-12-20T03:14:02+00:00",
+          "score": 1,
+          "event": "commodity_price",
+          "so_what": "Sharp weekly CPO price rally lifts margins for palm oil producers."
+        }
+      ]
+    },
+    {
+      "key": "AMMN",
+      "kind": "ticker",
+      "name": "Amman Mineral",
+      "sector": "Metals & Nickel",
+      "score": 0.0,
+      "baseline": 0.0,
+      "shift": 0.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Bandara Amman Mineral Poto Tano Dibuka untuk Penerbangan Komersial ke Sumbawa Barat - Bisnis.com",
+          "source": "Ekonomi",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSHNuVUdWSlhXU3dVdFc1S0o2ZXgwanBTVlJIMTZHLVZlTTNRWlVnYW1mTjA5Wm9CRUFPVnA1S2gxM09meVkyb2VDdFBOT3U5Z0JiYm1XcGRoVlBFZzRvZ0w0YTlNWTJlTHBBcEc3Ym5XcjNFb3NOOXVndVhZb2V4TmpNS1dzUXc2YnQwNUVhU2ttRGc4dDJQMlNmbnpZUlh6SFFRd3pYZ2lHWHVpYlV3RE9uYlUyT1NnTk1uaW9VRnBfRHQ3cG5aTHVDTDZxaS01?oc=5",
+          "published": "2026-12-20T04:35:28+00:00",
+          "score": 0,
+          "event": "other",
+          "so_what": "Airport opening supports logistics for Amman's Sumbawa operations; limited share impact."
+        }
+      ]
+    },
+    {
+      "key": "AMRT",
+      "kind": "ticker",
+      "name": "Sumber Alfaria Trijaya",
+      "sector": "Consumer",
+      "score": 0.0,
+      "baseline": 0.0,
+      "shift": 0.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Kisah Jatuhnya Raja Ritel RI yang 'Menyerah' pada Keluarga Riady",
+          "source": "CNBC Indonesia Market",
+          "url": "https://www.cnbcindonesia.com/market/20261220170638-17-795764/kisah-jatuhnya-raja-ritel-ri-yang-menyerah-pada-keluarga-riady",
+          "published": "2026-12-20T14:20:43+00:00",
+          "score": 0,
+          "event": "other",
+          "so_what": "Retail sector history story with no new earnings or corporate catalyst."
+        }
+      ]
+    },
+    {
+      "key": "EXCL",
+      "kind": "ticker",
+      "name": "XLSmart",
+      "sector": "Telco & Towers",
+      "score": 0.0,
+      "baseline": 0.0,
+      "shift": 0.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Hadapi Lonjakan Trafik Saat Nataru, EXCL dan TLKM Perkuat Jaringan",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMkhtY2tpWjNFZEgya3JIOXNsdU5OME9SRkFOTzFpNFBPYXJxZk1oemVWZ1gybzFrTTdoekVnaE1ZMXRJRzMwYWxnU0VQeDViT05XWENIY1N4UGxhSUtoSkRVSlB4aHdONndLeEZvM0g0OVhPcWl6Rkh6TzJaN2R1eHBPQVlPYzB3MGx4d2JWbjc5TXdSc0FzNmFUaW5vVHBweTln0gGbAUFVX3lxTE5BTWtPWkR0ekxYYWV6WWhTTWN6N215a2UtSFV4ekpWSGZwdmxrb2FLcXloX3R6OGgxTEstTTR1dlB3eHFKQkNGd1ROenVkUml1anlQQnBhV2FKbXh1Rnk5Q1Y2TmhkTnViYmFjRmpGWnRrUHlNU1FjdC1KQkF6dlY2NEY2RlJxRG50TnFtMUxzcnBEdnR0MjFxMzA0?oc=5",
+          "published": "2026-12-20T07:18:48+00:00",
+          "score": 0,
+          "event": "other",
+          "so_what": "Network capacity preparations for holiday traffic are operational and expected."
+        }
+      ]
+    },
+    {
+      "key": "GOTO",
+      "kind": "ticker",
+      "name": "GoTo Gojek Tokopedia",
+      "sector": "Tech",
+      "score": 0.0,
+      "baseline": 0.0,
+      "shift": 0.0,
+      "z": null,
+      "n_today": 2,
+      "n_window": 2,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Equity Development (GSMF) Gas PMTHMETD Tahap II 193,22 Juta Saham, Harga Rp100",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVBLYUpDQzJDQkFhNFk5M0lsTlo0cFJyUm11V2dVYUFDT1I2cE1hRWQzdTZDV2E4U0wyaTRsM05pdXNmdDBmV0tROFFMbFpnRlNkYzM1Tmx2UFlXOFIxMlpLNTV3SERZMnFpLV8xVHp5NnFacnlqeFJjUmpUUXpkbjdybTBNamFuYlhCZ3ZmanBJQm5YVzd1YXdCY2NmVEFEVVpUNktCaDFMTTM3SDdvY0NiWHhtQQ?oc=5",
+          "published": "2026-12-20T21:29:44+00:00",
+          "score": 0,
+          "event": "corporate_action_other",
+          "so_what": "Gas-related private placement at Rp100 with no link to listed IDX names; minimal price impact."
+        },
+        {
+          "title": "Saham GOTO melonjak 4,35% ke Rp24, masih dekat dasar setahun",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQU5CYVhfSXQtcHRncDF5Vnd6SnBYRVdNTmZHYlcwZUE3TTJsZEMxcF9YNDhkYWVOSzlHNkUtclQ1dDI5QUVMeFA3OVV2REEzS1JJb1FIY0Jua2d1TE11V0VUZVlZcm5VMHBUY2tFT0owYUpRNk1Qa1pybkJPbWxWNXZRaWc0cE1hamhYcXBTM1k4d3FlbjlRZHVxc3JOdU0?oc=5",
+          "published": "2026-12-20T01:46:37+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "GOTO rose on no disclosed news, so the move is not price-relevant."
+        }
+      ]
+    },
+    {
+      "key": "MAPI",
+      "kind": "ticker",
+      "name": "Mitra Adiperkasa",
+      "sector": "Consumer",
+      "score": 0.0,
+      "baseline": 0.0,
+      "shift": 0.0,
+      "z": null,
+      "n_today": 2,
+      "n_window": 2,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Emiten Hapsoro RATU Bakal Private Placement, Potensi Dilusi Capai 9,09%",
+          "source": "Fenesia Media Digital",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnRfWjlwYWlhTS14RWVac3hfSnI2MV9oRk5KRTFiTFRUMHI2VTZScWdJZldaNkRxSTdGT1hUZTNsVjNhWkF1MVNZampIRTJBWUY4NmxVNGdWaUh5TzZlbGRCaXFkSXJwVG0wT3dSQjZ4bWFXQWE5SzNNQjVSQXg5OUZ1bjRBeTFCanFUS3FDVklKTHfSAZgBQVVfeXFMUHd5N2xyNENxcVNwYjljYVlydUxZSnhndS1fY3JsMlozX1N0bmR4STBHMU5acUNZb295TTVTYjloWEZLY1pPNFJNUGpiM3dGNmt3YW0xMVlJZnRTRTJjOHZ6MUVNTFNPbXZiMFczb204VkdLWEFHZk5HWmgzTVFDT1F2STd4SWRkaXZoaC10Zk1pajZqUUdnOGU?oc=5",
+          "published": "2026-12-20T16:14:43+00:00",
+          "score": 0,
+          "event": "corporate_action_other",
+          "so_what": "RATU private placement implies dilution; RATU is not on coverage list, so IDX impact is limited."
+        },
+        {
+          "title": "Kisah Jatuhnya Raja Ritel RI yang 'Menyerah' pada Keluarga Riady",
+          "source": "CNBC Indonesia Market",
+          "url": "https://www.cnbcindonesia.com/market/20261220170638-17-795764/kisah-jatuhnya-raja-ritel-ri-yang-menyerah-pada-keluarga-riady",
+          "published": "2026-12-20T14:20:43+00:00",
+          "score": 0,
+          "event": "other",
+          "so_what": "Retail sector history story with no new earnings or corporate catalyst."
+        }
+      ]
+    },
+    {
+      "key": "MDKA",
+      "kind": "ticker",
+      "name": "Merdeka Copper Gold",
+      "sector": "Metals & Nickel",
+      "score": 0.0,
+      "baseline": 0.0,
+      "shift": 0.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Royalti Nikel Naik hingga 19%, Analis Sebut Prospek Emiten Membaik pada 2027",
+          "source": "Inforiau",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkhzaGVvU29vOThOOEpZWmJjcXRQTWJnejUtdzdFRnpyX19DS3F3S0NiUTNLbk5yNThtT2lvRDBsc0R5Q2dnTzY4ZDM0ZHItU3E5MU5nNU1ZUUF6SFhqN1hHWndjV3JXOE10bVJURG5QNjlkTGRGdHI1VWxkZ0wyNTYzT3IyeU1RTXVIaXBpRnBSRDNJNHdLeVl5MjdtQ2JibHVveDJPZw?oc=5",
+          "published": "2026-12-20T19:32:02+00:00",
+          "score": 0,
+          "event": "regulation",
+          "so_what": "Higher nickel royalties are a cost headwind, but analysts see improved 2027 outlook."
+        }
+      ]
+    },
+    {
+      "key": "SMGR",
+      "kind": "ticker",
+      "name": "Semen Indonesia",
+      "sector": "Infrastructure",
+      "score": 0.0,
+      "baseline": 0.0,
+      "shift": 0.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "Anak Usaha SMGR Lepas 52 Persen Saham SMOR ke 6 BUMDes dan KWSG",
+          "source": "Infobanknews",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQem9ZVzhlMWVaZWo1ektjNWpOTnRYcFhGMUZmcjNaVUxyekxMbUpUN0dtYW1UQWs0OFlvcDItSU9fWWVhM3poVGpqak9yY01ES0s4WWxMNHRVeEtKLVRWMFEtN1U3cjdPQ0ZnaUFGVmh3b0JzODRtRXFrVzEwbkVrTDNhRWhaT19tQ0FkeV9SSk9wZw?oc=5",
+          "published": "2026-12-20T11:59:00+00:00",
+          "score": 0,
+          "event": "corporate_action_other",
+          "so_what": "Subsidiary stake sale to village entities is small and largely already priced."
+        }
+      ]
+    },
+    {
+      "key": "TPIA",
+      "kind": "ticker",
+      "name": "Chandra Asri",
+      "sector": "Conglomerates",
+      "score": 0.0,
+      "baseline": 0.0,
+      "shift": 0.0,
+      "z": null,
+      "n_today": 2,
+      "n_window": 2,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "IHSG Cenderung Lanjutkan Technical Rebound Menuju 5.205, Tiga Saham Pilihan TLKM hingga TPIA",
+          "source": "InvestorTrust",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUi1LRm4zUnQ0cVh6SVJYczE0RTlkcEg4aUdOZlVYX2ktdFdMMktIV0kxanlraWY0b3p6NEpVblBza2Ewamk1NjJ5T2hRSFNBRGljWXJuZllia09nRk9DVXBleW90X3ItNmQ0cjdud0NHS1liYVlScU14T3J3VWluVU9ucVZVVkJ2OXZ4dXUxR1ZSdWRNY2xEMDdTa2NCRDhVcktZTFhRdTBtNi1qQU5JMDRfM2JPcXo5amtaTU4xYTUwdWNNTzM2cw?oc=5",
+          "published": "2026-12-20T23:18:00+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "Technical rebound target and stock picks carry no new fundamental catalyst."
+        },
+        {
+          "title": "IHSG Berpeluang Rebound ke 5.273, Simak Rekomendasi Saham TLKM, BMRI dan TPIA",
+          "source": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYnRjUEFuRzhwOUE5OUhnWnhiaXF5TC1QLXdCUnJ2NG4xQ0xCaWh3d29SdUlDUUlBZWR0TnFhZ2VnRkN2LVdRX3duN0dzNEg4YlpJNy03OGxJTEhpX3FYZWVZcUxQRHRDLWNNemtVRWhmdm43MXBWdGR2OC0ya3VQZGFDN0NCNy1VYjNTTTNnZlRLVHh2WGQ5dlVqN01yNzVoY0lFYlNTSkllYmhLX2dN0gGnAUFVX3lxTE1ucFJFaW93aWpuUHZlV1g3czQySk9ISnladGNMd1lwVTZBb3hINXJfOGVreXphUEZlOXl5YjZHSmtFYzRHVGhESTg5YW1Wdkg3QzhsR0tIWXJRYkFmczVkT2VVSUtFY0JLRTFsRkVTeVpjVWZMb3N0cTZsbWJoSVpMTVFYYmZPMUxIU2FFSnJweWwxRVhINGRSYk1GQkxYYzR1NjFwclJ3?oc=5",
+          "published": "2026-12-20T23:11:11+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "Technical rebound forecast and stock picks with no new company news."
+        }
+      ]
+    },
+    {
+      "key": "UNTR",
+      "kind": "ticker",
+      "name": "United Tractors",
+      "sector": "Conglomerates",
+      "score": 0.0,
+      "baseline": 0.0,
+      "shift": 0.0,
+      "z": null,
+      "n_today": 1,
+      "n_window": 1,
+      "days_of_history": 0,
+      "label": "Neutral",
+      "headlines": [
+        {
+          "title": "BBCA Melonjak 6,70 Persen Saat UNTR Terkoreksi di BEI",
+          "source": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13UW9rNlpBM082R25ZQy02RmlRdGZ2VkhNSGJtLWJiZjF6X3ExRzRYWDRqVS11OHhhZ3h1dzcyQmV1TEI1eElxVnlPaDR4aWNjRldyY0RJMzRYWllKNVVRVHAxak1yeUIzVlE?oc=5",
+          "published": "2026-12-20T21:26:00+00:00",
+          "score": 0,
+          "event": "price_move_only",
+          "so_what": "Price moves reported without a cause; do not chase."
+        }
+      ]
+    }
+  ],
+  "feeds": [
+    {
+      "feed": "CNBC Indonesia Market",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "feed": "Kontan (via Google)",
+      "ok": true,
+      "items": 67
+    },
+    {
+      "feed": "Bisnis (via Google)",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "feed": "Investor Daily (via Google)",
+      "ok": false,
+      "items": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ainvestor.id%20saham%20when%3A2d&hl=id&gl=ID&ceid=ID:id"
+    },
+    {
+      "feed": "IDX disclosures (via Google)",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "feed": "IHSG",
+      "ok": true,
+      "items": 66
+    },
+    {
+      "feed": "IHSG (EN)",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "feed": "Theme: Coal & Energy",
+      "ok": true,
+      "items": 34
+    },
+    {
+      "feed": "Theme: Metals & Nickel",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "feed": "Theme: Plantation (CPO)",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "feed": "Theme: Banks",
+      "ok": true,
+      "items": 25
+    },
+    {
+      "feed": "Theme: Property",
+      "ok": true,
+      "items": 19
+    },
+    {
+      "feed": "Theme: _macro",
+      "ok": true,
+      "items": 12
+    },
+    {
+      "feed": "Ticker: BBCA",
+      "ok": true,
+      "items": 38
+    },
+    {
+      "feed": "Ticker: BBRI",
+      "ok": true,
+      "items": 29
+    },
+    {
+      "feed": "Ticker: BMRI",
+      "ok": true,
+      "items": 33
+    },
+    {
+      "feed": "Ticker: BBNI",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "feed": "Ticker: TLKM",
+      "ok": true,
+      "items": 32
+    },
+    {
+      "feed": "Ticker: ASII",
+      "ok": true,
+      "items": 25
+    },
+    {
+      "feed": "Ticker: ADRO",
+      "ok": true,
+      "items": 24
+    },
+    {
+      "feed": "Ticker: PTBA",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "feed": "Ticker: ANTM",
+      "ok": true,
+      "items": 23
+    },
+    {
+      "feed": "Ticker: INCO",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "feed": "Ticker: GOTO",
+      "ok": true,
+      "items": 14
+    },
+    {
+      "feed": "Ticker: UNVR",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "feed": "Ticker: ICBP",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "feed": "Ticker: BSDE",
+      "ok": true,
+      "items": 11
+    },
+    {
+      "feed": "Ticker: PANI",
+      "ok": true,
+      "items": 12
+    },
+    {
+      "feed": "Ticker: AMMN",
+      "ok": true,
+      "items": 14
+    },
+    {
+      "feed": "Ticker: BRPT",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "feed": "Ticker: SMGR",
+      "ok": true,
+      "items": 5
+    }
+  ],
+  "validation": null,
+  "disclaimer": "Educational news-sentiment screen. Not financial advice."
+}
