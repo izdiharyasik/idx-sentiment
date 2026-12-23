@@ -158,3 +158,59 @@ date,key,kind,score,n,rules
 2026-12-23,sector:Property,sector,-0.554,26,1
 2026-12-23,sector:Tech,sector,-0.542,14,1
 2026-12-23,sector:Telco & Towers,sector,0.232,37,1
+2026-12-24,AADI,ticker,1.193,3,1
+2026-12-24,AALI,ticker,0.286,8,1
+2026-12-24,ADRO,ticker,0.486,6,1
+2026-12-24,AKRA,ticker,0.0,1,1
+2026-12-24,AMMN,ticker,-0.518,4,1
+2026-12-24,AMRT,ticker,0.0,2,1
+2026-12-24,ANTM,ticker,-0.536,10,1
+2026-12-24,ASII,ticker,0.0,1,1
+2026-12-24,BBCA,ticker,0.453,14,1
+2026-12-24,BBNI,ticker,0.042,28,1
+2026-12-24,BBRI,ticker,0.078,38,1
+2026-12-24,BBTN,ticker,0.063,6,1
+2026-12-24,BMRI,ticker,0.329,12,1
+2026-12-24,BRIS,ticker,-0.501,4,1
+2026-12-24,BRPT,ticker,1.0,1,1
+2026-12-24,BUMI,ticker,0.0,2,1
+2026-12-24,CPIN,ticker,0.0,2,1
+2026-12-24,CTRA,ticker,1.0,1,1
+2026-12-24,CUAN,ticker,0.0,1,1
+2026-12-24,DSNG,ticker,0.233,6,1
+2026-12-24,EXCL,ticker,0.0,2,1
+2026-12-24,GGRM,ticker,0.358,3,1
+2026-12-24,GOTO,ticker,0.0,4,1
+2026-12-24,HMSP,ticker,1.0,1,1
+2026-12-24,HRUM,ticker,1.712,3,1
+2026-12-24,ICBP,ticker,0.0,1,1
+2026-12-24,INDF,ticker,-0.502,2,1
+2026-12-24,ITMG,ticker,0.176,7,1
+2026-12-24,LSIP,ticker,0.34,7,1
+2026-12-24,MAPI,ticker,1.0,1,1
+2026-12-24,MDKA,ticker,-1.0,3,1
+2026-12-24,MEDC,ticker,0.47,2,1
+2026-12-24,NCKL,ticker,1.0,1,1
+2026-12-24,PANI,ticker,0.0,1,1
+2026-12-24,PTBA,ticker,1.124,9,1
+2026-12-24,PWON,ticker,1.0,1,1
+2026-12-24,SMGR,ticker,0.565,10,1
+2026-12-24,SMRA,ticker,1.0,1,1
+2026-12-24,TAPG,ticker,0.233,6,1
+2026-12-24,TINS,ticker,0.0,1,1
+2026-12-24,TLKM,ticker,-0.27,7,1
+2026-12-24,TOWR,ticker,1.0,1,1
+2026-12-24,TPIA,ticker,-1.0,2,1
+2026-12-24,UNTR,ticker,0.0,2,1
+2026-12-24,UNVR,ticker,0.15,5,1
+2026-12-24,market,market,-0.046,509,1
+2026-12-24,sector:Banks,sector,0.184,145,1
+2026-12-24,sector:Coal & Energy,sector,0.324,44,1
+2026-12-24,sector:Conglomerates,sector,-0.15,8,1
+2026-12-24,sector:Consumer,sector,-0.017,26,1
+2026-12-24,sector:Infrastructure,sector,0.125,24,1
+2026-12-24,sector:Metals & Nickel,sector,-0.564,24,1
+2026-12-24,sector:Plantation (CPO),sector,0.408,41,1
+2026-12-24,sector:Property,sector,-0.367,30,1
+2026-12-24,sector:Tech,sector,-0.562,7,1
+2026-12-24,sector:Telco & Towers,sector,-0.297,13,1
