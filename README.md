@@ -22,6 +22,7 @@ RSS feeds ──► collect ──► score (Claude) ──► aggregate ──�
 | `sentiment/report.py` | Builds `latest.json` and the Telegram digest. |
 | `docs/index.html` | The daily page: market and sector cards, movers, a sortable ticker table (click a row for its headlines), the validation result and feed health. |
 | `swing/screen.py` | The IDX swing screen: VCP picks with a news veto, sent to Telegram. See below. |
+| `sentiment/crypto.py` | The Crypto block in the Telegram digest: BTC and ETH price and trend, a crypto news score, and the Fear & Greed index. See below. |
 | `dashboard_client.py` | Drop it into any Streamlit dashboard: `get_sentiment("BBRI")`. |
 
 ## Set-up (about 10 minutes)
@@ -66,6 +67,14 @@ Right after the sentiment run, `swing/screen.py` runs the Swing Radar rules on I
 - **Telegram message:** today's events, then "Orders for tomorrow" (buy-stop at the trigger, the stop, the target and the lots), then the picks skipped on news, then open positions.
 
 In Stockbit, place a buy at the trigger price only once it trades there, then set the stop right after the fill. A gap down can open below your stop, and ARB days can stop you from selling at all. Size for that.
+
+## Crypto block (in the same Telegram digest)
+
+- **Trend:** each coin's price, 24-hour and 7-day change, and distance from its 200-day average. The heading says *risk-on* when both coins are above that average, *risk-off* when both are below, and *mixed* otherwise. It's context, not a tested trading signal.
+- **News:** Claude scores up to 120 crypto headlines a day on the same −2 to +2 scale. The shift appears after 3 days of history.
+- **Mood:** the Crypto Fear & Greed index from [alternative.me](https://alternative.me/crypto/fear-and-greed-index/), 0 (extreme fear) to 100 (extreme greed).
+
+Crypto has its own files (`data/crypto_scored.jsonl`, `docs/crypto_history.csv`), so it never changes the IDX scores. If a source fails, its line is left out and the digest still goes out. Crypto trades all week, but the digest only runs Monday to Friday. To add a coin, add it to `CRYPTO_COINS` in `config.py`.
 
 ## Reading the numbers
 

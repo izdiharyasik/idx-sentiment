@@ -65,6 +65,23 @@ PER_TICKER_SEARCH = [
     "INCO", "GOTO", "UNVR", "ICBP", "BSDE", "PANI", "AMMN", "BRPT", "SMGR",
 ]
 
+# Crypto block in the Telegram digest. Coins need a Yahoo "<CODE>-USD" symbol.
+CRYPTO_COINS = {  # code: (name, other names the press uses)
+    "BTC": ("Bitcoin", []),
+    "ETH": ("Ethereum", ["Ether"]),
+}
+CRYPTO_FEEDS = {
+    "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    "Cointelegraph": "https://cointelegraph.com/rss",
+    "Bitcoin (EN)": google_news("bitcoin", lang="en"),
+    "Ethereum (EN)": google_news("ethereum", lang="en"),
+    "Kripto Indonesia": google_news("kripto OJK bitcoin"),
+}
+CRYPTO_MAX_HEADLINES = 120   # separate from the IDX limit above
+CRYPTO_TREND_DAYS = 200      # above this average = uptrend
+FEAR_GREED_URL = "https://api.alternative.me/fng/?limit=1"
+FEAR_GREED_SOURCE = "https://alternative.me/crypto/fear-and-greed-index/"
+
 HTTP_TIMEOUT = 20
 GOOGLE_PAUSE_SECONDS = 1.5   # Google News rate-limits bursts (429)
 RETRY_WAIT_SECONDS = 20

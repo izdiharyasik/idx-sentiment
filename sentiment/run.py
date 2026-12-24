@@ -14,7 +14,7 @@ from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 
-from . import aggregate, collect, config, report, score, validate
+from . import aggregate, collect, config, crypto, report, score, validate
 
 SCORED = config.DATA / "scored.jsonl"
 HISTORY = config.DOCS / "history.csv"
@@ -111,7 +111,7 @@ def main(argv=None, now: datetime | None = None, fetch=None, scorer=None) -> dic
         scorer_used = "lexicon (Claude failed)"
     usage = getattr(scorer, "usage", None)
     latest = report.build_latest(date, now, sigs, snap, mov, feed_report, scorer_used, usage,
-                                 len(todays), validation)
+                                 len(todays), validation, crypto_block=crypto.build(now, date))
     LATEST.write_text(json.dumps(latest, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Wrote {LATEST.relative_to(config.ROOT)}: {len(latest['tickers'])} tickers, "
           f"{len(latest['sectors'])} sectors, movers: {', '.join(latest['movers']) or 'none'}")
