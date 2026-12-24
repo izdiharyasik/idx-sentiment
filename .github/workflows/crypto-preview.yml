@@ -14,6 +14,14 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -q -r requirements.txt
-      - run: python -m sentiment.crypto   # prints only: saves and sends nothing
+      - run: |   # prints only: saves and sends nothing
+          python - <<'E'
+          from datetime import datetime, timezone
+          from sentiment import aggregate, crypto
+          now = datetime.now(timezone.utc)
+          c = crypto.build(now, aggregate.trading_date(now), save=False)
+          print("\n".join(crypto.telegram_lines(c)))
+          for h in c["news"]["headlines"]: print("TOP", h["score"], h["event"], h["title"], "|", h["so_what"])
+          E
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

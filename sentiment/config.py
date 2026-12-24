@@ -71,7 +71,7 @@ CRYPTO_COINS = {  # code: (name, other names the press uses)
     "ETH": ("Ethereum", ["Ether"]),
 }
 CRYPTO_FEEDS = {
-    "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    "CoinDesk (via Google)": google_news("site:coindesk.com", lang="en"),  # its own RSS blocks GitHub (429)
     "Cointelegraph": "https://cointelegraph.com/rss",
     "Bitcoin (EN)": google_news("bitcoin", lang="en"),
     "Ethereum (EN)": google_news("ethereum", lang="en"),

@@ -41,8 +41,9 @@ Scoring scale:
 Rules:
 - market is the effect on the crypto market as a whole.
 - Only list a ticker when the headline is about that coin or clearly moves it. The keyword hints can be wrong.
-- Headlines that only report that a price rose or fell, and price predictions, are \
-event price_move_only with score 0. Do not chase price.
+- Headlines that only report a price move (rose, fell, broke below or above a level), \
+and price predictions, are event price_move_only with market 0 and ticker scores 0, \
+even when the move is large. Do not chase price.
 - Macro news (Fed rates, the dollar, liquidity) counts when it clearly affects crypto.
 - relevant=false for promotions, presales, small tokens with no wider effect, and \
 anything not about crypto or its macro drivers. Then use empty lists and 0.
@@ -211,8 +212,10 @@ def telegram_lines(c: dict | None) -> list[str]:
         dot = "🟢" if n["score"] >= 0.25 else ("🔴" if n["score"] <= -0.25 else "⚪")
         shift = f", shift {n['shift']:+.2f}" if n["days_of_history"] >= config.MIN_HISTORY_FOR_SHIFT else ""
         lines.append(f"{dot} News: {n['label']} ({n['score']:+.2f}{shift})")
-        top = n["headlines"][0] if n["headlines"] else None
-        if top and top["score"]:
+        # a cause, not a price report, and one that agrees with the direction of any clear score
+        top = next((h for h in n["headlines"] if h["score"] and h.get("event") != "price_move_only"
+                    and (abs(n["score"]) < 0.25 or h["score"] * n["score"] > 0)), None)
+        if top:
             why = f" · {html.escape(top['so_what'])}" if top.get("so_what") else ""
             lines.append(f"   └ {html.escape(top['title'][:110])}{why}")
         if n["fallback"]:
