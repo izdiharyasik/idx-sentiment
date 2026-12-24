@@ -10,12 +10,30 @@ import pandas as pd
 from . import config
 
 WIB = timezone(timedelta(hours=7))
+SESSION_OPEN_HOUR, SESSION_CLOSE_HOUR = 9, 16   # IDX hours, WIB
 HISTORY_COLS = ["date", "key", "kind", "score", "n", "rules"]
 
 
 def trading_date(now: datetime) -> str:
-    """The IDX date a run belongs to, in Jakarta time."""
-    return now.astimezone(WIB).date().isoformat()
+    """The IDX session a run belongs to: the last weekday whose open has passed.
+
+    GitHub often starts the 17:30 WIB run after midnight in Jakarta. Until the
+    09:00 open, such a run still belongs to the session before it, and its
+    signal can still be traded at that open.
+    """
+    t = now.astimezone(WIB)
+    day = t.date() if t.hour >= SESSION_OPEN_HOUR else t.date() - timedelta(days=1)
+    while day.weekday() > 4:
+        day -= timedelta(days=1)
+    return day.isoformat()
+
+
+def already_done(latest: dict | None, now: datetime) -> bool:
+    """True when this session already has a digest made after the close."""
+    if not latest or latest.get("date") != trading_date(now):
+        return False
+    close = datetime.fromisoformat(latest["date"]).replace(hour=SESSION_CLOSE_HOUR, tzinfo=WIB)
+    return datetime.fromisoformat(latest["generated_at"]) >= close
 
 
 def _weight(published_iso: str, now: datetime) -> float:

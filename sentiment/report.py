@@ -7,10 +7,12 @@ import sys
 
 import requests
 
+from . import crypto
 from .aggregate import label
 
 
-def build_latest(date, now, sigs, snap, mov, feed_report, scorer_name, usage, n_headlines, validation):
+def build_latest(date, now, sigs, snap, mov, feed_report, scorer_name, usage, n_headlines, validation,
+                 crypto_block=None):
     def headlines_for(key):
         return snap.get(key, {}).get("headlines", [])
 
@@ -31,6 +33,7 @@ def build_latest(date, now, sigs, snap, mov, feed_report, scorer_name, usage, n_
         "movers": [m["key"] for m in mov],
         "sectors": sectors,
         "tickers": tickers,
+        "crypto": crypto_block,
         "feeds": feed_report,
         "validation": validation,
         "disclaimer": "Educational news-sentiment screen. Not financial advice.",
@@ -66,6 +69,7 @@ def telegram_text(latest: dict, page_url: str | None = None) -> str:
         lines.append("\nNo unusual sentiment moves today.")
     if latest["scorer"] != "claude":
         lines.append("\n⚠️ Scored with the word-list fallback, not Claude.")
+    lines += crypto.telegram_lines(latest.get("crypto"))
     if page_url:
         lines.append(f'\n<a href="{page_url}">Full page</a>')
     return "\n".join(lines)

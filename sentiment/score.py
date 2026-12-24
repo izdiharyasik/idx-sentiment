@@ -101,11 +101,12 @@ def _build_prompt(batch: list[dict], universe) -> str:
 class ClaudeScorer:
     name = "claude"
 
-    def __init__(self, universe, client=None, model: str = config.MODEL):
+    def __init__(self, universe, client=None, model: str = config.MODEL, system: str = SYSTEM):
         import anthropic  # imported here so the lexicon path needs no SDK
         self.anthropic = anthropic
         self.client = client or anthropic.Anthropic()
         self.model = model
+        self.system = system
         self.universe = universe
         self.tickers = sorted(universe)
         self.sectors = sorted({s.sector for s in universe.values()})
@@ -115,7 +116,7 @@ class ClaudeScorer:
         resp = self.client.messages.create(
             model=self.model,
             max_tokens=16000,
-            system=[{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
+            system=[{"type": "text", "text": self.system, "cache_control": {"type": "ephemeral"}}],
             output_config={
                 "effort": "low",
                 "format": {"type": "json_schema", "schema": _schema(self.tickers, self.sectors)},
@@ -189,9 +190,9 @@ class LexiconScorer:
         return out
 
 
-def make_scorer(universe):
+def make_scorer(universe, system: str = SYSTEM):
     if os.environ.get("ANTHROPIC_API_KEY"):
-        return ClaudeScorer(universe)
+        return ClaudeScorer(universe, system=system)
     print("No ANTHROPIC_API_KEY set: using the word-list fallback.", file=sys.stderr)
     return LexiconScorer(universe)
 

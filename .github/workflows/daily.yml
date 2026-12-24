@@ -10,6 +10,10 @@ on:
         description: "Also re-run the returns check"
         type: boolean
         default: false
+      if_missing:
+        description: "Skip the digest if this session already has one. Used by the backup timer."
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -45,11 +49,11 @@ jobs:
           PAGE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: |
           if [ -z "$SENTIMENT_MODEL" ]; then unset SENTIMENT_MODEL; fi
-          if [ "${{ inputs.validate }}" = "true" ]; then
-            python -m sentiment.run --validate
-          else
-            python -m sentiment.run
-          fi
+          ARGS=""
+          if [ "${{ inputs.validate }}" = "true" ]; then ARGS="$ARGS --validate"; fi
+          # GitHub's timer can fire hours late, after the backup timer already ran
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.if_missing }}" = "true" ]; then ARGS="$ARGS --if-missing"; fi
+          python -m sentiment.run $ARGS
 
       - name: Swing screen
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
@@ -71,7 +75,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nothing changed."
           else
-            git commit -m "Sentiment for $(TZ=Asia/Jakarta date +%F)"
+            git commit -m "Sentiment for $(jq -r .date docs/latest.json)"
             git pull --rebase --autostash
             git push
           fi
