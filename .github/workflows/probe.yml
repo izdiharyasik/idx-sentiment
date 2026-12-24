@@ -1,0 +1,26 @@
+name: Yahoo probe (temporary)
+on:
+  push:
+    branches: [claude/project-thread-naq29q]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q yfinance
+      - run: |
+          python - <<'P'
+          import yfinance as yf
+          for s in ["^JKSE","BBCA.JK","BBRI.JK","TLKM.JK"]:
+              t=yf.Ticker(s)
+              d=t.history(period="12d",auto_adjust=False)[["Close","Volume"]]
+              print("ROW",s); print(d.to_string())
+              i=t.history(period="5d",interval="60m",auto_adjust=False)[["Close","Volume"]]
+              print("HOURLY",i.tail(3).to_string())
+              print("META", {k:t.history_metadata.get(k) for k in ("regularMarketTime","regularMarketPrice","exchangeTimezoneName")})
+          P
