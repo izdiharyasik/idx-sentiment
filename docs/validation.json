@@ -1,0 +1,66 @@
+{
+  "horizons": {
+    "1d": {
+      "score": {
+        "days": 2,
+        "mean_ic": -0.1378,
+        "ic_t_stat": null,
+        "ic_hit_rate": 0.0,
+        "positive_bucket": {
+          "n": 25,
+          "avg_excess": -0.00537
+        },
+        "negative_bucket": {
+          "n": 11,
+          "avg_excess": 0.00875
+        }
+      },
+      "shift": {
+        "days": 2,
+        "mean_ic": -0.1086,
+        "ic_t_stat": null,
+        "ic_hit_rate": 0.0,
+        "positive_bucket": {
+          "n": 26,
+          "avg_excess": -0.00712
+        },
+        "negative_bucket": {
+          "n": 18,
+          "avg_excess": 0.00306
+        }
+      }
+    },
+    "5d": {
+      "score": {
+        "days": 0,
+        "mean_ic": null,
+        "ic_t_stat": null,
+        "ic_hit_rate": null,
+        "positive_bucket": {
+          "n": 0,
+          "avg_excess": null
+        },
+        "negative_bucket": {
+          "n": 0,
+          "avg_excess": null
+        }
+      },
+      "shift": {
+        "days": 0,
+        "mean_ic": null,
+        "ic_t_stat": null,
+        "ic_hit_rate": null,
+        "positive_bucket": {
+          "n": 0,
+          "avg_excess": null
+        },
+        "negative_bucket": {
+          "n": 0,
+          "avg_excess": null
+        }
+      }
+    }
+  },
+  "days_of_history": 5,
+  "verdict": "5 days of history. Too early to judge: wait for about 40 trading days before trusting any of this."
+}
