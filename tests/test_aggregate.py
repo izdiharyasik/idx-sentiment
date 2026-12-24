@@ -62,5 +62,20 @@ def test_signals_early_days_use_shift_rule():
     assert [m["key"] for m in aggregate.movers(sigs)] == ["PTBA"]
 
 
-def test_trading_date_uses_jakarta_time():
-    assert aggregate.trading_date(datetime(2026, 12, 21, 18, 0, tzinfo=timezone.utc)) == "2026-12-22"
+def test_trading_date_is_the_session_a_run_belongs_to():
+    def day(*utc):
+        return aggregate.trading_date(datetime(*utc, tzinfo=timezone.utc))
+    assert day(2026, 12, 22, 10, 30) == "2026-12-22"   # on time, 17:30 WIB
+    assert day(2026, 12, 22, 17, 43) == "2026-12-22"   # 7 hours late, already the 23rd in Jakarta
+    assert day(2026, 12, 23, 2, 0) == "2026-12-23"     # 09:00 WIB: a new session has opened
+    assert day(2026, 12, 18, 18, 0) == "2026-12-18"    # Friday's run, late on Saturday morning WIB
+    assert day(2026, 12, 20, 23, 45) == "2026-12-18"   # Monday 06:45 WIB, before the open
+
+
+def test_already_done_only_after_the_close():
+    late = datetime(2026, 12, 22, 17, 43, tzinfo=timezone.utc)
+    done = {"date": "2026-12-22", "generated_at": "2026-12-22T10:52:00+00:00"}
+    assert aggregate.already_done(done, late)
+    assert not aggregate.already_done(dict(done, generated_at="2026-12-22T05:00:00+00:00"), late)  # midday run
+    assert not aggregate.already_done(dict(done, date="2026-12-21"), late)
+    assert not aggregate.already_done(None, late)

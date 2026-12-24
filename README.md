@@ -36,7 +36,7 @@ RSS feeds ──► collect ──► score (Claude) ──► aggregate ──�
 5. **Run it once.** In the **Actions** tab, open **Daily IDX sentiment** and click **Run workflow**. It takes 2–4 minutes.
 6. **Turn on the page.** Go to **Settings → Pages**, choose **Deploy from a branch**, then branch `main` and folder `/docs`. The page is then at `https://izdiharyasik.github.io/idx-sentiment/`.
 
-After that, it runs by itself at 17:30 WIB, Monday to Friday.
+After that, it runs by itself after the close, Monday to Friday. GitHub aims for 17:30 WIB but can start hours late, so each run is dated by the IDX session it belongs to, and a session that already has its digest is skipped.
 
 **Private repo?** GitHub Pages and the raw link in `dashboard_client.py` need the repo to be public on a free plan. Private still works for Telegram and for reading `docs/latest.json` in the repo.
 

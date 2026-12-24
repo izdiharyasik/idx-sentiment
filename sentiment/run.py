@@ -3,6 +3,7 @@
 python -m sentiment.run              normal daily run
 python -m sentiment.run --validate   also re-run the returns check
 python -m sentiment.run --no-send    skip Telegram
+python -m sentiment.run --if-missing do nothing if this session already has its digest
 """
 from __future__ import annotations
 
@@ -60,10 +61,16 @@ def main(argv=None, now: datetime | None = None, fetch=None, scorer=None) -> dic
     ap = argparse.ArgumentParser()
     ap.add_argument("--validate", action="store_true")
     ap.add_argument("--no-send", action="store_true")
+    ap.add_argument("--if-missing", action="store_true")
     args = ap.parse_args(argv)
 
     now = now or datetime.now(timezone.utc)
     date = aggregate.trading_date(now)
+    if args.if_missing and LATEST.exists():
+        latest = json.loads(LATEST.read_text(encoding="utf-8"))
+        if aggregate.already_done(latest, now):
+            print(f"The digest for {date} is already done. Nothing to do.")
+            return latest
     universe = collect.load_universe()
 
     headlines, feed_report = collect.collect(universe, now=now, **({"fetch": fetch} if fetch else {}))
@@ -97,7 +104,7 @@ def main(argv=None, now: datetime | None = None, fetch=None, scorer=None) -> dic
     mov = aggregate.movers(sigs)
 
     validation = None
-    if args.validate or now.astimezone(aggregate.WIB).weekday() == 4:  # Fridays
+    if args.validate or datetime.fromisoformat(date).weekday() == 4:  # Fridays
         try:
             validation = run_validation(history, universe)
             VALIDATION.write_text(json.dumps(validation, indent=2), encoding="utf-8")
