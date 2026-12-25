@@ -1,0 +1,46 @@
+ticker,sector,name,aliases
+NVDA,US,Nvidia,
+AAPL,US,Apple,iPhone
+MSFT,US,Microsoft,OpenAI
+GOOGL,US,Alphabet,Google
+AMZN,US,Amazon,AWS
+META,US,Meta,Facebook|Instagram
+TSLA,US,Tesla,
+AVGO,US,Broadcom,
+AMD,US,AMD,Advanced Micro Devices
+MU,US,Micron,
+INTC,US,Intel,
+ORCL,US,Oracle,
+NFLX,US,Netflix,
+PLTR,US,Palantir,
+JPM,US,JPMorgan,JP Morgan
+GS,US,Goldman Sachs,
+BRK-B,US,Berkshire Hathaway,Buffett
+LLY,US,Eli Lilly,
+UNH,US,UnitedHealth,
+XOM,US,ExxonMobil,Exxon
+WMT,US,Walmart,
+CAT,US,Caterpillar,
+BA,US,Boeing,
+ASML.AS,Europe,ASML,
+SAP.DE,Europe,SAP,
+MC.PA,Europe,LVMH,Louis Vuitton
+NOVO-B.CO,Europe,Novo Nordisk,Ozempic|Wegovy
+NESN.SW,Europe,Nestle,Nestlé
+SIE.DE,Europe,Siemens,
+AZN.L,Europe,AstraZeneca,
+SHEL.L,Europe,Shell,
+HSBA.L,Europe,HSBC,
+BP.L,Europe,BP,
+0700.HK,China & HK,Tencent,WeChat
+BABA,China & HK,Alibaba,
+1810.HK,China & HK,Xiaomi,
+1211.HK,China & HK,BYD,
+PDD,China & HK,PDD,Temu|Pinduoduo
+7203.T,Japan,Toyota,
+6758.T,Japan,Sony,
+9984.T,Japan,SoftBank,
+8306.T,Japan,MUFG,Mitsubishi UFJ
+TSM,Korea & Taiwan,TSMC,Taiwan Semiconductor
+005930.KS,Korea & Taiwan,Samsung Electronics,Samsung
+000660.KS,Korea & Taiwan,SK Hynix,Hynix

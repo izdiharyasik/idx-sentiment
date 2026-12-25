@@ -1,0 +1,37 @@
+name: Global digest preview (temporary)
+on:
+  push:
+    branches: [claude/project-thread-naq29q]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -q -r requirements.txt pytest
+      - run: python -m pytest -q
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |   # prints only: saves and sends nothing
+          python - <<'P'
+          import json, time
+          from datetime import datetime, timezone
+          from sentiment import aggregate, movers, report, world
+          now = datetime.now(timezone.utc); date = aggregate.trading_date(now)
+          t = time.time()
+          w = world.build(now, date, save=False); print("TIME world", time.time() - t); t = time.time()
+          latest = json.load(open("docs/latest.json"))
+          idx = [x for x in latest["tickers"]]
+          watch = movers.build(now, date, idx, w["news"], save=False); print("TIME movers", time.time() - t)
+          latest.update(world=w, watch=watch)
+          text = report.telegram_text(latest, "https://page.test")
+          print("PARTS", [len(p) for p in report.split_message(text)])
+          print("<<<DIGEST"); print(text); print("DIGEST>>>")
+          if watch: print("DAYS", watch["days"], watch["stocks_checked"])
+          P

@@ -1,25 +1,19 @@
 """The Crypto block of the daily Telegram digest: price, trend, news and mood.
 
-It keeps its own headlines and history, so crypto news never changes the IDX
-scores or uses up their headline limit. If any part fails, that part is left out
-and the IDX digest still goes out.
+If any part fails, that part is left out and the rest of the digest still goes out.
 
 python -m sentiment.crypto   print the block without saving or sending anything
 """
 from __future__ import annotations
 
 import html
-import json
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 
 import pandas as pd
 import requests
 
-from . import aggregate, collect, config, score
-
-SCORED = config.DATA / "crypto_scored.jsonl"
-HISTORY = config.DOCS / "crypto_history.csv"
+from . import aggregate, collect, config, newsdesk
 
 # The coins use the same shape as the stocks, so tagging, scoring and
 # aggregation are shared with the IDX engine.
@@ -52,75 +46,15 @@ anything not about crypto or its macro drivers. Then use empty lists and 0.
 - Return one item for every input id, in the same order."""
 
 
-# ── news ─────────────────────────────────────────────────────────────────────
-def collect_news(now: datetime, fetch=collect.fetch_feed) -> list[collect.Headline]:
-    tagger = collect.TickerTagger(COINS)
-    seen: dict[str, collect.Headline] = {}
-    ok = 0
-    for name, url in config.CRYPTO_FEEDS.items():
-        try:
-            items = collect.parse_feed(fetch(url), name, now, theme="Crypto")
-            ok += 1
-        except Exception as exc:  # one bad feed must not stop the rest
-            print(f"Crypto feed {name} failed: {exc}", file=sys.stderr)
-            continue
-        print(f"Crypto feed {name}: {len(items)} headlines")
-        for h in items:
-            if h.id not in seen:
-                h.tickers = tagger.tag(h.title)
-                seen[h.id] = h
-    if not ok:
-        raise RuntimeError("every crypto feed failed")
-    return sorted(seen.values(), key=lambda h: h.published, reverse=True)[: config.CRYPTO_MAX_HEADLINES]
-
-
-def load_scored() -> dict[str, dict]:
-    if not SCORED.exists():
-        return {}
-    rows = (json.loads(line) for line in SCORED.read_text(encoding="utf-8").splitlines() if line.strip())
-    return {h["id"]: h for h in rows}
-
-
-def news(now: datetime, date: str, scorer=None, fetch=collect.fetch_feed, save=True) -> dict | None:
-    """Today's crypto news score and its shift, or None when nothing was relevant."""
-    stored = load_scored()
-    headlines = [h.to_dict() for h in collect_news(now, fetch)]
-    scorer = scorer or score.make_scorer(COINS, system=SYSTEM)
-    fallback = score.LexiconScorer(COINS) if scorer.name != "lexicon" else None
-    fresh = score.score_all(headlines, stored, scorer, fallback)
-    todays = []
-    for h in headlines:
-        prior = stored.get(h["id"])
-        if prior:  # keep the first time we saw it, so a re-run doesn't age it
-            h["published"] = min(h["published"], prior["published"])
-        h["result"] = fresh.get(h["id"]) or (prior or {}).get("result")
-        if h["result"]:
-            stored[h["id"]] = h
-            todays.append(h)
-
-    snap = {k: v for k, v in aggregate.snapshot(todays, COINS, now).items() if v["kind"] != "sector"}
-    history = pd.read_csv(HISTORY, dtype={"date": str}) if HISTORY.exists() else pd.DataFrame(columns=aggregate.HISTORY_COLS)
-    history = aggregate.update_history(history, snap, date)
-    if save:
-        cutoff = now - timedelta(days=config.SCORED_CACHE_DAYS)
-        keep = sorted((h for h in stored.values() if datetime.fromisoformat(h["published"]) >= cutoff),
-                      key=lambda h: h["published"])
-        SCORED.write_text("".join(json.dumps(h, ensure_ascii=False) + "\n" for h in keep), encoding="utf-8")
-        history.to_csv(HISTORY, index=False)
-
-    usage = getattr(scorer, "usage", None)
-    if usage:
-        print(f"Crypto scoring: {len(fresh)} new headlines, {usage}")
-    market = next((s for s in aggregate.signals(history, date, COINS) if s["key"] == "market"), None)
-    if market is None or "market" not in snap:
-        return None
-    return {
-        "score": market["score"], "shift": market["shift"], "days_of_history": market["days_of_history"],
-        "label": aggregate.label(market["score"]), "n": snap["market"]["n"],
-        "coins": {k: snap[k]["score"] for k in COINS if k in snap},
-        "headlines": snap["market"]["headlines"],
-        "fallback": any(h["result"].get("scorer") == "lexicon" for h in todays),
-    }
+DESK = newsdesk.Desk(
+    name="Crypto",
+    universe=COINS,
+    feeds=config.CRYPTO_FEEDS,
+    system=SYSTEM,
+    scored=config.DATA / "crypto_scored.jsonl",
+    history=config.DOCS / "crypto_history.csv",
+    max_headlines=config.CRYPTO_MAX_HEADLINES,
+)
 
 
 # ── prices and mood ──────────────────────────────────────────────────────────
@@ -177,25 +111,18 @@ def fear_greed() -> dict:
 # ── output ───────────────────────────────────────────────────────────────────
 def build(now: datetime, date: str, save=True) -> dict:
     """Every part is optional: one that fails is None or empty."""
-    def attempt(name, fn):
-        try:
-            return fn()
-        except Exception as exc:
-            print(f"Crypto {name} failed: {exc}", file=sys.stderr)
-            return None
-
-    px = attempt("prices", prices) or {}
+    px = newsdesk.attempt("Crypto prices", prices) or {}
     return {
         "prices": px, "trend": trend(px),
-        "fear_greed": attempt("Fear & Greed", fear_greed),
-        "news": attempt("news", lambda: news(now, date, save=save)),
+        "fear_greed": newsdesk.attempt("Fear & Greed", fear_greed),
+        "news": newsdesk.attempt("Crypto news", lambda: newsdesk.run(DESK, now, date, save=save)),
     }
 
 
 def telegram_lines(c: dict | None) -> list[str]:
     if not c or not (c["prices"] or c["fear_greed"] or c["news"]):
         return []
-    lines = ["\n<b>Crypto</b>" + (f" · trend {c['trend']}" if c["trend"] else "")]
+    lines = ["\n<b>🪙 Crypto</b>" + (f" · trend {c['trend']}" if c["trend"] else "")]
     for code, p in c["prices"].items():
         bits = [f"{code} ${p['price']:,.0f}"]
         if p["chg_24h"] is not None:
@@ -209,12 +136,9 @@ def telegram_lines(c: dict | None) -> list[str]:
         lines.append(f"{dot} " + " · ".join(bits))
     n = c["news"]
     if n:
-        dot = "🟢" if n["score"] >= 0.25 else ("🔴" if n["score"] <= -0.25 else "⚪")
-        shift = f", shift {n['shift']:+.2f}" if n["days_of_history"] >= config.MIN_HISTORY_FOR_SHIFT else ""
-        lines.append(f"{dot} News: {n['label']} ({n['score']:+.2f}{shift})")
-        # a cause, not a price report, and one that agrees with the direction of any clear score
-        top = next((h for h in n["headlines"] if h["score"] and h.get("event") != "price_move_only"
-                    and (abs(n["score"]) < 0.25 or h["score"] * n["score"] > 0)), None)
+        m = n["market"]
+        lines.append(f"{newsdesk.dot(m['score'])} News: {m['label']} ({m['score']:+.2f}{newsdesk.shift_text(m)})")
+        top = newsdesk.top_story(m)
         if top:
             why = f" · {html.escape(top['so_what'])}" if top.get("so_what") else ""
             lines.append(f"   └ {html.escape(top['title'][:110])}{why}")

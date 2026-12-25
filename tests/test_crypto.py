@@ -4,7 +4,7 @@ from email.utils import format_datetime
 import pandas as pd
 import pytest
 
-from sentiment import config, crypto, report, score
+from sentiment import config, crypto, newsdesk, report, score
 
 NOW = datetime(2026, 12, 24, 10, 30, tzinfo=timezone.utc)
 
@@ -17,8 +17,8 @@ def rss(*titles):
 
 @pytest.fixture(autouse=True)
 def own_files(tmp_path, monkeypatch):
-    monkeypatch.setattr(crypto, "SCORED", tmp_path / "scored.jsonl")
-    monkeypatch.setattr(crypto, "HISTORY", tmp_path / "history.csv")
+    monkeypatch.setattr(crypto.DESK, "scored", tmp_path / "scored.jsonl")
+    monkeypatch.setattr(crypto.DESK, "history", tmp_path / "history.csv")
 
 
 class Scorer:
@@ -58,16 +58,17 @@ def test_trend_needs_every_coin():
 def test_news_scores_saves_and_reuses_cache():
     fetch = lambda url: rss("Bitcoin ETF inflows hit a new record")
     sc = Scorer()
-    n = crypto.news(NOW, "2026-12-24", scorer=sc, fetch=fetch)
-    assert (n["score"], n["coins"], n["n"], n["fallback"]) == (2.0, {"BTC": 1.0}, 1, False)
-    assert set(pd.read_csv(crypto.HISTORY)["key"]) == {"market", "BTC"}
-    crypto.news(NOW, "2026-12-24", scorer=sc, fetch=fetch)
+    n = newsdesk.run(crypto.DESK, NOW, "2026-12-24", scorer=sc, fetch=fetch)
+    assert (n["market"]["score"], n["market"]["n_today"], n["fallback"]) == (2.0, 1, False)
+    assert {t["key"]: t["score"] for t in n["tickers"]} == {"BTC": 1.0}
+    assert {"market", "BTC"} <= set(pd.read_csv(crypto.DESK.history)["key"])
+    newsdesk.run(crypto.DESK, NOW, "2026-12-24", scorer=sc, fetch=fetch)
     assert len(sc.seen) == 1  # the second run paid for nothing
 
 
 def test_preview_saves_nothing():
-    crypto.news(NOW, "2026-12-24", scorer=Scorer(), fetch=lambda u: rss("Ethereum upgrade goes live today"), save=False)
-    assert not crypto.SCORED.exists() and not crypto.HISTORY.exists()
+    newsdesk.run(crypto.DESK, NOW, "2026-12-24", scorer=Scorer(), fetch=lambda u: rss("Ethereum upgrade goes live today"), save=False)
+    assert not crypto.DESK.scored.exists() and not crypto.DESK.history.exists()
 
 
 def test_crypto_prompt_reaches_claude(monkeypatch):
@@ -79,8 +80,9 @@ def test_crypto_prompt_reaches_claude(monkeypatch):
 def test_total_failure_leaves_the_idx_digest_alone(monkeypatch):
     def boom(*a, **k):
         raise RuntimeError("down")
-    for name in ("prices", "fear_greed", "news"):
+    for name in ("prices", "fear_greed"):
         monkeypatch.setattr(crypto, name, boom)
+    monkeypatch.setattr(newsdesk, "run", boom)
     block = crypto.build(NOW, "2026-12-24")
     assert crypto.telegram_lines(block) == []
     assert crypto.telegram_lines(None) == []
@@ -90,10 +92,10 @@ def test_digest_contains_escaped_crypto_block():
     latest = {"date": "2026-12-24", "market": None, "sectors": [], "tickers": [], "movers": [], "scorer": "claude",
               "crypto": {"prices": {"BTC": {"price": 98000.4, "chg_24h": 1.2, "chg_7d": -3.0, "vs_average": 8.4}},
                          "trend": None, "fear_greed": {"value": 62, "label": "Greed"},
-                         "news": {"score": 0.4, "shift": 0.1, "days_of_history": 1, "label": "Leaning positive",
+                         "news": {"market": {"score": 0.4, "shift": 0.1, "days_of_history": 1, "label": "Leaning positive",
                                   "headlines": [{"title": "Bitcoin jumps 9%", "score": 2, "event": "price_move_only", "so_what": ""},
                                                 {"title": "Exchange hacked", "score": -2, "event": "other", "so_what": ""},
-                                                {"title": "A <b> & C", "score": 1, "so_what": "x < y"}],
+                                                {"title": "A <b> & C", "score": 1, "so_what": "x < y"}]},
                                   "fallback": False}}}
     text = report.telegram_text(latest, "https://page.test")
     assert "🟢 BTC $98,000 · 24h +1.2% · 7d -3.0% · +8% vs 200d avg" in text

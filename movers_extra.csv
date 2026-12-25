@@ -1,0 +1,76 @@
+symbol,name,market
+SPOT,Spotify,US
+SHOP,Shopify,US
+MSTR,Strategy (MicroStrategy),US
+SNOW,Snowflake,US
+RBLX,Roblox,US
+ARM,Arm Holdings,US
+BABA,Alibaba,US
+PDD,PDD,US
+JD,JD.com,US
+BIDU,Baidu,US
+NIO,NIO,US
+SE,Sea Limited,US
+GRAB,Grab,US
+MELI,MercadoLibre,US
+NU,Nu Holdings,US
+TSM,TSMC,US
+VALE,Vale,US
+INFY,Infosys,US
+ASML.AS,ASML,Europe
+SAP.DE,SAP,Europe
+SIE.DE,Siemens,Europe
+RHM.DE,Rheinmetall,Europe
+VOW3.DE,Volkswagen,Europe
+BMW.DE,BMW,Europe
+DBK.DE,Deutsche Bank,Europe
+ALV.DE,Allianz,Europe
+IFX.DE,Infineon,Europe
+ENR.DE,Siemens Energy,Europe
+MC.PA,LVMH,Europe
+OR.PA,L'Oreal,Europe
+AIR.PA,Airbus,Europe
+TTE.PA,TotalEnergies,Europe
+BNP.PA,BNP Paribas,Europe
+SU.PA,Schneider Electric,Europe
+NOVO-B.CO,Novo Nordisk,Europe
+NESN.SW,Nestle,Europe
+ROG.SW,Roche,Europe
+NOVN.SW,Novartis,Europe
+UBSG.SW,UBS,Europe
+ADYEN.AS,Adyen,Europe
+INGA.AS,ING,Europe
+SAN.MC,Santander,Europe
+ITX.MC,Inditex,Europe
+UCG.MI,UniCredit,Europe
+ENI.MI,Eni,Europe
+AZN.L,AstraZeneca,Europe
+SHEL.L,Shell,Europe
+BP.L,BP,Europe
+HSBA.L,HSBC,Europe
+BARC.L,Barclays,Europe
+RR.L,Rolls-Royce,Europe
+BA.L,BAE Systems,Europe
+GLEN.L,Glencore,Europe
+RIO.L,Rio Tinto,Europe
+0700.HK,Tencent,Asia
+1810.HK,Xiaomi,Asia
+1211.HK,BYD,Asia
+3690.HK,Meituan,Asia
+0388.HK,HKEX,Asia
+0981.HK,SMIC,Asia
+1299.HK,AIA,Asia
+7203.T,Toyota,Asia
+6758.T,Sony,Asia
+9984.T,SoftBank,Asia
+8306.T,MUFG,Asia
+8035.T,Tokyo Electron,Asia
+6857.T,Advantest,Asia
+6501.T,Hitachi,Asia
+7974.T,Nintendo,Asia
+7011.T,Mitsubishi Heavy,Asia
+2317.TW,Foxconn,Asia
+005930.KS,Samsung Electronics,Asia
+000660.KS,SK Hynix,Asia
+005380.KS,Hyundai Motor,Asia
+D05.SI,DBS,Asia

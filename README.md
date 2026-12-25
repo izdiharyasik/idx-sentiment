@@ -22,7 +22,11 @@ RSS feeds ──► collect ──► score (Claude) ──► aggregate ──�
 | `sentiment/report.py` | Builds `latest.json` and the Telegram digest. |
 | `docs/index.html` | The daily page: market and sector cards, movers, a sortable ticker table (click a row for its headlines), the validation result and feed health. |
 | `swing/screen.py` | The IDX swing screen: VCP picks with a news veto, sent to Telegram. See below. |
-| `sentiment/crypto.py` | The Crypto block in the Telegram digest: BTC and ETH price and trend, a crypto news score, and the Fear & Greed index. See below. |
+| `sentiment/world.py` | The World block: a global news score, five regions, and key indices and gauges. |
+| `sentiment/movers.py` | Movers: stocks that already moved with the reason, early signs, and whether those signs worked. |
+| `sentiment/levels.py` | Buy trigger, stop and target for the movers, and the analysts' average target. |
+| `sentiment/crypto.py` | The Crypto block: BTC and ETH price and trend, a crypto news score, and the Fear & Greed index. |
+| `sentiment/newsdesk.py` | The news scoring that World and Crypto share. Each keeps its own headlines and history. |
 | `dashboard_client.py` | Drop it into any Streamlit dashboard: `get_sentiment("BBRI")`. |
 
 ## Set-up (about 10 minutes)
@@ -68,7 +72,24 @@ Right after the sentiment run, `swing/screen.py` runs the Swing Radar rules on I
 
 In Stockbit, place a buy at the trigger price only once it trades there, then set the stop right after the fill. A gap down can open below your stop, and ARB days can stop you from selling at all. Size for that.
 
-## Crypto block (in the same Telegram digest)
+## Movers (top of the Telegram digest)
+
+About 750 stocks are checked: the S&P 500, large names elsewhere (`movers_extra.csv`), and the IDX swing list.
+
+- **Already moved:** in its market's last finished session, the stock moved at least 4% and 3 times its own normal day, after taking out the market's move. Claude gives the reason only from headlines about that stock; otherwise it says "No clear news found".
+- **Early signs:** volume at least 3 times normal while the price is still quiet, or news sentiment that changed sharply. World news signs start after 3 days of history.
+- **Do the signs work?** Each one is logged in `docs/movers.csv` and checked after 5 sessions: did it become a big move, compared with how often *any* stock in that market made one? The hit rate appears after 30 checked signs. Until then, treat them as a guess.
+- **Levels:** buy just above the last session's high, stop 1.5 average daily ranges below, target twice the risk. Fixed rules on prices, not the language model. Falling stocks and stops more than 12% away get no levels. Each one is followed until target or stop, after costs. The rules are untested, so wait for that record.
+- **Analysts' average target:** Yahoo's 12-month consensus, shown when at least 3 analysts cover the stock. It can lag fresh news.
+
+## World block
+
+- **News:** Claude scores up to 350 global headlines a day for the world market and five regions, on the same −2 to +2 scale.
+- **Prices:** the last session's change for the main indices, and the VIX, US 10-year yield, dollar, gold and Brent.
+
+World has its own files (`data/world_scored.jsonl`, `docs/world_history.csv`), so it never changes the IDX scores or the Friday returns check.
+
+## Crypto block
 
 - **Trend:** each coin's price, 24-hour and 7-day change, and distance from its 200-day average. The heading says *risk-on* when both coins are above that average, *risk-off* when both are below, and *mixed* otherwise. It's context, not a tested trading signal.
 - **News:** Claude scores up to 120 crypto headlines a day on the same −2 to +2 scale. The shift appears after 3 days of history.

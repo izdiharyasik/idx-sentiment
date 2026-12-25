@@ -121,9 +121,10 @@ def fetch_feed(url: str, sleep=time.sleep) -> bytes:
     return r.content
 
 
-def parse_feed(content: bytes, feed_name: str, now: datetime, theme: str | None = None) -> list[Headline]:
+def parse_feed(content: bytes, feed_name: str, now: datetime, theme: str | None = None,
+               max_age_hours: int = config.HEADLINE_MAX_AGE_HOURS) -> list[Headline]:
     parsed = feedparser.parse(content)
-    cutoff = now - timedelta(hours=config.HEADLINE_MAX_AGE_HOURS)
+    cutoff = now - timedelta(hours=max_age_hours)
     out = []
     for e in parsed.entries:
         title, src = clean_title(e.get("title", ""))

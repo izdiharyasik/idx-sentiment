@@ -15,7 +15,7 @@ from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 
-from . import aggregate, collect, config, crypto, report, score, validate
+from . import aggregate, collect, config, crypto, movers, report, score, validate, world
 
 SCORED = config.DATA / "scored.jsonl"
 HISTORY = config.DOCS / "history.csv"
@@ -117,8 +117,12 @@ def main(argv=None, now: datetime | None = None, fetch=None, scorer=None) -> dic
     if scorer.name == "claude" and fresh and all(r.get("scorer") == "lexicon" for r in fresh.values()):
         scorer_used = "lexicon (Claude failed)"
     usage = getattr(scorer, "usage", None)
+    world_block = world.build(now, date)
+    with_headlines = [dict(s, headlines=snap.get(s["key"], {}).get("headlines", [])) for s in sigs]
+    watch = movers.build(now, date, with_headlines, world_block["news"])
     latest = report.build_latest(date, now, sigs, snap, mov, feed_report, scorer_used, usage,
-                                 len(todays), validation, crypto_block=crypto.build(now, date))
+                                 len(todays), validation, crypto_block=crypto.build(now, date),
+                                 world_block=world_block, watch=watch)
     LATEST.write_text(json.dumps(latest, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Wrote {LATEST.relative_to(config.ROOT)}: {len(latest['tickers'])} tickers, "
           f"{len(latest['sectors'])} sectors, movers: {', '.join(latest['movers']) or 'none'}")
