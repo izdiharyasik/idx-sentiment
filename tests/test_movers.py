@@ -97,7 +97,8 @@ def test_results_are_checked_after_five_sessions_against_the_base_rate():
         more = ohlc(df["Close"].iloc[-1] * (1 + step) ** np.arange(1, 6), 1000.0, days)
         later[s] = pd.concat([df, more])
     w = movers._build(NOW, "2026-12-23", [], None, True, uni, later)
-    row = movers.load_log().set_index("symbol").loc["VOL.JK"]
+    log = movers.load_log()
+    row = log[log["date"] == "2026-12-16"].set_index("symbol").loc["VOL.JK"]
     assert row["big"] == 1 and row["ret5"] == pytest.approx(0.276, abs=0.001)
     assert row["base_rate"] == pytest.approx(1 / 31, abs=0.001)
     assert w["scorecard"]["checked"] == 1
