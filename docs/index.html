@@ -105,12 +105,12 @@ function renderWatch(w) {
   const box = (r, right, what) => `<div class="card"><b>${esc(r.name)}</b> <span class="sub">${esc(r.market)}</span>
     <span style="float:right" class="${r.ret > 0 ? "pos" : r.ret < 0 ? "neg" : "neu"}">${right}</span>
     <div class="sub">${what}</div>${r.reason ? `<div>${esc(r.reason)}</div>` : ""}
-    ${r.levels ? `<div class="sub">🎯 Buy above ${num(r.levels.entry)} · stop ${num(r.levels.stop)} · target ${num(r.levels.target)}</div>` : ""}
+    ${r.levels ? `<div class="sub">🎯 Entry above ${num(r.levels.entry)} · stop ${num(r.levels.stop)} · target ${num(r.levels.target)}</div>` : ""}
     ${r.analysts ? `<div class="sub">🏦 Analysts' average ${num(r.analysts.target)} (${fmt(r.analysts.upside,0)}%, ${r.analysts.n} analysts)</div>` : ""}</div>`;
   const num = x => Number(x).toLocaleString("en-US", {maximumFractionDigits: 2});
   const pct = r => r.ret === null ? "–" : fmt(r.ret,1) + "%";
   document.getElementById("moved").innerHTML = w.moved.map(r =>
-    box(r, pct(r), `${Math.abs(r.sigmas).toFixed(0)}x its normal day · volume ${r.volume.toFixed(1)}x${r.reason ? "" : " · no clear news found"}`)).join("")
+    box(r, pct(r), `${Math.abs(r.sigmas).toFixed(1)}x its normal day · volume ${r.volume.toFixed(1)}x${r.reason ? "" : " · no clear news found"}`)).join("")
     || `<div class="sub">Nothing unusual.</div>`;
   document.getElementById("early").innerHTML = w.early.map(r =>
     box(r, pct(r), r.kind === "news" ? `News turned ${r.side > 0 ? "better" : "worse"} (${fmt(r.shift)})` : `${r.volume.toFixed(1)}x normal volume`)).join("")

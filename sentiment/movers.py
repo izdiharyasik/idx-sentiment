@@ -38,8 +38,8 @@ LOG_COLS = ["date", "symbol", "name", "market", "kind", "side", "day", "ret5", "
             "close", "entry", "stop", "target", "result", "r"]
 NUMBERS = ["ret5", "big", "base_rate", "close", "entry", "stop", "target", "r"]
 
-MOVE_SIGMAS, MOVE_MIN = 3.0, 0.04   # already moved: both must hold
-QUIET_SIGMAS = 1.5                  # "price still quiet" for the volume sign
+MOVE_SIGMAS, MOVE_MIN = 2.0, 0.04   # already moved: both must hold
+QUIET_SIGMAS, QUIET_MAX = 1.0, 0.02  # "price still quiet" for the volume sign: both must hold
 VOLUME_TIMES = 3.0                  # times its 20-day average, relative to its market
 NORMAL_DAYS, VOLUME_DAYS = 60, 20
 MAX_MOVED, MAX_VOLUME, MAX_NEWS = 4, 2, 3   # per group (global, IDX)
@@ -129,7 +129,8 @@ def pick(m: pd.DataFrame, news_signs: list[dict], fresh: set[str]) -> dict:
     out = {"moved": [], "early": [], "more_moved": 0}
     now_open = m[m["market"].isin(fresh)]
     moved_all = now_open[(now_open["sigmas"].abs() >= MOVE_SIGMAS) & (now_open["ret"].abs() >= MOVE_MIN)]
-    quiet = now_open[(now_open["sigmas"].abs() < QUIET_SIGMAS) & (now_open["volume"] >= VOLUME_TIMES)]
+    quiet = now_open[(now_open["sigmas"].abs() < QUIET_SIGMAS) & (now_open["ret"].abs() < QUIET_MAX)
+                     & (now_open["volume"] >= VOLUME_TIMES)]
     for is_idx in (False, True):
         moved = moved_all[(moved_all["market"] == "IDX") == is_idx]
         moved = moved.reindex(moved["sigmas"].abs().sort_values(ascending=False).index)
@@ -339,7 +340,7 @@ def telegram_lines(w: dict | None) -> list[str]:
     for r in w["moved"]:
         lines.append(f"{_arrow(r['ret'])} <b>{html.escape(r['name'])}</b> ({r['market']}) "
                      f"{levels.money(r['close'], r['symbol'])}, {r['ret']:+.1f}% · "
-                     f"{abs(r['sigmas']):.0f}x its normal day · volume {r['volume']:.1f}x")
+                     f"{abs(r['sigmas']):.1f}x its normal day · volume {r['volume']:.1f}x")
         lines.append(f"   └ {html.escape(r['reason']) if r['reason'] else 'No clear news found'}")
         lines += _level_lines(r)
     if not w["moved"]:
@@ -356,8 +357,8 @@ def telegram_lines(w: dict | None) -> list[str]:
                          f"news turned {turned} ({r['shift']:+.2f}){price}")
         else:
             lines.append(f"🔊 <b>{html.escape(r['name'])}</b> ({r['market']}): {r['volume']:.1f}x normal volume{price}")
-        if r["reason"]:
-            lines.append(f"   └ {html.escape(r['reason'])}")
+        if r["reason"] or r["kind"] == "volume":
+            lines.append(f"   └ {html.escape(r['reason']) if r['reason'] else 'No clear news found'}")
         lines += _level_lines(r)
     if not w["early"]:
         lines.append("None today.")
@@ -383,7 +384,7 @@ def _level_lines(r: dict) -> list[str]:
 
     out, lv, a = [], r.get("levels"), r.get("analysts")
     if lv:
-        out.append(f"   🎯 Buy above {money(lv['entry'])} · stop {money(lv['stop'])} · target {money(lv['target'])} "
+        out.append(f"   🎯 Entry above {money(lv['entry'])} · stop {money(lv['stop'])} · target {money(lv['target'])} "
                    f"(risk {(1 - lv['stop'] / lv['entry']) * 100:.1f}%)")
     if a:
         out.append(f"   🏦 Analysts' average target {money(a['target'])} ({a['upside']:+.0f}%, {a['n']} analysts)")

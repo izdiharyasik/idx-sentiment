@@ -37,7 +37,7 @@ positive if it makes rate cuts likely, and strong data can be negative.
 - Headlines that only report that an index or stock rose or fell, price predictions, and \
 "stocks to buy" lists are event price_move_only with every score 0. Do not chase price.
 - relevant=false for anything with no plausible link to listed shares, and for news that only \
-matters to a small local company. Then use empty lists and 0.
+matters to a small local company or to local shoppers (gold prices in one city, for example). Then use empty lists and 0.
 - so_what: at most 18 words, in English, saying why it matters for the price.
 - Return one item for every input id, in the same order."""
 

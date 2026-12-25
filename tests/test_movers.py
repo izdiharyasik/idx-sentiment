@@ -126,7 +126,7 @@ def test_message_replaces_the_old_idx_list_and_falls_back_to_it():
     uni, bars = world(**{"UP.JK": series(e, 0.10, seed=50)})
     watch = movers._build(NOW, e, [], None, False, uni, bars)
     text = report.telegram_text(dict(latest, watch=watch))
-    assert "<b>Movers</b>" not in text and "<b>UP</b> (IDX) Rp " in text and "+10.0%" in text and "🎯 Buy above Rp" in text and "No clear news found" in text
+    assert "<b>Movers</b>" not in text and "<b>UP</b> (IDX) Rp " in text and "+10.0%" in text and "🎯 Entry above Rp" in text and "No clear news found" in text
     assert "Unproven: 0 of 30" in text
 
 
