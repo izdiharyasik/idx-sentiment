@@ -255,3 +255,43 @@ date,key,kind,score,n,rules
 2026-12-24,sector:Property,sector,0.013,22,1
 2026-12-24,sector:Tech,sector,0.0,2,1
 2026-12-24,sector:Telco & Towers,sector,0.0,3,1
+2026-12-25,AALI,ticker,1.0,5,1
+2026-12-25,ADRO,ticker,0.341,5,1
+2026-12-25,AMMN,ticker,0.5,2,1
+2026-12-25,AMRT,ticker,1.0,2,1
+2026-12-25,ANTM,ticker,-0.188,11,1
+2026-12-25,BBCA,ticker,0.62,4,1
+2026-12-25,BBNI,ticker,0.112,4,1
+2026-12-25,BBRI,ticker,-0.039,6,1
+2026-12-25,BMRI,ticker,-0.389,2,1
+2026-12-25,BRPT,ticker,1.0,1,1
+2026-12-25,BUMI,ticker,0.016,4,1
+2026-12-25,DSNG,ticker,1.0,4,1
+2026-12-25,GGRM,ticker,1.0,1,1
+2026-12-25,HMSP,ticker,1.0,1,1
+2026-12-25,HRUM,ticker,0.507,3,1
+2026-12-25,ICBP,ticker,1.0,3,1
+2026-12-25,INCO,ticker,1.0,3,1
+2026-12-25,INDF,ticker,1.0,2,1
+2026-12-25,ITMG,ticker,0.341,5,1
+2026-12-25,JSMR,ticker,0.671,3,1
+2026-12-25,LSIP,ticker,1.0,5,1
+2026-12-25,MBMA,ticker,-1.0,1,1
+2026-12-25,MDKA,ticker,1.0,1,1
+2026-12-25,NCKL,ticker,1.0,1,1
+2026-12-25,PTBA,ticker,0.341,5,1
+2026-12-25,SMGR,ticker,0.056,6,1
+2026-12-25,TAPG,ticker,1.0,5,1
+2026-12-25,TINS,ticker,1.0,1,1
+2026-12-25,TLKM,ticker,1.0,1,1
+2026-12-25,UNVR,ticker,0.0,1,1
+2026-12-25,market,market,-0.058,180,1
+2026-12-25,sector:Banks,sector,-0.129,37,1
+2026-12-25,sector:Coal & Energy,sector,-0.039,29,1
+2026-12-25,sector:Conglomerates,sector,0.333,2,1
+2026-12-25,sector:Consumer,sector,0.777,16,1
+2026-12-25,sector:Infrastructure,sector,0.354,23,1
+2026-12-25,sector:Metals & Nickel,sector,0.089,32,1
+2026-12-25,sector:Plantation (CPO),sector,0.964,27,1
+2026-12-25,sector:Property,sector,-0.407,10,1
+2026-12-25,sector:Telco & Towers,sector,0.506,4,1
