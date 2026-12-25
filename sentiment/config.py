@@ -27,11 +27,13 @@ ALERT_Z = 1.5              # |z| above this goes into the "movers" list
 SCORED_CACHE_DAYS = 30     # how long scored headlines are kept in data/
 
 
-def google_news(query: str, lang: str = "id") -> str:
-    """Google News RSS search, Indonesian edition by default, last 2 days."""
-    q = quote(f"{query} when:2d")
+def google_news(query: str, lang: str = "id", days: int = 2) -> str:
+    """Google News RSS search over the last days. lang: id, en (Indonesia in English) or us."""
+    q = quote(f"{query} when:{days}d")
     if lang == "id":
         return f"https://news.google.com/rss/search?q={q}&hl=id&gl=ID&ceid=ID:id"
+    if lang == "us":
+        return f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
     return f"https://news.google.com/rss/search?q={q}&hl=en-ID&gl=ID&ceid=ID:en"
 
 
@@ -64,6 +66,41 @@ PER_TICKER_SEARCH = [
     "BBCA", "BBRI", "BMRI", "BBNI", "TLKM", "ASII", "ADRO", "PTBA", "ANTM",
     "INCO", "GOTO", "UNVR", "ICBP", "BSDE", "PANI", "AMMN", "BRPT", "SMGR",
 ]
+
+# World block in the Telegram digest. Stocks and their regions: world_universe.csv.
+WORLD_UNIVERSE_CSV = ROOT / "world_universe.csv"
+WORLD_FEEDS = {
+    "CNBC": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+    "CNBC World": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+    "Wall Street": google_news("Wall Street stocks S&P 500 Nasdaq", lang="us"),
+    "Fed & rates": google_news("Federal Reserve interest rates inflation markets", lang="us"),
+    "Earnings": google_news("earnings guidance shares", lang="us"),
+    "Big tech": google_news("Nvidia OR Apple OR Microsoft OR Amazon OR Alphabet OR Meta OR Tesla shares", lang="us"),
+    "Chips & AI": google_news("semiconductor AI chip stocks TSMC Samsung ASML", lang="us"),
+    "Europe": google_news("European stocks STOXX 600 ECB", lang="us"),
+    "UK": google_news("FTSE 100 Bank of England", lang="us"),
+    "China & HK": google_news("China stocks Hang Seng economy", lang="us"),
+    "Japan": google_news("Nikkei Bank of Japan yen", lang="us"),
+    "Korea & Taiwan": google_news("KOSPI Taiwan stocks", lang="us"),
+    "Trade & geopolitics": google_news("tariffs OR sanctions global markets", lang="us"),
+    "Oil & gold": google_news("oil prices OPEC gold", lang="us"),
+}
+WORLD_REGIONS = ["US", "Europe", "China & HK", "Japan", "Korea & Taiwan"]
+WORLD_PER_FEED = 25
+WORLD_MAX_HEADLINES = 350
+WORLD_INDICES = {  # name: Yahoo symbol
+    "World (VWRP)": "VWRP.L", "S&P 500": "^GSPC", "Nasdaq": "^IXIC", "Europe 600": "^STOXX",
+    "Nikkei": "^N225", "Hang Seng": "^HSI",
+    "IHSG": "^JKSE",
+}
+WORLD_GAUGES = {
+    "VIX": "^VIX", "US 10y": "^TNX", "Dollar": "DX-Y.NYB", "Gold": "GC=F", "Brent": "BZ=F",
+}
+
+# Movers: price and volume screen. Thresholds are at the top of sentiment/movers.py.
+SP500_CSV = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
+MOVERS_EXTRA_CSV = ROOT / "movers_extra.csv"            # large names outside the S&P 500
+IDX_EXTRA_FILE = ROOT / "swing" / "extra_universe.txt"  # on top of universe.csv
 
 # Crypto block in the Telegram digest. Coins need a Yahoo "<CODE>-USD" symbol.
 CRYPTO_COINS = {  # code: (name, other names the press uses)

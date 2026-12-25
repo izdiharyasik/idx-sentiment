@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IDX Sentiment</title>
+<title>Daily macro signal</title>
 <style>
   :root { --bg:#0f1115; --card:#171a21; --line:#262a33; --text:#e7e9ee; --mute:#8b92a1;
           --pos:#2fb67c; --neg:#e5534b; --neu:#8b92a1; }
@@ -35,17 +35,36 @@
 </head>
 <body>
 <main>
-  <h1>IDX Sentiment</h1>
+  <h1>Daily macro signal</h1>
   <div class="sub" id="meta">Loading…</div>
   <div id="warn"></div>
 
-  <h2>Market and sectors</h2>
+  <div id="watch" hidden>
+    <h2>🚀 Already moved <span class="sub">(last session, vs each stock's normal day)</span></h2>
+    <div class="row" id="moved"></div>
+    <h2>👀 Early signs <span class="sub" id="wscore"></span></h2>
+    <div class="row" id="early"></div>
+  </div>
+
+  <div id="world" hidden>
+    <h2>World <span class="sub" id="wprices"></span></h2>
+    <div class="row" id="wcards"></div>
+    <h2>Global stocks in the news</h2>
+    <div class="row" id="wstocks"></div>
+  </div>
+
+  <div id="crypto" hidden>
+    <h2>Crypto <span class="sub" id="cmeta"></span></h2>
+    <div class="row" id="ccards"></div>
+  </div>
+
+  <h2>Indonesia: market and sectors</h2>
   <div class="row" id="cards"></div>
 
-  <h2>Movers <span class="sub">(unusual change vs the last 5 days)</span></h2>
+  <h2>IDX news movers <span class="sub">(unusual change vs the last 5 days)</span></h2>
   <div id="movers"></div>
 
-  <h2>All tickers with news <input id="q" placeholder="Filter, e.g. BBRI or Banks"></h2>
+  <h2>All IDX tickers with news <input id="q" placeholder="Filter, e.g. BBRI or Banks"></h2>
   <table>
     <thead><tr>
       <th data-k="key">Ticker</th><th data-k="sector">Sector</th>
@@ -83,6 +102,51 @@ function card(title, s) {
   return `<div class="card"><div class="sub">${esc(title)}</div>
     <div class="big ${cls(s.score)}">${fmt(s.score)}</div>
     <div class="sub">${esc(s.label)} · shift ${fmt(s.shift)}${s.z !== null ? ` · z ${fmt(s.z,1)}` : ""} · ${s.n_today} news</div></div>`;
+}
+
+function renderWatch(w) {
+  if (!w) return;
+  document.getElementById("watch").hidden = false;
+  const box = (r, right, what) => `<div class="card"><b>${esc(r.name)}</b> <span class="sub">${esc(r.market)}</span>
+    <span style="float:right" class="${r.ret > 0 ? "pos" : r.ret < 0 ? "neg" : "neu"}">${right}</span>
+    <div class="sub">${what}</div>${r.reason ? `<div>${esc(r.reason)}</div>` : ""}
+    ${r.levels ? `<div class="sub">🎯 Entry above ${num(r.levels.entry)} · stop ${num(r.levels.stop)} · target ${num(r.levels.target)}</div>` : ""}
+    ${r.analysts ? `<div class="sub">🏦 Analysts' average ${num(r.analysts.target)} (${fmt(r.analysts.upside,0)}%, ${r.analysts.n} analysts)</div>` : ""}</div>`;
+  const num = x => Number(x).toLocaleString("en-US", {maximumFractionDigits: 2});
+  const pct = r => r.ret === null ? "–" : fmt(r.ret,1) + "%";
+  document.getElementById("moved").innerHTML = w.moved.map(r =>
+    box(r, pct(r), `${Math.abs(r.sigmas).toFixed(1)}x its normal day · volume ${r.volume.toFixed(1)}x${r.reason ? "" : " · no clear news found"}`)).join("")
+    || `<div class="sub">Nothing unusual.</div>`;
+  document.getElementById("early").innerHTML = w.early.map(r =>
+    box(r, pct(r), r.kind === "news" ? `News turned ${r.side > 0 ? "better" : "worse"} (${fmt(r.shift)})` : `${r.volume.toFixed(1)}x normal volume`)).join("")
+    || `<div class="sub">None today.</div>`;
+  const s = w.scorecard, line = k => s[k] ? `${k}: ${(s[k].hit*100).toFixed(0)}% became big moves vs ${(s[k].base*100).toFixed(0)}% for any stock (${s[k].n})` : "";
+  document.getElementById("wscore").textContent = s.checked < 30 ? `(unproven: ${s.checked} of 30 checked)` : `(${[line("news"), line("volume")].filter(Boolean).join(" · ")})`;
+}
+
+function renderWorld(w) {
+  if (!w || !(w.news || Object.keys(w.prices).length)) return;
+  document.getElementById("world").hidden = false;
+  document.getElementById("wprices").textContent = Object.entries(w.prices).map(([k, p]) =>
+    k === "US 10y" ? `${k} ${p.last.toFixed(2)}%` : k === "VIX" ? `${k} ${p.last.toFixed(0)}` : `${k} ${fmt(p.pct,1)}%`).join(" · ");
+  if (!w.news) return;
+  document.getElementById("wcards").innerHTML =
+    [card("Global market", w.news.market), ...w.news.sectors.map(s => card(s.name, s))].join("");
+  const stocks = w.news.tickers.filter(t => t.score).sort((a, b) => Math.abs(b.score) * Math.sqrt(b.n_today) - Math.abs(a.score) * Math.sqrt(a.n_today)).slice(0, 12);
+  document.getElementById("wstocks").innerHTML = stocks.map(t => `<div class="card"><b>${esc(t.name)}</b> <span class="sub">${esc(t.sector)}</span>
+    <span class="${cls(t.score)}" style="float:right">${fmt(t.score)}</span>${headlines(t.headlines.slice(0,2))}</div>`).join("")
+    || `<div class="sub">No clear stock stories today.</div>`;
+}
+
+function renderCrypto(c) {
+  if (!c) return;
+  document.getElementById("crypto").hidden = false;
+  document.getElementById("cmeta").textContent = [c.trend ? `trend ${c.trend}` : "", c.fear_greed ? `Fear & Greed ${c.fear_greed.value}/100, ${c.fear_greed.label} (alternative.me)` : ""].filter(Boolean).join(" · ");
+  const cards = Object.entries(c.prices || {}).map(([k, p]) => `<div class="card"><div class="sub">${esc(k)}</div>
+    <div class="big">$${Math.round(p.price).toLocaleString("en-US")}</div>
+    <div class="sub">24h ${fmt(p.chg_24h,1)}% · 7d ${fmt(p.chg_7d,1)}% · ${fmt(p.vs_average,0)}% vs 200-day average</div></div>`);
+  if (c.news && c.news.market) cards.push(card("News", c.news.market));
+  document.getElementById("ccards").innerHTML = cards.join("");
 }
 
 function renderRows() {
@@ -126,6 +190,9 @@ fetch("latest.json", {cache: "no-store"}).then(r => r.json()).then(d => {
     `${d.date} · ${d.headlines_scored} headlines · scored by ${d.scorer} · ${okFeeds}/${d.feeds.length} feeds · updated ${new Date(d.generated_at).toLocaleString()}`;
   if (d.scorer !== "claude") document.getElementById("warn").innerHTML =
     `<div class="warn">Scored with the word-list fallback, not Claude. Add the ANTHROPIC_API_KEY secret for real scores.</div>`;
+  renderWatch(d.watch);
+  renderWorld(d.world);
+  renderCrypto(d.crypto);
   const cards = [];
   if (d.market) cards.push(card("Market", d.market));
   d.sectors.forEach(s => cards.push(card(s.name, s)));
