@@ -79,7 +79,7 @@ About 750 stocks are checked: the S&P 500, large names elsewhere (`movers_extra.
 - **Already moved:** in its market's last finished session, the stock moved at least 4% and twice its own normal day, after taking out the market's move. A 3% move on 3 times normal volume counts too. Claude gives the reason only from headlines about that stock; otherwise it says "No clear news found".
 - **Early signs:** volume at least 3 times normal while the price moved less than 2%, or news sentiment that changed sharply. World news signs start after 3 days of history.
 - **Do the signs work?** Each one is logged in `docs/movers.csv` and checked after 5 sessions: did it become a big move, compared with how often *any* stock in that market made one? The hit rate appears after 30 checked signs. Until then, treat them as a guess.
-- **Levels:** enter just above the last session's high, stop 1.5 average daily ranges below, target twice the risk. Fixed rules on prices, not the language model. Falling stocks and stops more than 12% away get no levels. Each one is followed until target or stop, after costs. The rules are untested, so wait for that record.
+- **Levels:** enter just above the last session's high, stop 1.5 average daily ranges below, target twice the risk. Fixed rules on prices, not the language model. Stocks that fell, early signs down 2% or more, and stops more than 12% away get no levels. Each one is followed until target or stop, after costs. The rules are untested, so wait for that record.
 - **Analysts' average target:** Yahoo's 12-month consensus, shown when at least 3 analysts cover the stock. It can lag fresh news.
 
 ## World block

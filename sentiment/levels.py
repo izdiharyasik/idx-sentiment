@@ -4,7 +4,8 @@
   Stop         1.5 average daily ranges (14-day ATR) below the trigger
   Target       twice the risk above the trigger
 
-No levels when the stop would be more than MAX_RISK away, or for falling stocks.
+No levels when the stop would be more than MAX_RISK away, for stocks
+that fell, or for an early sign that is down 2% or more.
 The analysts' average target is separate: it's Yahoo's consensus, a 12-month view,
 and it can lag behind news that is only a day old.
 """
@@ -80,6 +81,8 @@ def outcome(df: pd.DataFrame, row) -> tuple[str, float | None] | None:
                 if n >= VALID_SESSIONS:
                     return "expired", None
                 continue
+            if b["Open"] >= target:
+                return "expired", None   # opened beyond the target: there was no trade to take
             fill, entered_now = max(entry, b["Open"]), True
         held += 1
         exit_ = why = None

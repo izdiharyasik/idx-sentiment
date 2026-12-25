@@ -313,7 +313,9 @@ def _build(now, date, idx_signals, world_news, save, universe=None, bars=None, a
     newsdesk.attempt("Mover reasons", lambda: add_reasons(explain, now))
     shown = out["moved"] + out["early"]
     for r in shown:
-        up = r["ret"] is not None and (r["ret"] > 0 if r["kind"] == "moved" else r.get("side", 1) > 0)
+        # An early sign may be flat or slightly down: the entry trigger still needs a new high.
+        up = r["ret"] is not None and (r["ret"] > 0 if r["kind"] == "moved"
+                                       else r.get("side", 1) > 0 and r["ret"] > -QUIET_MAX * 100)
         r["levels"] = levels.make(bars[r["symbol"]], r["market"]) if up else None
         r["analysts"] = analysts(r["symbol"], r["close"])
 

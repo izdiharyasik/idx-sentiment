@@ -94,6 +94,13 @@ def test_news_sign_skips_stocks_that_already_moved():
     assert w["early"][0]["ret"] is None and w["early"][1]["reason"] == "Why"
 
 
+def test_good_news_on_a_falling_stock_gets_no_levels():
+    e = "2026-12-23"
+    uni, bars = world(**{"DOWN.JK": series(e, -0.025, seed=50), "FLAT.JK": series(e, -0.005, seed=51)})
+    w = movers._build(NOW, e, [sig("DOWN", 1.5), sig("FLAT", 1.4)], None, False, uni, bars)
+    assert {r["name"]: bool(r["levels"]) for r in w["early"]} == {"DOWN": False, "FLAT": True}
+
+
 def test_results_are_checked_after_five_sessions_against_the_base_rate():
     uni, bars = world("2026-12-16", **{"VOL.JK": series("2026-12-16", 0.0, 6000, 51)})
     movers._build(datetime(2026, 12, 16, 11, tzinfo=timezone.utc), "2026-12-16", [], None, True, uni, bars)

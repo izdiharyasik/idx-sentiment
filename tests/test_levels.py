@@ -35,6 +35,7 @@ def test_no_levels_when_the_stop_is_too_far():
     ([(101, 103, 100, 102), (95, 96, 94, 95)], "stop", (95 - 102 - 0.306) / 5),        # gap through the stop
     ([(101, 103, 100, 102), (103, 113, 96, 100)], "stop", (97 - 102 - 0.306) / 5),     # both on one day
     ([(100, 101, 99, 100)] * 3, "expired", None),
+    ([(115, 118, 111, 116)], "expired", None),                                         # opened beyond the target
 ])
 def test_outcomes(days, result, r):
     got = levels.outcome(bars(*days), ROW)
