@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from sentiment import levels, movers, report
+from sentiment import movers
 
 NOW = datetime(2026, 12, 23, 10, 50, tzinfo=timezone.utc)   # IDX closed, Europe trading, US not open
 N = 100
@@ -135,24 +135,6 @@ def test_reasons_only_when_the_news_has_one():
     assert "2026-12-22 A long enough headline here" in sent["messages"][0]["content"]
 
 
-def test_message_replaces_the_old_idx_list_and_falls_back_to_it():
-    t = dict(sig("INCO", 1.2), sector="Metals")
-    latest = {"date": "2026-12-23", "market": None, "sectors": [], "tickers": [t], "movers": ["INCO"], "scorer": "claude"}
-    assert "<b>Movers</b>" in report.telegram_text(latest)      # the movers screen failed
-    e = "2026-12-23"
-    uni, bars = world(**{"UP.JK": series(e, 0.10, seed=50)})
-    watch = movers._build(NOW, e, [], None, False, uni, bars)
-    text = report.telegram_text(dict(latest, watch=watch))
-    assert "<b>Movers</b>" not in text and "<b>UP</b> (IDX) Rp " in text and "+10.0%" in text and "🎯 Entry above Rp" in text and "No clear news found" in text
-    assert "Unproven: 0 of 30" in text
-
-
-def test_scorecard_shows_the_base_rate_once_there_is_enough():
-    w = {"moved": [], "early": [], "more_moved": 0, "stocks_checked": 700,
-         "scorecard": {"logged": 50, "levels": {"closed": 31, "expired": 2, "target_first": 0.4, "avg_r": 0.15}, "checked": 40, "news": {"n": 40, "hit": 0.3, "base": 0.09}}}
-    text = "\n".join(movers.telegram_lines(w))
-    assert "news 30% vs 9% for any stock (40)" in text
-    assert "40% hit target, average +0.15R after costs (31 finished)" in text
 
 
 def test_extra_list_has_known_markets_and_no_repeats():

@@ -19,7 +19,8 @@ RSS feeds ──► collect ──► score (Claude) ──► aggregate ──�
 | `sentiment/score.py` | Claude scores each headline from −2 to +2 for the market, each ticker and each sector, and gives an event type and a one-line "so what". It returns structured JSON, so there's no parsing guesswork. A bilingual word list takes over if there's no key or the API fails. |
 | `sentiment/aggregate.py` | Gives newer headlines more weight, then computes score, shift vs the 5-day baseline, and a z-score once there are 8 days of history. |
 | `sentiment/validate.py` | Every Friday it checks whether the signal led returns. Entry is at the next open (no look-ahead), and returns are measured as excess over the IHSG. The output is the rank IC, its t-stat, and the returns after strong positive or negative readings. |
-| `sentiment/report.py` | Builds `latest.json` and the Telegram digest. |
+| `sentiment/digest.py` | Writes the Telegram message. |
+| `sentiment/report.py` | Builds `latest.json` and sends to Telegram. |
 | `docs/index.html` | The daily page: market and sector cards, movers, a sortable ticker table (click a row for its headlines), the validation result and feed health. |
 | `swing/screen.py` | The IDX swing screen: VCP picks with a news veto, sent to Telegram. See below. |
 | `sentiment/world.py` | The World block: a global news score, five regions, and key indices and gauges. |
@@ -72,7 +73,11 @@ Right after the sentiment run, `swing/screen.py` runs the Swing Radar rules on I
 
 In Stockbit, place a buy at the trigger price only once it trades there, then set the stop right after the fill. A gap down can open below your stop, and ARB days can stop you from selling at all. Size for that.
 
-## Movers (top of the Telegram digest)
+## The Telegram digest
+
+It's built to be read in ten seconds on a phone: a one-line verdict, up to three movers, up to three stocks to watch, a small market table, and a link to the page for everything else. The layout is in `sentiment/digest.py`. Prices of 100 or more are rounded there; the page has the exact levels.
+
+## Movers
 
 About 750 stocks are checked: the S&P 500, large names elsewhere (`movers_extra.csv`), and the IDX swing list.
 

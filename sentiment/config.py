@@ -89,8 +89,9 @@ WORLD_REGIONS = ["US", "Europe", "China & HK", "Japan", "Korea & Taiwan"]
 WORLD_PER_FEED = 25
 WORLD_MAX_HEADLINES = 350
 WORLD_INDICES = {  # name: Yahoo symbol
-    "All-World (VWRP)": "VWRP.L", "S&P 500": "^GSPC", "Nasdaq": "^IXIC", "Europe 600": "^STOXX",
+    "World (VWRP)": "VWRP.L", "S&P 500": "^GSPC", "Nasdaq": "^IXIC", "Europe 600": "^STOXX",
     "Nikkei": "^N225", "Hang Seng": "^HSI",
+    "IHSG": "^JKSE",
 }
 WORLD_GAUGES = {
     "VIX": "^VIX", "US 10y": "^TNX", "Dollar": "DX-Y.NYB", "Gold": "GC=F", "Brent": "BZ=F",

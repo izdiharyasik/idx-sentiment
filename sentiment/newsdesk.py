@@ -112,16 +112,6 @@ def run(desk: Desk, now: datetime, date: str, scorer=None, fetch=collect.fetch_f
     }
 
 
-# ── Telegram helpers ─────────────────────────────────────────────────────────
-def dot(x: float) -> str:
-    return "🟢" if x >= 0.25 else ("🔴" if x <= -0.25 else "⚪")
-
-
-def shift_text(s: dict) -> str:
-    """The change vs the last days, once there's a baseline to compare with."""
-    return f", shift {s['shift']:+.2f}" if s["days_of_history"] >= config.MIN_HISTORY_FOR_SHIFT else ""
-
-
 def top_story(s: dict) -> dict | None:
     """A cause, not a price report, and one that agrees with the direction of a clear score."""
     return next((h for h in s["headlines"] if h["score"] and h.get("event") != "price_move_only"

@@ -50,16 +50,12 @@ def test_busy_feed_cannot_crowd_out_the_rest(monkeypatch):
     assert len(titles) == 4 and "A quiet headline from Japan" in titles
 
 
-def test_block_shows_news_regions_and_prices():
+def test_news_scores_world_regions_and_stocks():
     fetch = lambda url: rss([("Nvidia beats and raises guidance", 1), ("Nvidia wins a huge new order", 2)])
     news = newsdesk.run(world.DESK, NOW, "2026-12-28", scorer=Scorer(), fetch=fetch)
-    px = {"S&P 500": {"last": 7000, "change": 35, "pct": 0.5}, "US 10y": {"last": 4.21, "change": -0.03, "pct": -0.7},
-          "VIX": {"last": 16.2, "change": 0.4, "pct": 2.5}}
-    text = "\n".join(world.telegram_lines({"news": news, "prices": px}))
-    assert "🟢 News: Bullish (+1.00)" in text                 # no shift until there's a baseline
-    assert "🟢 US +2.00 · 🔴 Japan -1.00" in text
-    assert "📈 S&amp;P 500 +0.5%" in text
-    assert "VIX 16 (+0.4) · US 10y 4.21% (-3bp)" in text
+    assert news["market"]["score"] == 1.0
+    assert {r["name"]: r["score"] for r in news["sectors"]} == {"US": 2.0, "Japan": -1.0}
+    assert [t["name"] for t in news["tickers"]] == ["Nvidia"]
 
 
 def test_last_change_skips_missing_closes():
@@ -68,15 +64,6 @@ def test_last_change_skips_missing_closes():
     assert (r["pct"], r["day"]) == (-10.0, "2026-12-23")
     assert world.last_change(pd.Series([1.0])) is None
 
-
-def test_digest_order_and_idx_survives_a_dead_world():
-    latest = {"date": "2026-12-28", "market": {"score": 0.1, "shift": 0.0, "label": "Neutral"}, "sectors": [],
-              "tickers": [], "movers": [], "scorer": "claude",
-              "world": {"news": None, "prices": {"Nikkei": {"last": 1, "change": 0, "pct": 1.0}}}}
-    text = report.telegram_text(latest)
-    assert text.index("World") < text.index("Indonesia")
-    dead = report.telegram_text(dict(latest, world={"news": None, "prices": {}}))
-    assert "World" not in dead and "Indonesia" in dead
 
 
 def test_long_digest_is_split_between_lines():

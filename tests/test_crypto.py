@@ -4,7 +4,7 @@ from email.utils import format_datetime
 import pandas as pd
 import pytest
 
-from sentiment import config, crypto, newsdesk, report, score
+from sentiment import config, crypto, newsdesk, score
 
 NOW = datetime(2026, 12, 24, 10, 30, tzinfo=timezone.utc)
 
@@ -84,23 +84,4 @@ def test_total_failure_leaves_the_idx_digest_alone(monkeypatch):
         monkeypatch.setattr(crypto, name, boom)
     monkeypatch.setattr(newsdesk, "run", boom)
     block = crypto.build(NOW, "2026-12-24")
-    assert crypto.telegram_lines(block) == []
-    assert crypto.telegram_lines(None) == []
-
-
-def test_digest_contains_escaped_crypto_block():
-    latest = {"date": "2026-12-24", "market": None, "sectors": [], "tickers": [], "movers": [], "scorer": "claude",
-              "crypto": {"prices": {"BTC": {"price": 98000.4, "chg_24h": 1.2, "chg_7d": -3.0, "vs_average": 8.4}},
-                         "trend": None, "fear_greed": {"value": 62, "label": "Greed"},
-                         "news": {"market": {"score": 0.4, "shift": 0.1, "days_of_history": 1, "label": "Leaning positive",
-                                  "headlines": [{"title": "Bitcoin jumps 9%", "score": 2, "event": "price_move_only", "so_what": ""},
-                                                {"title": "Exchange hacked", "score": -2, "event": "other", "so_what": ""},
-                                                {"title": "A <b> & C", "score": 1, "so_what": "x < y"}]},
-                                  "fallback": False}}}
-    text = report.telegram_text(latest, "https://page.test")
-    assert "🟢 BTC $98,000 · 24h +1.2% · 7d -3.0% · +8% vs 200d avg" in text
-    assert "News: Leaning positive (+0.40)" in text  # no shift until there is a baseline
-    assert "A &lt;b&gt; &amp; C · x &lt; y" in text
-    assert "jumps" not in text and "hacked" not in text  # price reports and against-the-score stories are skipped
-    assert "Mood: 62/100, Greed" in text
-    assert text.index("Crypto") < text.index("Full page")
+    assert block == {"prices": {}, "trend": None, "fear_greed": None, "news": None}

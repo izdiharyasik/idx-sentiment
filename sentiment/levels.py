@@ -30,9 +30,10 @@ SIGNS = {"": "$", "JK": "Rp ", "L": "p", "HK": "HK$", "T": "¥", "KS": "₩", "T
          "SW": "CHF ", "CO": "DKK ", "AS": "€", "DE": "€", "PA": "€", "MC": "€", "MI": "€"}
 
 
-def money(x: float, symbol: str) -> str:
+def money(x: float, symbol: str, digits: int | None = None) -> str:
     suffix = symbol.rsplit(".", 1)[1] if "." in symbol else ""
-    digits = 0 if x >= 1000 or suffix in ("JK", "KS", "T") else 2
+    if digits is None:
+        digits = 0 if x >= 1000 or suffix in ("JK", "KS", "T") else 2
     text = f"{x:,.{digits}f}"
     if suffix == "JK":
         text = text.replace(",", ".")

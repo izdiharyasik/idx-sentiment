@@ -15,7 +15,7 @@ from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 
-from . import aggregate, collect, config, crypto, movers, report, score, validate, world
+from . import aggregate, collect, config, crypto, digest, movers, report, score, validate, world
 
 SCORED = config.DATA / "scored.jsonl"
 HISTORY = config.DOCS / "history.csv"
@@ -128,7 +128,7 @@ def main(argv=None, now: datetime | None = None, fetch=None, scorer=None) -> dic
           f"{len(latest['sectors'])} sectors, movers: {', '.join(latest['movers']) or 'none'}")
 
     if not args.no_send:
-        report.send_telegram(report.telegram_text(latest, os.environ.get("PAGE_URL")))
+        report.send_telegram(digest.telegram_text(latest, os.environ.get("PAGE_URL")))
     return latest
 
 

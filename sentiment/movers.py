@@ -16,12 +16,11 @@ Levels: a buy trigger, a stop and a target for stocks that are going up. They co
 from fixed rules on prices (see sentiment/levels.py), never from the language
 model, and each one is followed until the target or the stop is hit first.
 
-python -m sentiment.movers   print the block without saving or sending anything
+python -m sentiment.movers   print the result without saving or sending anything
 """
 from __future__ import annotations
 
 import csv
-import html
 import io
 import json
 import os
@@ -174,7 +173,8 @@ def news_signs(idx_signals: list[dict], world_news: dict | None) -> list[dict]:
 REASON_SYSTEM = """You explain why a stock moved, or why its volume was unusual, on a given date.
 Use ONLY the headlines supplied for that stock. They come from a news search, so some may be about \
 something else or from the wrong day.
-- If a headline gives a likely cause, set found=true and write the cause in at most 18 plain English words.
+- If a headline gives a likely cause, set found=true and write the cause in at most 10 plain \
+English words, like a short note: "Beat earnings and raised guidance".
 - A headline that only says the price rose or fell is not a cause.
 - If no headline gives a cause, set found=false and reason to an empty string. Never guess.
 Return one item for every input id."""
@@ -334,69 +334,6 @@ def _build(now, date, idx_signals, world_news, save, universe=None, bars=None, a
     return {**out, "stocks_checked": int(len(m)), "days": days, "scorecard": scorecard(log)}
 
 
-# ── Telegram ─────────────────────────────────────────────────────────────────
-def _arrow(x) -> str:
-    return "🟢" if x > 0 else ("🔴" if x < 0 else "⚪")
-
-
-def telegram_lines(w: dict | None) -> list[str]:
-    if not w:
-        return []
-    lines = [f"\n<b>🚀 Already moved</b> (of {w['stocks_checked']} stocks, last session)"]
-    for r in w["moved"]:
-        lines.append(f"{_arrow(r['ret'])} <b>{html.escape(r['name'])}</b> ({r['market']}) "
-                     f"{levels.money(r['close'], r['symbol'])}, {r['ret']:+.1f}% · "
-                     f"{abs(r['sigmas']):.1f}x its normal day · volume {r['volume']:.1f}x")
-        lines.append(f"   └ {html.escape(r['reason']) if r['reason'] else 'No clear news found'}")
-        lines += _level_lines(r)
-    if not w["moved"]:
-        lines.append("Nothing unusual.")
-    elif w["more_moved"]:
-        lines.append(f"…and {w['more_moved']} more.")
-
-    lines.append("\n<b>👀 Early signs</b> (price hasn't moved much yet)")
-    for r in w["early"]:
-        price = f", price {r['ret']:+.1f}%" if r["ret"] is not None else ""
-        if r["kind"] == "news":
-            turned = "better" if r["side"] > 0 else "worse"
-            lines.append(f"{_arrow(r['side'])} <b>{html.escape(r['name'])}</b> ({r['market']}): "
-                         f"news turned {turned} ({r['shift']:+.2f}){price}")
-        else:
-            lines.append(f"🔊 <b>{html.escape(r['name'])}</b> ({r['market']}): {r['volume']:.1f}x normal volume{price}")
-        if r["reason"] or r["kind"] == "volume":
-            lines.append(f"   └ {html.escape(r['reason']) if r['reason'] else 'No clear news found'}")
-        lines += _level_lines(r)
-    if not w["early"]:
-        lines.append("None today.")
-    sc = w["scorecard"]
-    if sc["checked"] < MIN_CHECKED:
-        lines.append(f"<i>Unproven: {sc['checked']} of {MIN_CHECKED} signs checked so far.</i>")
-    else:
-        parts = [f"{k} {sc[k]['hit']:.0%} vs {sc[k]['base']:.0%} for any stock ({sc[k]['n']})"
-                 for k in ("news", "volume") if k in sc]
-        lines.append("<i>Became a big move within 5 days: " + " · ".join(parts) + "</i>")
-    lv = sc["levels"]
-    if lv["closed"] < MIN_CHECKED:
-        lines.append(f"<i>Levels are untested rules, not advice: {lv['closed']} of {MIN_CHECKED} finished so far.</i>")
-    else:
-        lines.append(f"<i>Levels so far: {lv['target_first']:.0%} hit target, average {lv['avg_r']:+.2f}R "
-                     f"after costs ({lv['closed']} finished). Not advice.</i>")
-    return lines
-
-
-def _level_lines(r: dict) -> list[str]:
-    def money(x):
-        return levels.money(x, r["symbol"])
-
-    out, lv, a = [], r.get("levels"), r.get("analysts")
-    if lv:
-        out.append(f"   🎯 Entry above {money(lv['entry'])} · stop {money(lv['stop'])} · target {money(lv['target'])} "
-                   f"(risk {(1 - lv['stop'] / lv['entry']) * 100:.1f}%)")
-    if a:
-        out.append(f"   🏦 Analysts' average target {money(a['target'])} ({a['upside']:+.0f}%, {a['n']} analysts)")
-    return out
-
-
 if __name__ == "__main__":
     _now = datetime.now(timezone.utc)
-    print("\n".join(telegram_lines(build(_now, aggregate.trading_date(_now), [], None, save=False))))
+    print(json.dumps(build(_now, aggregate.trading_date(_now), [], None, save=False), indent=1, ensure_ascii=False))

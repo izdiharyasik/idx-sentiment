@@ -2,11 +2,11 @@
 
 It also scores big global stocks; sentiment/movers.py uses the ones whose news changed.
 
-python -m sentiment.world   print the block without saving or sending anything
+python -m sentiment.world   print the result without saving or sending anything
 """
 from __future__ import annotations
 
-import html
+import json
 from datetime import datetime, timezone
 
 import pandas as pd
@@ -83,45 +83,6 @@ def build(now: datetime, date: str, save=True) -> dict:
     }
 
 
-def telegram_lines(w: dict | None) -> list[str]:
-    if not w or not (w["prices"] or w["news"]):
-        return []
-    lines = ["\n<b>🌍 World</b>"]
-    n, px = w["news"], w["prices"]
-    if n:
-        m = n["market"]
-        lines.append(f"{newsdesk.dot(m['score'])} News: {m['label']} ({m['score']:+.2f}{newsdesk.shift_text(m)})")
-        top = newsdesk.top_story(m)
-        if top:
-            why = f" · {html.escape(top['so_what'])}" if top.get("so_what") else ""
-            lines.append(f"   └ {html.escape(top['title'][:110])}{why}")
-        regions = {s["name"]: s for s in n["sectors"]}
-        named = [f"{newsdesk.dot(regions[r]['score'])} {html.escape(r)} {regions[r]['score']:+.2f}"
-                 for r in config.WORLD_REGIONS if r in regions]
-        if named:
-            lines.append(" · ".join(named))
-    indices = [f"{html.escape(k)} {px[k]['pct']:+.1f}%" for k in config.WORLD_INDICES if k in px]
-    if indices:
-        lines.append("📈 " + " · ".join(indices))
-    gauges = []
-    for k in config.WORLD_GAUGES:
-        if k not in px:
-            continue
-        p = px[k]
-        if k == "US 10y":      # a yield: show the move in basis points
-            gauges.append(f"{k} {p['last']:.2f}% ({p['change'] * 100:+.0f}bp)")
-        elif k == "VIX":       # a level: a percentage change would mislead
-            gauges.append(f"{k} {p['last']:.0f} ({p['change']:+.1f})")
-        else:
-            gauges.append(f"{html.escape(k)} {p['pct']:+.1f}%")
-    if gauges:
-        lines.append("🧭 " + " · ".join(gauges))
-    if n:
-        if n["fallback"]:
-            lines.append("⚠️ Some world news was scored with the word list, not Claude.")
-    return lines
-
-
 if __name__ == "__main__":
     _now = datetime.now(timezone.utc)
-    print("\n".join(telegram_lines(build(_now, aggregate.trading_date(_now), save=False))))
+    print(json.dumps(build(_now, aggregate.trading_date(_now), save=False), indent=1, ensure_ascii=False))

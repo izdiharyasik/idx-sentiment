@@ -53,6 +53,11 @@
     <div class="row" id="wstocks"></div>
   </div>
 
+  <div id="crypto" hidden>
+    <h2>Crypto <span class="sub" id="cmeta"></span></h2>
+    <div class="row" id="ccards"></div>
+  </div>
+
   <h2>Indonesia: market and sectors</h2>
   <div class="row" id="cards"></div>
 
@@ -133,6 +138,17 @@ function renderWorld(w) {
     || `<div class="sub">No clear stock stories today.</div>`;
 }
 
+function renderCrypto(c) {
+  if (!c) return;
+  document.getElementById("crypto").hidden = false;
+  document.getElementById("cmeta").textContent = [c.trend ? `trend ${c.trend}` : "", c.fear_greed ? `Fear & Greed ${c.fear_greed.value}/100, ${c.fear_greed.label} (alternative.me)` : ""].filter(Boolean).join(" · ");
+  const cards = Object.entries(c.prices || {}).map(([k, p]) => `<div class="card"><div class="sub">${esc(k)}</div>
+    <div class="big">$${Math.round(p.price).toLocaleString("en-US")}</div>
+    <div class="sub">24h ${fmt(p.chg_24h,1)}% · 7d ${fmt(p.chg_7d,1)}% · ${fmt(p.vs_average,0)}% vs 200-day average</div></div>`);
+  if (c.news && c.news.market) cards.push(card("News", c.news.market));
+  document.getElementById("ccards").innerHTML = cards.join("");
+}
+
 function renderRows() {
   const q = document.getElementById("q").value.trim().toLowerCase();
   const movers = new Set(DATA.movers);
@@ -176,6 +192,7 @@ fetch("latest.json", {cache: "no-store"}).then(r => r.json()).then(d => {
     `<div class="warn">Scored with the word-list fallback, not Claude. Add the ANTHROPIC_API_KEY secret for real scores.</div>`;
   renderWatch(d.watch);
   renderWorld(d.world);
+  renderCrypto(d.crypto);
   const cards = [];
   if (d.market) cards.push(card("Market", d.market));
   d.sectors.forEach(s => cards.push(card(s.name, s)));

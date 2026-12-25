@@ -2,11 +2,11 @@
 
 If any part fails, that part is left out and the rest of the digest still goes out.
 
-python -m sentiment.crypto   print the block without saving or sending anything
+python -m sentiment.crypto   print the result without saving or sending anything
 """
 from __future__ import annotations
 
-import html
+import json
 import sys
 from datetime import datetime, timezone
 
@@ -119,38 +119,6 @@ def build(now: datetime, date: str, save=True) -> dict:
     }
 
 
-def telegram_lines(c: dict | None) -> list[str]:
-    if not c or not (c["prices"] or c["fear_greed"] or c["news"]):
-        return []
-    lines = ["\n<b>🪙 Crypto</b>" + (f" · trend {c['trend']}" if c["trend"] else "")]
-    for code, p in c["prices"].items():
-        bits = [f"{code} ${p['price']:,.0f}"]
-        if p["chg_24h"] is not None:
-            bits.append(f"24h {p['chg_24h']:+.1f}%")
-        if p["chg_7d"] is not None:
-            bits.append(f"7d {p['chg_7d']:+.1f}%")
-        dot = "⚪"
-        if p["vs_average"] is not None:
-            dot = "🟢" if p["vs_average"] > 0 else "🔴"
-            bits.append(f"{p['vs_average']:+.0f}% vs {config.CRYPTO_TREND_DAYS}d avg")
-        lines.append(f"{dot} " + " · ".join(bits))
-    n = c["news"]
-    if n:
-        m = n["market"]
-        lines.append(f"{newsdesk.dot(m['score'])} News: {m['label']} ({m['score']:+.2f}{newsdesk.shift_text(m)})")
-        top = newsdesk.top_story(m)
-        if top:
-            why = f" · {html.escape(top['so_what'])}" if top.get("so_what") else ""
-            lines.append(f"   └ {html.escape(top['title'][:110])}{why}")
-        if n["fallback"]:
-            lines.append("   ⚠️ Some crypto news was scored with the word list, not Claude.")
-    if c["fear_greed"]:
-        f = c["fear_greed"]
-        lines.append(f"Mood: {f['value']}/100, {html.escape(f['label'])} "
-                     f'(<a href="{config.FEAR_GREED_SOURCE}">alternative.me</a>)')
-    return lines
-
-
 if __name__ == "__main__":
     _now = datetime.now(timezone.utc)
-    print("\n".join(telegram_lines(build(_now, aggregate.trading_date(_now), save=False))))
+    print(json.dumps(build(_now, aggregate.trading_date(_now), save=False), indent=1, ensure_ascii=False))
