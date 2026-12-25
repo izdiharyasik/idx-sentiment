@@ -29,7 +29,7 @@ jobs:
           latest = json.load(open("docs/latest.json"))
           idx = [x for x in latest["tickers"]]
           watch = movers.build(now, date, idx, w["news"], save=False); print("TIME movers", time.time() - t)
-          latest.update(world=w, watch=watch)
+          latest.update(world=w, watch=watch, crypto=None)
           text = report.telegram_text(latest, "https://page.test")
           print("PARTS", [len(p) for p in report.split_message(text)])
           print("<<<DIGEST"); print(text); print("DIGEST>>>")
