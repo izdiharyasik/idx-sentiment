@@ -1,7 +1,8 @@
 """Movers: stocks that already moved, with the reason, and early signs of a move.
 
 Already moved: the last finished session was at least MOVE_SIGMAS times the
-  stock's own normal day, after taking out the move of its market.
+  stock's own normal day, after taking out the move of its market, or the stock
+  moved on several times its normal volume.
 Early signs (the price has not moved yet):
   - volume far above normal while the price is still quiet
   - news sentiment that changed sharply
@@ -38,7 +39,8 @@ LOG_COLS = ["date", "symbol", "name", "market", "kind", "side", "day", "ret5", "
             "close", "entry", "stop", "target", "result", "r"]
 NUMBERS = ["ret5", "big", "base_rate", "close", "entry", "stop", "target", "r"]
 
-MOVE_SIGMAS, MOVE_MIN = 2.0, 0.04   # already moved: both must hold
+MOVE_SIGMAS, MOVE_MIN = 2.0, 0.04   # already moved: both must hold...
+BUSY_MOVE_MIN = 0.03                # ...or a smaller move on VOLUME_TIMES its normal volume
 QUIET_SIGMAS, QUIET_MAX = 1.0, 0.02  # "price still quiet" for the volume sign: both must hold
 VOLUME_TIMES = 3.0                  # times its 20-day average, relative to its market
 NORMAL_DAYS, VOLUME_DAYS = 60, 20
@@ -128,7 +130,9 @@ def pick(m: pd.DataFrame, news_signs: list[dict], fresh: set[str]) -> dict:
     """fresh: markets with a session that an earlier digest hasn't covered."""
     out = {"moved": [], "early": [], "more_moved": 0}
     now_open = m[m["market"].isin(fresh)]
-    moved_all = now_open[(now_open["sigmas"].abs() >= MOVE_SIGMAS) & (now_open["ret"].abs() >= MOVE_MIN)]
+    size = now_open["ret"].abs()
+    unusual = (now_open["sigmas"].abs() >= MOVE_SIGMAS) & (size >= MOVE_MIN)
+    moved_all = now_open[unusual | ((size >= BUSY_MOVE_MIN) & (now_open["volume"] >= VOLUME_TIMES))]
     quiet = now_open[(now_open["sigmas"].abs() < QUIET_SIGMAS) & (now_open["ret"].abs() < QUIET_MAX)
                      & (now_open["volume"] >= VOLUME_TIMES)]
     for is_idx in (False, True):

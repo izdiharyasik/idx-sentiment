@@ -56,6 +56,15 @@ def test_moved_and_quiet_volume():
     assert w["moved"][0]["sigmas"] > 5 and w["moved"][0]["volume"] == 5.0
 
 
+def test_a_volatile_stock_on_heavy_volume_counts_as_moved():
+    e = "2026-12-23"
+    wild = series(e, 0.05, 5000, 50)
+    wild["Close"] = 1000 * np.cumprod(1 + np.r_[np.tile([0.05, -0.05], N // 2)[:-1], 0.05])
+    uni, bars = world(**{"WILD.JK": wild})
+    w = movers._build(NOW, e, [], None, False, uni, bars)
+    assert [r["name"] for r in w["moved"]] == ["WILD"] and abs(w["moved"][0]["sigmas"]) < movers.MOVE_SIGMAS
+
+
 def test_a_market_wide_drop_is_not_thirty_movers():
     e = "2026-12-23"
     uni, bars = world()
