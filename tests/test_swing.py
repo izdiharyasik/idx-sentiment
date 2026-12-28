@@ -146,3 +146,11 @@ def test_main_end_to_end(tmp_path, monkeypatch):
     assert "Skipped on news" in msg and "rights issue" in msg
     # same day again: no duplicate run
     assert screen.main([], prices=prices) == 0 and len(sent) == 1
+
+
+def test_index_keeps_todays_bar_without_volume():
+    df = pd.DataFrame({"Open": [1.0, 2.0, 3.0], "High": [1.0, 2.0, 3.0], "Low": [1.0, 2.0, 3.0],
+                       "Close": [1.0, 2.0, 3.0], "Volume": [10.0, 0.0, np.nan]},
+                      index=pd.to_datetime(["2026-12-22", "2026-12-23", "2026-12-28"]))
+    assert len(screen.clean_bars(df, is_index=True)) == 3
+    assert len(screen.clean_bars(df, is_index=False)) == 1   # a stock with no volume is suspended
