@@ -2,8 +2,10 @@ name: Daily IDX sentiment + swing screen
 
 on:
   schedule:
-    # 10:30 UTC = 17:30 WIB, after the IDX close, Monday to Friday
-    - cron: "30 10 * * 1-5"
+    # Fallback only. An outside timer starts this at 13:55 UK time, so the digest
+    # arrives before the US opens at 14:30. This comes well after that run has saved
+    # its results, because a run that starts sooner can't see them and sends twice.
+    - cron: "40 14 * * 1-5"
   workflow_dispatch:
     inputs:
       validate:
