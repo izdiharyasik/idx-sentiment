@@ -1,0 +1,36 @@
+date,key,kind,score,n,rules
+2026-12-28,000660.KS,ticker,-1.134,10,1
+2026-12-28,005930.KS,ticker,-1.209,9,1
+2026-12-28,0700.HK,ticker,-0.258,2,1
+2026-12-28,1211.HK,ticker,0.271,3,1
+2026-12-28,1810.HK,ticker,-1.0,1,1
+2026-12-28,7203.T,ticker,-0.034,2,1
+2026-12-28,8306.T,ticker,0.652,5,1
+2026-12-28,AAPL,ticker,0.0,1,1
+2026-12-28,AMD,ticker,-1.0,3,1
+2026-12-28,AMZN,ticker,0.542,2,1
+2026-12-28,ASML.AS,ticker,-1.0,2,1
+2026-12-28,AVGO,ticker,1.0,1,1
+2026-12-28,AZN.L,ticker,0.0,1,1
+2026-12-28,BABA,ticker,1.0,1,1
+2026-12-28,BP.L,ticker,0.718,9,1
+2026-12-28,BRK-B,ticker,0.542,2,1
+2026-12-28,GOOGL,ticker,0.0,3,1
+2026-12-28,HSBA.L,ticker,0.334,3,1
+2026-12-28,INTC,ticker,-1.3,3,1
+2026-12-28,META,ticker,0.303,3,1
+2026-12-28,MSFT,ticker,0.0,1,1
+2026-12-28,MU,ticker,-1.0,3,1
+2026-12-28,NVDA,ticker,-0.575,15,1
+2026-12-28,PLTR,ticker,0.0,1,1
+2026-12-28,SHEL.L,ticker,0.718,9,1
+2026-12-28,SIE.DE,ticker,0.0,1,1
+2026-12-28,TSLA,ticker,0.421,7,1
+2026-12-28,TSM,ticker,-0.799,12,1
+2026-12-28,XOM,ticker,0.712,9,1
+2026-12-28,market,market,-0.204,134,1
+2026-12-28,sector:China & HK,sector,-0.412,27,1
+2026-12-28,sector:Europe,sector,-0.309,33,1
+2026-12-28,sector:Japan,sector,-0.082,26,1
+2026-12-28,sector:Korea & Taiwan,sector,-1.057,39,1
+2026-12-28,sector:US,sector,-0.38,104,1
