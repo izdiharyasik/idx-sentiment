@@ -128,6 +128,19 @@ def load_universe(state: dict) -> list[str]:
     return sorted(set(names))
 
 
+def clean_bars(df: pd.DataFrame, is_index: bool) -> pd.DataFrame:
+    """Drop empty rows, and for stocks the suspended or holiday rows (no volume).
+
+    Yahoo reports the IHSG's own volume as 0 or empty until the next session, so
+    for the index only the close counts. Otherwise today's bar is thrown away and
+    the whole screen runs one session behind.
+    """
+    if is_index:
+        return df[["Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"])
+    df = df[["Open", "High", "Low", "Close", "Volume"]].dropna()
+    return df[df["Volume"] > 0]
+
+
 def download(tickers: list[str]) -> dict[str, pd.DataFrame]:
     import yfinance as yf
     out = {}
@@ -139,8 +152,7 @@ def download(tickers: list[str]) -> dict[str, pd.DataFrame]:
         for s in chunk:
             try:
                 df = data[s] if isinstance(data.columns, pd.MultiIndex) else data
-                df = df[["Open", "High", "Low", "Close", "Volume"]].dropna()
-                df = df[df["Volume"] > 0]  # drop suspended / holiday rows
+                df = clean_bars(df, is_index=s.startswith("^"))
                 if len(df) >= 210:
                     out[s.replace(".JK", "")] = df
             except KeyError:
