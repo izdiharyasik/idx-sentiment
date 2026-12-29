@@ -1,9 +1,9 @@
 {
- "date": "2026-12-23",
- "generated": "2026-12-24T17:28+00:00",
+ "date": "2026-12-29",
+ "generated": "2026-12-29T14:08+00:00",
  "counts": {
   "universe": 130,
-  "liquid": 52,
+  "liquid": 50,
   "leaders": 0,
   "vcp": 0,
   "qualified": 0
@@ -14,6 +14,6 @@
  "rows": [],
  "near_misses": [],
  "events": [],
- "sentiment_status": "stale",
+ "sentiment_status": "ok",
  "risk_idr": 100000.0
 }

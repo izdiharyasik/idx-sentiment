@@ -353,3 +353,60 @@ date,key,kind,score,n,rules
 2026-12-28,sector:Property,sector,-0.07,17,1
 2026-12-28,sector:Tech,sector,-0.424,13,1
 2026-12-28,sector:Telco & Towers,sector,0.414,5,1
+2026-12-29,AADI,ticker,-0.167,16,1
+2026-12-29,AALI,ticker,0.341,8,1
+2026-12-29,ADRO,ticker,-0.451,23,1
+2026-12-29,AKRA,ticker,0.0,1,1
+2026-12-29,AMMN,ticker,-0.671,6,1
+2026-12-29,ANTM,ticker,-0.667,21,1
+2026-12-29,ASII,ticker,-0.084,4,1
+2026-12-29,BBCA,ticker,0.875,14,1
+2026-12-29,BBNI,ticker,1.0,4,1
+2026-12-29,BBRI,ticker,0.872,15,1
+2026-12-29,BBTN,ticker,-0.014,2,1
+2026-12-29,BMRI,ticker,1.015,21,1
+2026-12-29,BRIS,ticker,0.0,1,1
+2026-12-29,BRPT,ticker,0.263,4,1
+2026-12-29,BSDE,ticker,0.0,1,1
+2026-12-29,BUMI,ticker,-0.314,10,1
+2026-12-29,CTRA,ticker,1.0,1,1
+2026-12-29,DSNG,ticker,0.26,7,1
+2026-12-29,EMTK,ticker,0.493,2,1
+2026-12-29,EXCL,ticker,0.0,1,1
+2026-12-29,GGRM,ticker,1.0,1,1
+2026-12-29,GOTO,ticker,0.0,9,1
+2026-12-29,HMSP,ticker,1.0,1,1
+2026-12-29,HRUM,ticker,-0.371,18,1
+2026-12-29,ICBP,ticker,0.738,3,1
+2026-12-29,INCO,ticker,-0.365,7,1
+2026-12-29,ISAT,ticker,0.779,4,1
+2026-12-29,ITMG,ticker,-0.381,20,1
+2026-12-29,LSIP,ticker,0.341,8,1
+2026-12-29,MAPI,ticker,1.0,1,1
+2026-12-29,MBMA,ticker,-0.822,6,1
+2026-12-29,MDKA,ticker,-0.57,7,1
+2026-12-29,MEDC,ticker,1.0,2,1
+2026-12-29,MYOR,ticker,1.0,1,1
+2026-12-29,NCKL,ticker,-1.0,4,1
+2026-12-29,PGAS,ticker,0.0,2,1
+2026-12-29,PTBA,ticker,-0.328,23,1
+2026-12-29,PWON,ticker,0.0,2,1
+2026-12-29,SIDO,ticker,0.0,1,1
+2026-12-29,TAPG,ticker,0.235,8,1
+2026-12-29,TINS,ticker,-0.872,6,1
+2026-12-29,TLKM,ticker,0.553,6,1
+2026-12-29,TOWR,ticker,0.0,1,1
+2026-12-29,TPIA,ticker,0.353,3,1
+2026-12-29,UNTR,ticker,0.0,2,1
+2026-12-29,UNVR,ticker,1.0,2,1
+2026-12-29,market,market,-0.228,524,1
+2026-12-29,sector:Banks,sector,0.323,107,1
+2026-12-29,sector:Coal & Energy,sector,-0.755,115,1
+2026-12-29,sector:Conglomerates,sector,-0.349,18,1
+2026-12-29,sector:Consumer,sector,0.226,19,1
+2026-12-29,sector:Healthcare,sector,0.0,1,1
+2026-12-29,sector:Metals & Nickel,sector,-0.836,74,1
+2026-12-29,sector:Plantation (CPO),sector,0.237,28,1
+2026-12-29,sector:Property,sector,0.256,28,1
+2026-12-29,sector:Tech,sector,0.053,13,1
+2026-12-29,sector:Telco & Towers,sector,0.61,16,1

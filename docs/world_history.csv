@@ -34,3 +34,32 @@ date,key,kind,score,n,rules
 2026-12-28,sector:Japan,sector,-0.082,26,1
 2026-12-28,sector:Korea & Taiwan,sector,-1.057,39,1
 2026-12-28,sector:US,sector,-0.38,104,1
+2026-12-29,000660.KS,ticker,0.182,7,1
+2026-12-29,005930.KS,ticker,-0.182,5,1
+2026-12-29,0700.HK,ticker,-1.0,3,1
+2026-12-29,1810.HK,ticker,-1.223,3,1
+2026-12-29,6758.T,ticker,0.0,1,1
+2026-12-29,9984.T,ticker,0.0,1,1
+2026-12-29,AMD,ticker,-1.0,6,1
+2026-12-29,AMZN,ticker,-1.0,1,1
+2026-12-29,AVGO,ticker,-1.0,2,1
+2026-12-29,BABA,ticker,-1.0,4,1
+2026-12-29,BP.L,ticker,0.136,14,1
+2026-12-29,GOOGL,ticker,0.0,1,1
+2026-12-29,INTC,ticker,-1.0,5,1
+2026-12-29,LLY,ticker,1.0,1,1
+2026-12-29,META,ticker,-0.884,6,1
+2026-12-29,MU,ticker,-0.448,7,1
+2026-12-29,NVDA,ticker,-0.407,14,1
+2026-12-29,PDD,ticker,-1.0,3,1
+2026-12-29,SHEL.L,ticker,0.136,14,1
+2026-12-29,TSLA,ticker,-0.207,5,1
+2026-12-29,TSM,ticker,0.358,5,1
+2026-12-29,UNH,ticker,0.0,1,1
+2026-12-29,XOM,ticker,0.148,18,1
+2026-12-29,market,market,-0.188,144,1
+2026-12-29,sector:China & HK,sector,-0.445,25,1
+2026-12-29,sector:Europe,sector,-0.28,41,1
+2026-12-29,sector:Japan,sector,-0.045,21,1
+2026-12-29,sector:Korea & Taiwan,sector,0.054,31,1
+2026-12-29,sector:US,sector,-0.353,127,1
