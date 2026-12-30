@@ -464,8 +464,10 @@ def main(argv=None, prices: dict | None = None) -> int:
         print("Could not download the IHSG; aborting so the run shows as failed.")
         return 1
     day = str(bench.index[-1].date())
-    if state.get("last_day") == day and "--force" not in argv:
-        print(f"Already ran for {day} (holiday or rerun). Nothing to do.")
+    # Late at night Yahoo can drop the newest index bar, so a second run may see an
+    # older day than the first. It must not replace newer results.
+    if state.get("last_day", "") >= day and "--force" not in argv:
+        print(f"Already ran for {state['last_day']}, prices are for {day} (holiday or rerun). Nothing to do.")
         return 0
     bc = bench["Close"].to_numpy(dtype=float)
     bench_ret = bc[-1] / bc[-127] - 1
