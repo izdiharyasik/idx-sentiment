@@ -63,3 +63,36 @@ date,key,kind,score,n,rules
 2026-12-29,sector:Japan,sector,-0.045,21,1
 2026-12-29,sector:Korea & Taiwan,sector,0.054,31,1
 2026-12-29,sector:US,sector,-0.353,127,1
+2026-12-30,000660.KS,ticker,-0.348,8,1
+2026-12-30,005930.KS,ticker,-1.241,11,1
+2026-12-30,0700.HK,ticker,-0.215,3,1
+2026-12-30,7203.T,ticker,0.47,2,1
+2026-12-30,8306.T,ticker,-0.709,3,1
+2026-12-30,AAPL,ticker,-1.0,1,1
+2026-12-30,AMD,ticker,-1.0,4,1
+2026-12-30,AMZN,ticker,0.0,3,1
+2026-12-30,ASML.AS,ticker,-0.318,4,1
+2026-12-30,AVGO,ticker,-0.226,4,1
+2026-12-30,BABA,ticker,-0.297,6,1
+2026-12-30,BP.L,ticker,1.0,3,1
+2026-12-30,GOOGL,ticker,-0.247,4,1
+2026-12-30,GS,ticker,0.0,1,1
+2026-12-30,HSBA.L,ticker,-0.389,2,1
+2026-12-30,INTC,ticker,-0.534,3,1
+2026-12-30,JPM,ticker,-0.325,2,1
+2026-12-30,LLY,ticker,1.0,1,1
+2026-12-30,META,ticker,-0.738,3,1
+2026-12-30,MSFT,ticker,-0.653,4,1
+2026-12-30,MU,ticker,-0.862,5,1
+2026-12-30,NVDA,ticker,-1.06,11,1
+2026-12-30,ORCL,ticker,-0.001,2,1
+2026-12-30,SHEL.L,ticker,1.0,3,1
+2026-12-30,TSLA,ticker,-0.115,9,1
+2026-12-30,TSM,ticker,-0.182,5,1
+2026-12-30,XOM,ticker,0.428,6,1
+2026-12-30,market,market,-0.17,147,1
+2026-12-30,sector:China & HK,sector,-0.572,29,1
+2026-12-30,sector:Europe,sector,-0.107,33,1
+2026-12-30,sector:Japan,sector,-0.242,29,1
+2026-12-30,sector:Korea & Taiwan,sector,-0.489,43,1
+2026-12-30,sector:US,sector,-0.381,100,1

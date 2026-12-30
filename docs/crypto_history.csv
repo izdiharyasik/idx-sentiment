@@ -10,3 +10,7 @@ date,key,kind,score,n,rules
 2026-12-29,ETH,ticker,-0.091,56,1
 2026-12-29,market,market,0.104,106,1
 2026-12-29,sector:Crypto,sector,0.125,92,1
+2026-12-30,BTC,ticker,-0.019,68,1
+2026-12-30,ETH,ticker,-0.05,50,1
+2026-12-30,market,market,0.009,97,1
+2026-12-30,sector:Crypto,sector,-0.071,84,1
