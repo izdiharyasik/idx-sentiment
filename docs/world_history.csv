@@ -96,3 +96,33 @@ date,key,kind,score,n,rules
 2026-12-30,sector:Japan,sector,-0.242,29,1
 2026-12-30,sector:Korea & Taiwan,sector,-0.489,43,1
 2026-12-30,sector:US,sector,-0.381,100,1
+2026-12-31,000660.KS,ticker,0.0,1,1
+2026-12-31,005930.KS,ticker,-1.0,1,1
+2026-12-31,0700.HK,ticker,-1.0,3,1
+2026-12-31,1211.HK,ticker,-1.0,3,1
+2026-12-31,1810.HK,ticker,-1.0,1,1
+2026-12-31,AAPL,ticker,0.004,2,1
+2026-12-31,AMD,ticker,0.463,3,1
+2026-12-31,AMZN,ticker,0.8,3,1
+2026-12-31,AVGO,ticker,-1.0,1,1
+2026-12-31,BABA,ticker,-0.784,4,1
+2026-12-31,BP.L,ticker,1.0,2,1
+2026-12-31,GOOGL,ticker,-0.159,4,1
+2026-12-31,LLY,ticker,-1.0,1,1
+2026-12-31,META,ticker,0.498,2,1
+2026-12-31,MSFT,ticker,1.461,2,1
+2026-12-31,MU,ticker,-1.0,1,1
+2026-12-31,NOVO-B.CO,ticker,-1.0,1,1
+2026-12-31,NVDA,ticker,0.134,3,1
+2026-12-31,PDD,ticker,-1.0,3,1
+2026-12-31,PLTR,ticker,1.505,2,1
+2026-12-31,SHEL.L,ticker,1.0,2,1
+2026-12-31,TSLA,ticker,0.826,5,1
+2026-12-31,TSM,ticker,1.0,1,1
+2026-12-31,XOM,ticker,0.835,9,1
+2026-12-31,market,market,-0.289,152,1
+2026-12-31,sector:China & HK,sector,-0.776,33,1
+2026-12-31,sector:Europe,sector,-0.251,39,1
+2026-12-31,sector:Japan,sector,-0.625,14,1
+2026-12-31,sector:Korea & Taiwan,sector,-0.614,20,1
+2026-12-31,sector:US,sector,-0.256,117,1

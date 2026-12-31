@@ -465,3 +465,54 @@ date,key,kind,score,n,rules
 2026-12-30,sector:Property,sector,-0.005,15,1
 2026-12-30,sector:Tech,sector,0.429,18,1
 2026-12-30,sector:Telco & Towers,sector,0.613,18,1
+2026-12-31,AADI,ticker,0.782,4,1
+2026-12-31,AALI,ticker,0.488,6,1
+2026-12-31,ADRO,ticker,0.702,9,1
+2026-12-31,AMMN,ticker,0.415,3,1
+2026-12-31,AMRT,ticker,-1.0,1,1
+2026-12-31,ANTM,ticker,-0.138,8,1
+2026-12-31,ASII,ticker,0.0,1,1
+2026-12-31,BBCA,ticker,0.06,18,1
+2026-12-31,BBNI,ticker,-0.743,4,1
+2026-12-31,BBRI,ticker,0.133,10,1
+2026-12-31,BBTN,ticker,0.037,3,1
+2026-12-31,BMRI,ticker,0.216,11,1
+2026-12-31,BRIS,ticker,0.586,2,1
+2026-12-31,BRPT,ticker,0.0,1,1
+2026-12-31,BUMI,ticker,0.0,4,1
+2026-12-31,DSNG,ticker,0.488,6,1
+2026-12-31,EMTK,ticker,0.0,1,1
+2026-12-31,GOTO,ticker,0.552,4,1
+2026-12-31,HRUM,ticker,0.722,6,1
+2026-12-31,ICBP,ticker,0.652,7,1
+2026-12-31,INCO,ticker,0.574,2,1
+2026-12-31,INDF,ticker,0.736,6,1
+2026-12-31,ISAT,ticker,0.0,3,1
+2026-12-31,ITMG,ticker,0.605,9,1
+2026-12-31,JSMR,ticker,0.0,1,1
+2026-12-31,LSIP,ticker,0.488,6,1
+2026-12-31,MAPI,ticker,-1.0,1,1
+2026-12-31,MBMA,ticker,0.318,4,1
+2026-12-31,MDKA,ticker,0.0,1,1
+2026-12-31,MYOR,ticker,-1.0,1,1
+2026-12-31,NCKL,ticker,0.292,4,1
+2026-12-31,PANI,ticker,0.0,3,1
+2026-12-31,PGAS,ticker,0.0,1,1
+2026-12-31,PTBA,ticker,0.661,8,1
+2026-12-31,SMGR,ticker,0.155,4,1
+2026-12-31,TAPG,ticker,0.488,6,1
+2026-12-31,TINS,ticker,-0.35,3,1
+2026-12-31,TLKM,ticker,0.546,6,1
+2026-12-31,TPIA,ticker,0.8,14,1
+2026-12-31,UNVR,ticker,-1.0,1,1
+2026-12-31,market,market,-0.139,388,1
+2026-12-31,sector:Banks,sector,0.064,67,1
+2026-12-31,sector:Coal & Energy,sector,0.184,44,1
+2026-12-31,sector:Conglomerates,sector,0.779,28,1
+2026-12-31,sector:Consumer,sector,0.14,19,1
+2026-12-31,sector:Infrastructure,sector,0.422,10,1
+2026-12-31,sector:Metals & Nickel,sector,-0.012,35,1
+2026-12-31,sector:Plantation (CPO),sector,0.591,24,1
+2026-12-31,sector:Property,sector,-0.155,18,1
+2026-12-31,sector:Tech,sector,0.122,8,1
+2026-12-31,sector:Telco & Towers,sector,0.245,12,1
