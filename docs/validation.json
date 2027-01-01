@@ -2,65 +2,65 @@
   "horizons": {
     "1d": {
       "score": {
-        "days": 3,
-        "mean_ic": 0.0714,
-        "ic_t_stat": 1.18,
-        "ic_hit_rate": 0.667,
+        "days": 6,
+        "mean_ic": 0.0823,
+        "ic_t_stat": 2.4,
+        "ic_hit_rate": 0.833,
         "positive_bucket": {
-          "n": 32,
-          "avg_excess": 0.00376
+          "n": 75,
+          "avg_excess": -0.00065
         },
         "negative_bucket": {
-          "n": 16,
-          "avg_excess": -0.00118
+          "n": 35,
+          "avg_excess": -0.00486
         }
       },
       "shift": {
-        "days": 3,
-        "mean_ic": 0.0529,
-        "ic_t_stat": 1.26,
+        "days": 6,
+        "mean_ic": 0.0406,
+        "ic_t_stat": 0.87,
         "ic_hit_rate": 0.667,
         "positive_bucket": {
-          "n": 31,
-          "avg_excess": 0.0066
+          "n": 65,
+          "avg_excess": 0.00269
         },
         "negative_bucket": {
-          "n": 28,
-          "avg_excess": -0.0031
+          "n": 51,
+          "avg_excess": -0.00447
         }
       }
     },
     "5d": {
       "score": {
-        "days": 0,
-        "mean_ic": null,
+        "days": 2,
+        "mean_ic": 0.0039,
         "ic_t_stat": null,
-        "ic_hit_rate": null,
+        "ic_hit_rate": 0.5,
         "positive_bucket": {
-          "n": 0,
-          "avg_excess": null
+          "n": 25,
+          "avg_excess": -0.00286
         },
         "negative_bucket": {
-          "n": 0,
-          "avg_excess": null
+          "n": 11,
+          "avg_excess": -0.01032
         }
       },
       "shift": {
-        "days": 0,
-        "mean_ic": null,
+        "days": 2,
+        "mean_ic": -0.0025,
         "ic_t_stat": null,
-        "ic_hit_rate": null,
+        "ic_hit_rate": 0.5,
         "positive_bucket": {
-          "n": 0,
-          "avg_excess": null
+          "n": 26,
+          "avg_excess": -0.00631
         },
         "negative_bucket": {
-          "n": 0,
-          "avg_excess": null
+          "n": 18,
+          "avg_excess": -0.01404
         }
       }
     }
   },
-  "days_of_history": 6,
-  "verdict": "6 days of history. Too early to judge: wait for about 40 trading days before trusting any of this."
+  "days_of_history": 11,
+  "verdict": "11 days of history. Too early to judge: wait for about 40 trading days before trusting any of this."
 }

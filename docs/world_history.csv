@@ -126,3 +126,29 @@ date,key,kind,score,n,rules
 2026-12-31,sector:Japan,sector,-0.625,14,1
 2026-12-31,sector:Korea & Taiwan,sector,-0.614,20,1
 2026-12-31,sector:US,sector,-0.256,117,1
+2027-01-01,000660.KS,ticker,0.0,1,1
+2027-01-01,0700.HK,ticker,0.0,1,1
+2027-01-01,1211.HK,ticker,0.612,2,1
+2027-01-01,7203.T,ticker,0.427,2,1
+2027-01-01,9984.T,ticker,0.0,1,1
+2027-01-01,AAPL,ticker,0.0,2,1
+2027-01-01,AMZN,ticker,0.0,3,1
+2027-01-01,ASML.AS,ticker,0.32,2,1
+2027-01-01,AVGO,ticker,0.723,4,1
+2027-01-01,BP.L,ticker,1.0,3,1
+2027-01-01,CAT,ticker,-1.0,3,1
+2027-01-01,GOOGL,ticker,-1.0,1,1
+2027-01-01,META,ticker,-1.0,1,1
+2027-01-01,MSFT,ticker,-1.0,1,1
+2027-01-01,NVDA,ticker,0.0,6,1
+2027-01-01,ORCL,ticker,1.0,1,1
+2027-01-01,PLTR,ticker,1.0,1,1
+2027-01-01,SHEL.L,ticker,1.0,3,1
+2027-01-01,TSLA,ticker,0.312,7,1
+2027-01-01,XOM,ticker,1.0,5,1
+2027-01-01,market,market,-0.205,105,1
+2027-01-01,sector:China & HK,sector,-0.194,11,1
+2027-01-01,sector:Europe,sector,-0.16,23,1
+2027-01-01,sector:Japan,sector,0.011,12,1
+2027-01-01,sector:Korea & Taiwan,sector,-0.665,5,1
+2027-01-01,sector:US,sector,-0.172,108,1

@@ -516,3 +516,45 @@ date,key,kind,score,n,rules
 2026-12-31,sector:Property,sector,-0.155,18,1
 2026-12-31,sector:Tech,sector,0.122,8,1
 2026-12-31,sector:Telco & Towers,sector,0.245,12,1
+2027-01-01,AALI,ticker,1.0,2,1
+2027-01-01,ADRO,ticker,1.256,4,1
+2027-01-01,ANTM,ticker,0.683,6,1
+2027-01-01,ASII,ticker,0.0,2,1
+2027-01-01,BBCA,ticker,-0.144,4,1
+2027-01-01,BBNI,ticker,-0.398,2,1
+2027-01-01,BBRI,ticker,-0.281,3,1
+2027-01-01,BBTN,ticker,0.205,3,1
+2027-01-01,BMRI,ticker,-0.28,3,1
+2027-01-01,BRIS,ticker,0.0,1,1
+2027-01-01,BUMI,ticker,0.0,3,1
+2027-01-01,DSNG,ticker,1.0,2,1
+2027-01-01,GOTO,ticker,-0.834,2,1
+2027-01-01,HRUM,ticker,2.0,1,1
+2027-01-01,ICBP,ticker,0.702,6,1
+2027-01-01,INDF,ticker,0.688,9,1
+2027-01-01,ITMG,ticker,1.256,4,1
+2027-01-01,LSIP,ticker,1.0,3,1
+2027-01-01,MEDC,ticker,0.0,1,1
+2027-01-01,MYOR,ticker,-1.0,1,1
+2027-01-01,NCKL,ticker,-1.0,1,1
+2027-01-01,PGAS,ticker,0.776,3,1
+2027-01-01,PTBA,ticker,0.777,14,1
+2027-01-01,PWON,ticker,1.0,1,1
+2027-01-01,SMGR,ticker,0.0,2,1
+2027-01-01,TAPG,ticker,1.0,2,1
+2027-01-01,TINS,ticker,1.0,1,1
+2027-01-01,TLKM,ticker,0.0,5,1
+2027-01-01,TPIA,ticker,0.0,2,1
+2027-01-01,UNTR,ticker,0.0,1,1
+2027-01-01,UNVR,ticker,-0.449,2,1
+2027-01-01,market,market,-0.12,188,1
+2027-01-01,sector:Banks,sector,-0.306,40,1
+2027-01-01,sector:Coal & Energy,sector,0.24,64,1
+2027-01-01,sector:Conglomerates,sector,0.225,6,1
+2027-01-01,sector:Consumer,sector,0.297,22,1
+2027-01-01,sector:Infrastructure,sector,0.0,4,1
+2027-01-01,sector:Metals & Nickel,sector,0.247,22,1
+2027-01-01,sector:Plantation (CPO),sector,-0.059,23,1
+2027-01-01,sector:Property,sector,-0.188,9,1
+2027-01-01,sector:Tech,sector,-0.41,5,1
+2027-01-01,sector:Telco & Towers,sector,0.0,10,1
