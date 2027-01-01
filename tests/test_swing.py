@@ -146,6 +146,10 @@ def test_main_end_to_end(tmp_path, monkeypatch):
     assert "Skipped on news" in msg and "rights issue" in msg
     # same day again: no duplicate run
     assert screen.main([], prices=prices) == 0 and len(sent) == 1
+    # a late run where Yahoo has dropped the newest bars: keep the newer results
+    older = {t: df.iloc[:-1] for t, df in prices.items()}
+    assert screen.main([], prices=older) == 0 and len(sent) == 1
+    assert json.loads((tmp_path / "out_file").read_text())["date"] == out["date"]
 
 
 def test_index_keeps_todays_bar_without_volume():
